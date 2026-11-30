@@ -3,7 +3,7 @@
 給下一個接手的人（Claude Code 或 `agy`）。這份檔案記錄目前的 UI／前端品質狀態與待辦，
 每輪工作結束時更新它，不要讓它過期。
 
-最後更新：2026-11-26
+最後更新：2026-11-30
 
 ---
 
@@ -824,6 +824,24 @@ CLAUDE.md 與 skill 寫的「約 40 次、~30s」是加入取樣前的數字，�
 
 **⚠ 這輪 github.com DNS 解析失敗，沒有 `git fetch`，只在本機 commit、沒有 push，所以還沒上線。**
 網路恢復後要先 pull；如果遠端也改過 `meta.json`，名次基準要由人決定。
+
+---
+
+## 2026-11-30 這輪：排行榜更新（`/tcg-pocket-tier-list`）
+
+升降箭頭以 11-26 為基準：6 升、10 降、4 持平、0 新進。前兩名仍是 `Mega Altaria ex Espeon`（53.87%）
+與 `Mega Altaria ex Greninja`；`Entei ex Charizard` 從 #9 升到 #5（1230 場）、`Dedenne ex Indeedee ex` 從 #13 升到 #8。
+20 列全繁中，不用補譯名；牌表卡片全在索引內，能量不用補（QR 20/20）。
+
+- `Vespiquen ex Shuckle ex` 第四輪 11/20 被丟、留 9 份，代表牌表與上輪相同。
+- 策展 tier 26 副全部不變；`indeedee-giratina` 仍不在資料裡，tier 未動。
+- 採用率文案改兩處（使用者同意後套用）：胡帕頁模仿少女 60→64%、Serena's Choice 40→36%（取樣 15→11 份）；
+  光電傘蜥頁優雅披風 78→72%、娜姿 72→67%、除障器 28→33%（仍是最低，「最明顯的取捨位」保留）。
+  光電傘蜥新出現的 Repel（17%）內文沒提，未補。蜂女王頁數字與本輪一致。
+
+驗證：`eslint src/data/decks.ts` 通過，`subset-cards.mjs --check`（140 張）與 `generate-deck-qr.mjs --check` 乾淨。
+瀏覽器實測 `/decks`：資料日期 2026-11-30（對照 11-26）、20 列全繁中、展開 Entei ex Charizard 有卡圖與 QR、0 破圖、
+console 無錯誤；胡帕、光電傘蜥攻略頁顯示新數字。`git fetch` 這輪成功（與 origin/master 同步），只在本機 commit、未 push。
 
 ---
 

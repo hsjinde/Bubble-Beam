@@ -191,6 +191,12 @@
     "imageUrl": "https://cdn.pokemon-tcg.exchange/images/cards-by-set/A4/21.webp",
     "deckBuilderNr": 877
   },
+  "A4-120": {
+    "id": "A4-120",
+    "nameEN": "Absol",
+    "imageUrl": "https://cdn.pokemon-tcg.exchange/images/cards-by-set/A4/120.webp",
+    "deckBuilderNr": 976
+  },
   "A4-134": {
     "id": "A4-134",
     "nameEN": "Eevee",
@@ -724,12 +730,6 @@
     "nameEN": "Deceptive Needle",
     "imageUrl": "https://cdn.pokemon-tcg.exchange/images/cards-by-set/B4/148.webp",
     "deckBuilderNr": 1000152
-  },
-  "B4-149": {
-    "id": "B4-149",
-    "nameEN": "Clear Veil",
-    "imageUrl": "https://cdn.pokemon-tcg.exchange/images/cards-by-set/B4/149.webp",
-    "deckBuilderNr": 1000153
   },
   "B4-153": {
     "id": "B4-153",

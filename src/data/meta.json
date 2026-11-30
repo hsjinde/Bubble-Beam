@@ -1,18 +1,18 @@
 {
-  "fetchedAt": "2026-11-26T01:50:20.794Z",
+  "fetchedAt": "2026-11-30T01:58:06.242Z",
   "source": "https://play.limitlesstcg.com/decks?game=pocket",
-  "previousFetchedAt": "2026-11-23T04:25:24.381Z",
+  "previousFetchedAt": "2026-11-26T01:50:20.794Z",
   "decks": [
     {
       "rank": 1,
       "previousRank": 1,
       "name": "Mega Altaria ex Espeon",
       "tier": "S",
-      "wilsonLowerBoundPct": 54.26,
-      "winratePct": 54.65,
-      "sharePct": 4.88,
-      "games": 3045,
-      "record": "1664-1297-84",
+      "wilsonLowerBoundPct": 53.87,
+      "winratePct": 54.13,
+      "sharePct": 5.33,
+      "games": 3774,
+      "record": "2043-1631-100",
       "curatedId": "mega-altaria-espeon",
       "cards": [
         {
@@ -179,14 +179,14 @@
     },
     {
       "rank": 2,
-      "previousRank": 3,
+      "previousRank": 2,
       "name": "Mega Altaria ex Greninja",
       "tier": "S",
-      "wilsonLowerBoundPct": 53.26,
-      "winratePct": 53.62,
-      "sharePct": 5.08,
-      "games": 3090,
-      "record": "1657-1347-86",
+      "wilsonLowerBoundPct": 53.23,
+      "winratePct": 53.55,
+      "sharePct": 5.23,
+      "games": 3602,
+      "record": "1929-1579-94",
       "cards": [
         {
           "id": "B1-196",
@@ -267,7 +267,7 @@
         }
       ],
       "listSource": "https://play.limitlesstcg.com/tournament/6ad2a63e8a8383117e3ed624/player/avuuado/decklist",
-      "listsSampled": 16,
+      "listsSampled": 15,
       "cardUsage": [
         {
           "id": "A1-87",
@@ -316,395 +316,26 @@
         },
         {
           "id": "B1-109",
-          "usagePct": 88,
+          "usagePct": 87,
           "modalCount": 2
         },
         {
           "id": "B3-148",
-          "usagePct": 88,
+          "usagePct": 87,
           "modalCount": 2
         }
       ]
     },
     {
       "rank": 3,
-      "previousRank": 4,
-      "name": "Hoopa ex Mega Absol ex",
-      "tier": "S",
-      "wilsonLowerBoundPct": 53.19,
-      "winratePct": 53.58,
-      "sharePct": 6.79,
-      "games": 4158,
-      "record": "2228-1837-93",
-      "curatedId": "hoopa-mega-absol",
-      "cards": [
-        {
-          "id": "B4-103",
-          "count": 2,
-          "name": "Hoopa ex",
-          "set": "B4",
-          "number": "103"
-        },
-        {
-          "id": "B1-151",
-          "count": 1,
-          "name": "Mega Absol ex",
-          "set": "B1",
-          "number": "151"
-        },
-        {
-          "id": "A2-110",
-          "count": 1,
-          "name": "Darkrai ex",
-          "set": "A2",
-          "number": "110"
-        },
-        {
-          "id": "A2-150",
-          "count": 2,
-          "name": "Cyrus",
-          "set": "A2",
-          "number": "150"
-        },
-        {
-          "id": "PROMO-A-7",
-          "count": 2,
-          "name": "Professor's Research",
-          "set": "P-A",
-          "number": "7"
-        },
-        {
-          "id": "A2-155",
-          "count": 1,
-          "name": "Mars",
-          "set": "A2",
-          "number": "155"
-        },
-        {
-          "id": "B1-225",
-          "count": 1,
-          "name": "Copycat",
-          "set": "B1",
-          "number": "225"
-        },
-        {
-          "id": "A2b-70",
-          "count": 1,
-          "name": "Pokémon Center Lady",
-          "set": "A2b",
-          "number": "70"
-        },
-        {
-          "id": "PROMO-A-5",
-          "count": 2,
-          "name": "Poké Ball",
-          "set": "P-A",
-          "number": "5"
-        },
-        {
-          "id": "B2-145",
-          "count": 2,
-          "name": "Lucky Ice Pop",
-          "set": "B2",
-          "number": "145"
-        },
-        {
-          "id": "PROMO-A-2",
-          "count": 1,
-          "name": "X Speed",
-          "set": "P-A",
-          "number": "2"
-        },
-        {
-          "id": "A3a-64",
-          "count": 1,
-          "name": "Repel",
-          "set": "A3a",
-          "number": "64"
-        },
-        {
-          "id": "B3-147",
-          "count": 1,
-          "name": "Field Blower",
-          "set": "B3",
-          "number": "147"
-        },
-        {
-          "id": "B4-148",
-          "count": 2,
-          "name": "Deceptive Needle",
-          "set": "B4",
-          "number": "148"
-        }
-      ],
-      "listSource": "https://play.limitlesstcg.com/tournament/6ae7f6340d00101b48bf453d/player/douka/decklist",
-      "listsSampled": 15,
-      "cardUsage": [
-        {
-          "id": "A2-110",
-          "usagePct": 100,
-          "modalCount": 1
-        },
-        {
-          "id": "A2-150",
-          "usagePct": 100,
-          "modalCount": 2
-        },
-        {
-          "id": "A2-155",
-          "usagePct": 100,
-          "modalCount": 1
-        },
-        {
-          "id": "A2b-70",
-          "usagePct": 100,
-          "modalCount": 1
-        },
-        {
-          "id": "A3a-64",
-          "usagePct": 100,
-          "modalCount": 1
-        },
-        {
-          "id": "B1-151",
-          "usagePct": 100,
-          "modalCount": 1
-        },
-        {
-          "id": "B2-145",
-          "usagePct": 100,
-          "modalCount": 2
-        },
-        {
-          "id": "B3-147",
-          "usagePct": 100,
-          "modalCount": 1
-        },
-        {
-          "id": "B4-103",
-          "usagePct": 100,
-          "modalCount": 2
-        },
-        {
-          "id": "B4-148",
-          "usagePct": 100,
-          "modalCount": 2
-        },
-        {
-          "id": "PROMO-A-2",
-          "usagePct": 100,
-          "modalCount": 1
-        },
-        {
-          "id": "PROMO-A-5",
-          "usagePct": 100,
-          "modalCount": 2
-        },
-        {
-          "id": "PROMO-A-7",
-          "usagePct": 100,
-          "modalCount": 2
-        },
-        {
-          "id": "B1-225",
-          "usagePct": 60,
-          "modalCount": 1
-        },
-        {
-          "id": "C1-127",
-          "usagePct": 40,
-          "modalCount": 1
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "previousRank": 5,
-      "name": "Hydreigon Mega Absol ex",
-      "tier": "S",
-      "wilsonLowerBoundPct": 53.03,
-      "winratePct": 54.72,
-      "sharePct": 2.38,
-      "games": 1387,
-      "record": "759-602-26",
-      "cards": [
-        {
-          "id": "B1-155",
-          "count": 2,
-          "name": "Deino",
-          "set": "B1",
-          "number": "155"
-        },
-        {
-          "id": "B1-157",
-          "count": 2,
-          "name": "Hydreigon",
-          "set": "B1",
-          "number": "157"
-        },
-        {
-          "id": "B3-115",
-          "count": 1,
-          "name": "Bombirdier",
-          "set": "B3",
-          "number": "115"
-        },
-        {
-          "id": "B1-151",
-          "count": 1,
-          "name": "Mega Absol ex",
-          "set": "B1",
-          "number": "151"
-        },
-        {
-          "id": "B1-225",
-          "count": 2,
-          "name": "Copycat",
-          "set": "B1",
-          "number": "225"
-        },
-        {
-          "id": "C1-127",
-          "count": 2,
-          "name": "Serena's Choice",
-          "set": "C1",
-          "number": "127"
-        },
-        {
-          "id": "A2-150",
-          "count": 1,
-          "name": "Cyrus",
-          "set": "A2",
-          "number": "150"
-        },
-        {
-          "id": "PROMO-A-7",
-          "count": 1,
-          "name": "Professor's Research",
-          "set": "P-A",
-          "number": "7"
-        },
-        {
-          "id": "PROMO-A-5",
-          "count": 2,
-          "name": "Poké Ball",
-          "set": "P-A",
-          "number": "5"
-        },
-        {
-          "id": "A3-144",
-          "count": 2,
-          "name": "Rare Candy",
-          "set": "A3",
-          "number": "144"
-        },
-        {
-          "id": "B3-147",
-          "count": 1,
-          "name": "Field Blower",
-          "set": "B3",
-          "number": "147"
-        },
-        {
-          "id": "B4-148",
-          "count": 2,
-          "name": "Deceptive Needle",
-          "set": "B4",
-          "number": "148"
-        },
-        {
-          "id": "B2b-69",
-          "count": 1,
-          "name": "Hiking Trail",
-          "set": "B2b",
-          "number": "69"
-        }
-      ],
-      "listSource": "https://play.limitlesstcg.com/tournament/6af23fcee99f3235a75e52e1/player/coffplays/decklist",
-      "listsSampled": 14,
-      "cardUsage": [
-        {
-          "id": "A2-150",
-          "usagePct": 100,
-          "modalCount": 1
-        },
-        {
-          "id": "A3-144",
-          "usagePct": 100,
-          "modalCount": 2
-        },
-        {
-          "id": "B1-151",
-          "usagePct": 100,
-          "modalCount": 1
-        },
-        {
-          "id": "B1-155",
-          "usagePct": 100,
-          "modalCount": 2
-        },
-        {
-          "id": "B1-157",
-          "usagePct": 100,
-          "modalCount": 2
-        },
-        {
-          "id": "B1-225",
-          "usagePct": 100,
-          "modalCount": 2
-        },
-        {
-          "id": "B3-115",
-          "usagePct": 100,
-          "modalCount": 1
-        },
-        {
-          "id": "B4-148",
-          "usagePct": 100,
-          "modalCount": 2
-        },
-        {
-          "id": "PROMO-A-5",
-          "usagePct": 100,
-          "modalCount": 2
-        },
-        {
-          "id": "C1-127",
-          "usagePct": 93,
-          "modalCount": 2
-        },
-        {
-          "id": "B2b-69",
-          "usagePct": 71,
-          "modalCount": 2
-        },
-        {
-          "id": "B3-147",
-          "usagePct": 57,
-          "modalCount": 1
-        },
-        {
-          "id": "PROMO-A-7",
-          "usagePct": 57,
-          "modalCount": 2
-        },
-        {
-          "id": "B2-145",
-          "usagePct": 21,
-          "modalCount": 1
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "previousRank": 2,
       "name": "Magnezone Miraidon ex",
       "tier": "S",
-      "wilsonLowerBoundPct": 52.93,
-      "winratePct": 53.78,
-      "sharePct": 4.73,
-      "games": 2828,
-      "record": "1521-1251-56",
+      "wilsonLowerBoundPct": 52.91,
+      "winratePct": 53.69,
+      "sharePct": 4.97,
+      "games": 3332,
+      "record": "1789-1482-61",
       "curatedId": "magnezone-miraidon",
       "cards": [
         {
@@ -807,7 +438,7 @@
         }
       ],
       "listSource": "https://play.limitlesstcg.com/tournament/6ae605e6ae67092a4073fd99/player/pierfigo/decklist",
-      "listsSampled": 17,
+      "listsSampled": 18,
       "cardUsage": [
         {
           "id": "A1-98",
@@ -861,61 +492,616 @@
         },
         {
           "id": "B3a-73",
-          "usagePct": 76,
+          "usagePct": 78,
           "modalCount": 1
         },
         {
           "id": "B1-225",
-          "usagePct": 59,
+          "usagePct": 61,
           "modalCount": 1
         },
         {
           "id": "C1-127",
-          "usagePct": 59,
+          "usagePct": 56,
           "modalCount": 1
         },
         {
           "id": "A2-147",
-          "usagePct": 41,
+          "usagePct": 44,
           "modalCount": 1
         },
         {
           "id": "A2b-70",
-          "usagePct": 35,
+          "usagePct": 33,
           "modalCount": 1
         },
         {
           "id": "C1-123",
-          "usagePct": 24,
+          "usagePct": 22,
+          "modalCount": 1
+        },
+        {
+          "id": "A1-225",
+          "usagePct": 17,
           "modalCount": 1
         },
         {
           "id": "B1-177",
-          "usagePct": 18,
+          "usagePct": 17,
           "modalCount": 1
         },
         {
           "id": "B1-223",
-          "usagePct": 18,
+          "usagePct": 17,
           "modalCount": 1
         },
         {
           "id": "B2-145",
-          "usagePct": 18,
+          "usagePct": 17,
+          "modalCount": 1
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "previousRank": 3,
+      "name": "Hoopa ex Mega Absol ex",
+      "tier": "S",
+      "wilsonLowerBoundPct": 52.59,
+      "winratePct": 52.99,
+      "sharePct": 7.28,
+      "games": 5105,
+      "record": "2705-2301-99",
+      "curatedId": "hoopa-mega-absol",
+      "cards": [
+        {
+          "id": "B4-103",
+          "count": 2,
+          "name": "Hoopa ex",
+          "set": "B4",
+          "number": "103"
+        },
+        {
+          "id": "B1-151",
+          "count": 1,
+          "name": "Mega Absol ex",
+          "set": "B1",
+          "number": "151"
+        },
+        {
+          "id": "A2-110",
+          "count": 1,
+          "name": "Darkrai ex",
+          "set": "A2",
+          "number": "110"
+        },
+        {
+          "id": "A2-150",
+          "count": 2,
+          "name": "Cyrus",
+          "set": "A2",
+          "number": "150"
+        },
+        {
+          "id": "PROMO-A-7",
+          "count": 2,
+          "name": "Professor's Research",
+          "set": "P-A",
+          "number": "7"
+        },
+        {
+          "id": "A2-155",
+          "count": 1,
+          "name": "Mars",
+          "set": "A2",
+          "number": "155"
+        },
+        {
+          "id": "B1-225",
+          "count": 1,
+          "name": "Copycat",
+          "set": "B1",
+          "number": "225"
+        },
+        {
+          "id": "A2b-70",
+          "count": 1,
+          "name": "Pokémon Center Lady",
+          "set": "A2b",
+          "number": "70"
+        },
+        {
+          "id": "PROMO-A-5",
+          "count": 2,
+          "name": "Poké Ball",
+          "set": "P-A",
+          "number": "5"
+        },
+        {
+          "id": "B2-145",
+          "count": 2,
+          "name": "Lucky Ice Pop",
+          "set": "B2",
+          "number": "145"
+        },
+        {
+          "id": "PROMO-A-2",
+          "count": 1,
+          "name": "X Speed",
+          "set": "P-A",
+          "number": "2"
+        },
+        {
+          "id": "A3a-64",
+          "count": 1,
+          "name": "Repel",
+          "set": "A3a",
+          "number": "64"
+        },
+        {
+          "id": "B3-147",
+          "count": 1,
+          "name": "Field Blower",
+          "set": "B3",
+          "number": "147"
+        },
+        {
+          "id": "B4-148",
+          "count": 2,
+          "name": "Deceptive Needle",
+          "set": "B4",
+          "number": "148"
+        }
+      ],
+      "listSource": "https://play.limitlesstcg.com/tournament/6ae7f6340d00101b48bf453d/player/douka/decklist",
+      "listsSampled": 11,
+      "cardUsage": [
+        {
+          "id": "A2-110",
+          "usagePct": 100,
+          "modalCount": 1
+        },
+        {
+          "id": "A2-150",
+          "usagePct": 100,
+          "modalCount": 2
+        },
+        {
+          "id": "A2-155",
+          "usagePct": 100,
+          "modalCount": 1
+        },
+        {
+          "id": "A2b-70",
+          "usagePct": 100,
+          "modalCount": 1
+        },
+        {
+          "id": "A3a-64",
+          "usagePct": 100,
+          "modalCount": 1
+        },
+        {
+          "id": "B1-151",
+          "usagePct": 100,
+          "modalCount": 1
+        },
+        {
+          "id": "B2-145",
+          "usagePct": 100,
+          "modalCount": 2
+        },
+        {
+          "id": "B3-147",
+          "usagePct": 100,
+          "modalCount": 1
+        },
+        {
+          "id": "B4-103",
+          "usagePct": 100,
+          "modalCount": 2
+        },
+        {
+          "id": "B4-148",
+          "usagePct": 100,
+          "modalCount": 2
+        },
+        {
+          "id": "PROMO-A-2",
+          "usagePct": 100,
+          "modalCount": 1
+        },
+        {
+          "id": "PROMO-A-5",
+          "usagePct": 100,
+          "modalCount": 2
+        },
+        {
+          "id": "PROMO-A-7",
+          "usagePct": 100,
+          "modalCount": 2
+        },
+        {
+          "id": "B1-225",
+          "usagePct": 64,
+          "modalCount": 1
+        },
+        {
+          "id": "C1-127",
+          "usagePct": 36,
+          "modalCount": 1
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "previousRank": 9,
+      "name": "Entei ex Charizard",
+      "tier": "S",
+      "wilsonLowerBoundPct": 52.29,
+      "winratePct": 53.98,
+      "sharePct": 1.69,
+      "games": 1230,
+      "record": "664-539-27",
+      "cards": [
+        {
+          "id": "B2b-7",
+          "count": 2,
+          "name": "Charmander",
+          "set": "B2b",
+          "number": "7"
+        },
+        {
+          "id": "B2b-8",
+          "count": 2,
+          "name": "Charmeleon",
+          "set": "B2b",
+          "number": "8"
+        },
+        {
+          "id": "C1-18",
+          "count": 2,
+          "name": "Charizard",
+          "set": "C1",
+          "number": "18"
+        },
+        {
+          "id": "A4a-10",
+          "count": 2,
+          "name": "Entei ex",
+          "set": "A4a",
+          "number": "10"
+        },
+        {
+          "id": "PROMO-A-7",
+          "count": 2,
+          "name": "Professor's Research",
+          "set": "P-A",
+          "number": "7"
+        },
+        {
+          "id": "C1-126",
+          "count": 2,
+          "name": "Blue's Provocation",
+          "set": "C1",
+          "number": "126"
+        },
+        {
+          "id": "B1-225",
+          "count": 1,
+          "name": "Copycat",
+          "set": "B1",
+          "number": "225"
+        },
+        {
+          "id": "PROMO-A-5",
+          "count": 2,
+          "name": "Poké Ball",
+          "set": "P-A",
+          "number": "5"
+        },
+        {
+          "id": "B1-217",
+          "count": 2,
+          "name": "Flame Patch",
+          "set": "B1",
+          "number": "217"
+        },
+        {
+          "id": "A3-144",
+          "count": 1,
+          "name": "Rare Candy",
+          "set": "A3",
+          "number": "144"
+        },
+        {
+          "id": "B3-147",
+          "count": 1,
+          "name": "Field Blower",
+          "set": "B3",
+          "number": "147"
+        },
+        {
+          "id": "B4-155",
+          "count": 1,
+          "name": "Rainbow Cave",
+          "set": "B4",
+          "number": "155"
+        }
+      ],
+      "listSource": "https://play.limitlesstcg.com/tournament/6b076ea8e0b5cca158bbd910/player/strawberrycrepecookie/decklist",
+      "listsSampled": 16,
+      "cardUsage": [
+        {
+          "id": "A4a-10",
+          "usagePct": 100,
+          "modalCount": 2
+        },
+        {
+          "id": "B1-217",
+          "usagePct": 100,
+          "modalCount": 2
+        },
+        {
+          "id": "B2b-8",
+          "usagePct": 100,
+          "modalCount": 2
+        },
+        {
+          "id": "B4-155",
+          "usagePct": 100,
+          "modalCount": 1
+        },
+        {
+          "id": "C1-126",
+          "usagePct": 100,
+          "modalCount": 2
+        },
+        {
+          "id": "C1-18",
+          "usagePct": 100,
+          "modalCount": 2
+        },
+        {
+          "id": "PROMO-A-5",
+          "usagePct": 100,
+          "modalCount": 2
+        },
+        {
+          "id": "B1-225",
+          "usagePct": 94,
+          "modalCount": 1
+        },
+        {
+          "id": "B2b-7",
+          "usagePct": 94,
+          "modalCount": 2
+        },
+        {
+          "id": "PROMO-A-7",
+          "usagePct": 94,
+          "modalCount": 2
+        },
+        {
+          "id": "A3-144",
+          "usagePct": 69,
+          "modalCount": 1
+        },
+        {
+          "id": "C1-127",
+          "usagePct": 56,
+          "modalCount": 1
+        },
+        {
+          "id": "B3-147",
+          "usagePct": 38,
+          "modalCount": 1
+        },
+        {
+          "id": "B1-223",
+          "usagePct": 25,
           "modalCount": 1
         }
       ]
     },
     {
       "rank": 6,
+      "previousRank": 4,
+      "name": "Hydreigon Mega Absol ex",
+      "tier": "S",
+      "wilsonLowerBoundPct": 52.17,
+      "winratePct": 53.53,
+      "sharePct": 2.71,
+      "games": 1829,
+      "record": "979-816-34",
+      "cards": [
+        {
+          "id": "B1-155",
+          "count": 2,
+          "name": "Deino",
+          "set": "B1",
+          "number": "155"
+        },
+        {
+          "id": "B1-157",
+          "count": 2,
+          "name": "Hydreigon",
+          "set": "B1",
+          "number": "157"
+        },
+        {
+          "id": "B3-115",
+          "count": 1,
+          "name": "Bombirdier",
+          "set": "B3",
+          "number": "115"
+        },
+        {
+          "id": "B1-151",
+          "count": 1,
+          "name": "Mega Absol ex",
+          "set": "B1",
+          "number": "151"
+        },
+        {
+          "id": "B1-225",
+          "count": 2,
+          "name": "Copycat",
+          "set": "B1",
+          "number": "225"
+        },
+        {
+          "id": "C1-127",
+          "count": 2,
+          "name": "Serena's Choice",
+          "set": "C1",
+          "number": "127"
+        },
+        {
+          "id": "A2-150",
+          "count": 1,
+          "name": "Cyrus",
+          "set": "A2",
+          "number": "150"
+        },
+        {
+          "id": "PROMO-A-7",
+          "count": 1,
+          "name": "Professor's Research",
+          "set": "P-A",
+          "number": "7"
+        },
+        {
+          "id": "PROMO-A-5",
+          "count": 2,
+          "name": "Poké Ball",
+          "set": "P-A",
+          "number": "5"
+        },
+        {
+          "id": "A3-144",
+          "count": 2,
+          "name": "Rare Candy",
+          "set": "A3",
+          "number": "144"
+        },
+        {
+          "id": "B3-147",
+          "count": 1,
+          "name": "Field Blower",
+          "set": "B3",
+          "number": "147"
+        },
+        {
+          "id": "B4-148",
+          "count": 2,
+          "name": "Deceptive Needle",
+          "set": "B4",
+          "number": "148"
+        },
+        {
+          "id": "B2b-69",
+          "count": 1,
+          "name": "Hiking Trail",
+          "set": "B2b",
+          "number": "69"
+        }
+      ],
+      "listSource": "https://play.limitlesstcg.com/tournament/6af23fcee99f3235a75e52e1/player/coffplays/decklist",
+      "listsSampled": 13,
+      "cardUsage": [
+        {
+          "id": "A2-150",
+          "usagePct": 100,
+          "modalCount": 1
+        },
+        {
+          "id": "A3-144",
+          "usagePct": 100,
+          "modalCount": 2
+        },
+        {
+          "id": "B1-151",
+          "usagePct": 100,
+          "modalCount": 1
+        },
+        {
+          "id": "B1-155",
+          "usagePct": 100,
+          "modalCount": 2
+        },
+        {
+          "id": "B1-157",
+          "usagePct": 100,
+          "modalCount": 2
+        },
+        {
+          "id": "B1-225",
+          "usagePct": 100,
+          "modalCount": 2
+        },
+        {
+          "id": "B3-115",
+          "usagePct": 100,
+          "modalCount": 1
+        },
+        {
+          "id": "B4-148",
+          "usagePct": 100,
+          "modalCount": 2
+        },
+        {
+          "id": "PROMO-A-5",
+          "usagePct": 100,
+          "modalCount": 2
+        },
+        {
+          "id": "C1-127",
+          "usagePct": 92,
+          "modalCount": 2
+        },
+        {
+          "id": "B2b-69",
+          "usagePct": 69,
+          "modalCount": 1
+        },
+        {
+          "id": "B3-147",
+          "usagePct": 62,
+          "modalCount": 1
+        },
+        {
+          "id": "PROMO-A-7",
+          "usagePct": 62,
+          "modalCount": 2
+        },
+        {
+          "id": "B2-145",
+          "usagePct": 31,
+          "modalCount": 2
+        },
+        {
+          "id": "A4-120",
+          "usagePct": 23,
+          "modalCount": 1
+        },
+        {
+          "id": "A1-225",
+          "usagePct": 15,
+          "modalCount": 1
+        }
+      ]
+    },
+    {
+      "rank": 7,
       "previousRank": 6,
       "name": "Vespiquen ex Shuckle ex",
       "tier": "A",
-      "wilsonLowerBoundPct": 51.7,
-      "winratePct": 52.95,
-      "sharePct": 5.09,
-      "games": 2914,
-      "record": "1543-1338-33",
+      "wilsonLowerBoundPct": 51.76,
+      "winratePct": 52.84,
+      "sharePct": 5.16,
+      "games": 3365,
+      "record": "1778-1546-41",
       "curatedId": "vespiquen-shuckle",
       "cards": [
         {
@@ -1086,15 +1272,203 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
+      "previousRank": 13,
+      "name": "Dedenne ex Indeedee ex",
+      "tier": "A",
+      "wilsonLowerBoundPct": 51.68,
+      "winratePct": 53.76,
+      "sharePct": 1.36,
+      "games": 930,
+      "record": "500-409-21",
+      "cards": [
+        {
+          "id": "B3b-24",
+          "count": 2,
+          "name": "Dedenne ex",
+          "set": "B3b",
+          "number": "24"
+        },
+        {
+          "id": "A3-66",
+          "count": 2,
+          "name": "Oricorio",
+          "set": "A3",
+          "number": "66"
+        },
+        {
+          "id": "B2-17",
+          "count": 1,
+          "name": "Teal Mask Ogerpon ex",
+          "set": "B2",
+          "number": "17"
+        },
+        {
+          "id": "B1-121",
+          "count": 1,
+          "name": "Indeedee ex",
+          "set": "B1",
+          "number": "121"
+        },
+        {
+          "id": "B1-225",
+          "count": 2,
+          "name": "Copycat",
+          "set": "B1",
+          "number": "225"
+        },
+        {
+          "id": "C1-127",
+          "count": 1,
+          "name": "Serena's Choice",
+          "set": "C1",
+          "number": "127"
+        },
+        {
+          "id": "PROMO-A-7",
+          "count": 1,
+          "name": "Professor's Research",
+          "set": "P-A",
+          "number": "7"
+        },
+        {
+          "id": "PROMO-A-5",
+          "count": 2,
+          "name": "Poké Ball",
+          "set": "P-A",
+          "number": "5"
+        },
+        {
+          "id": "A3a-64",
+          "count": 1,
+          "name": "Repel",
+          "set": "A3a",
+          "number": "64"
+        },
+        {
+          "id": "B2-147",
+          "count": 2,
+          "name": "Protective Poncho",
+          "set": "B2",
+          "number": "147"
+        },
+        {
+          "id": "C1-123",
+          "count": 2,
+          "name": "Eviolite",
+          "set": "C1",
+          "number": "123"
+        },
+        {
+          "id": "B3b-64",
+          "count": 2,
+          "name": "Small Balloon",
+          "set": "B3b",
+          "number": "64"
+        },
+        {
+          "id": "B2-154",
+          "count": 1,
+          "name": "Starting Plains",
+          "set": "B2",
+          "number": "154"
+        }
+      ],
+      "listSource": "https://play.limitlesstcg.com/tournament/6b0473a6ada8eea1c94d0e91/player/itachi1820/decklist",
+      "listsSampled": 13,
+      "cardUsage": [
+        {
+          "id": "A3-66",
+          "usagePct": 100,
+          "modalCount": 2
+        },
+        {
+          "id": "B1-121",
+          "usagePct": 100,
+          "modalCount": 2
+        },
+        {
+          "id": "B1-225",
+          "usagePct": 100,
+          "modalCount": 2
+        },
+        {
+          "id": "B3b-24",
+          "usagePct": 100,
+          "modalCount": 2
+        },
+        {
+          "id": "B3b-64",
+          "usagePct": 100,
+          "modalCount": 2
+        },
+        {
+          "id": "C1-123",
+          "usagePct": 100,
+          "modalCount": 2
+        },
+        {
+          "id": "PROMO-A-5",
+          "usagePct": 100,
+          "modalCount": 2
+        },
+        {
+          "id": "PROMO-A-7",
+          "usagePct": 100,
+          "modalCount": 2
+        },
+        {
+          "id": "B2-147",
+          "usagePct": 92,
+          "modalCount": 2
+        },
+        {
+          "id": "B2-154",
+          "usagePct": 77,
+          "modalCount": 1
+        },
+        {
+          "id": "B2-17",
+          "usagePct": 62,
+          "modalCount": 1
+        },
+        {
+          "id": "A2-150",
+          "usagePct": 54,
+          "modalCount": 1
+        },
+        {
+          "id": "A1-225",
+          "usagePct": 38,
+          "modalCount": 1
+        },
+        {
+          "id": "C1-127",
+          "usagePct": 38,
+          "modalCount": 1
+        },
+        {
+          "id": "A2-147",
+          "usagePct": 31,
+          "modalCount": 1
+        },
+        {
+          "id": "A3a-64",
+          "usagePct": 15,
+          "modalCount": 1
+        }
+      ]
+    },
+    {
+      "rank": 9,
       "previousRank": 7,
       "name": "Hoopa ex Mega Sableye ex",
       "tier": "A",
-      "wilsonLowerBoundPct": 51.69,
-      "winratePct": 54.59,
-      "sharePct": 1.11,
-      "games": 665,
-      "record": "363-290-12",
+      "wilsonLowerBoundPct": 51.62,
+      "winratePct": 53.88,
+      "sharePct": 1.39,
+      "games": 980,
+      "record": "528-435-17",
       "cards": [
         {
           "id": "B4-103",
@@ -1196,7 +1570,7 @@
         }
       ],
       "listSource": "https://play.limitlesstcg.com/tournament/6af46ffc00d53a11f5b91248/player/fansas/decklist",
-      "listsSampled": 16,
+      "listsSampled": 17,
       "cardUsage": [
         {
           "id": "A2-110",
@@ -1214,11 +1588,6 @@
           "modalCount": 2
         },
         {
-          "id": "B3-147",
-          "usagePct": 100,
-          "modalCount": 1
-        },
-        {
           "id": "B3b-41",
           "usagePct": 100,
           "modalCount": 1
@@ -1234,11 +1603,6 @@
           "modalCount": 2
         },
         {
-          "id": "PROMO-A-2",
-          "usagePct": 100,
-          "modalCount": 1
-        },
-        {
           "id": "PROMO-A-5",
           "usagePct": 100,
           "modalCount": 2
@@ -1250,41 +1614,51 @@
         },
         {
           "id": "A2-155",
-          "usagePct": 88,
+          "usagePct": 94,
           "modalCount": 1
         },
         {
           "id": "A2b-70",
-          "usagePct": 88,
+          "usagePct": 94,
           "modalCount": 1
         },
         {
           "id": "A3a-64",
-          "usagePct": 81,
+          "usagePct": 94,
+          "modalCount": 1
+        },
+        {
+          "id": "B3-147",
+          "usagePct": 94,
+          "modalCount": 1
+        },
+        {
+          "id": "PROMO-A-2",
+          "usagePct": 94,
           "modalCount": 1
         },
         {
           "id": "C1-127",
-          "usagePct": 63,
+          "usagePct": 71,
           "modalCount": 1
         },
         {
           "id": "B1-225",
-          "usagePct": 50,
+          "usagePct": 41,
           "modalCount": 1
         }
       ]
     },
     {
-      "rank": 8,
+      "rank": 10,
       "previousRank": 8,
       "name": "Suicune ex Baxcalibur",
       "tier": "A",
-      "wilsonLowerBoundPct": 51.12,
-      "winratePct": 51.55,
-      "sharePct": 7.07,
-      "games": 3909,
-      "record": "2015-1805-89",
+      "wilsonLowerBoundPct": 51.42,
+      "winratePct": 51.73,
+      "sharePct": 7.22,
+      "games": 4659,
+      "record": "2410-2144-105",
       "curatedId": "suicune-baxcalibur",
       "cards": [
         {
@@ -1373,7 +1747,7 @@
         }
       ],
       "listSource": "https://play.limitlesstcg.com/tournament/6adf974322fd412b92a4d595/player/silveronion/decklist",
-      "listsSampled": 19,
+      "listsSampled": 18,
       "cardUsage": [
         {
           "id": "A3-144",
@@ -1411,243 +1785,67 @@
           "modalCount": 2
         },
         {
+          "id": "C1-127",
+          "usagePct": 94,
+          "modalCount": 1
+        },
+        {
           "id": "B2a-34",
           "usagePct": 89,
           "modalCount": 2
         },
         {
-          "id": "C1-127",
-          "usagePct": 89,
-          "modalCount": 1
-        },
-        {
-          "id": "A2-155",
-          "usagePct": 68,
-          "modalCount": 1
-        },
-        {
-          "id": "B1-225",
-          "usagePct": 68,
-          "modalCount": 1
-        },
-        {
           "id": "C1-123",
-          "usagePct": 68,
-          "modalCount": 2
-        },
-        {
-          "id": "A2b-70",
-          "usagePct": 47,
-          "modalCount": 1
-        },
-        {
-          "id": "B4-154",
-          "usagePct": 47,
-          "modalCount": 1
-        },
-        {
-          "id": "A2-147",
-          "usagePct": 37,
-          "modalCount": 2
-        },
-        {
-          "id": "PROMO-A-6",
-          "usagePct": 16,
-          "modalCount": 1
-        },
-        {
-          "id": "PROMO-B-37",
-          "usagePct": 16,
-          "modalCount": 2
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "previousRank": 18,
-      "name": "Entei ex Charizard",
-      "tier": "A",
-      "wilsonLowerBoundPct": 50.63,
-      "winratePct": 53.4,
-      "sharePct": 0.86,
-      "games": 515,
-      "record": "275-224-16",
-      "cards": [
-        {
-          "id": "B2b-7",
-          "count": 2,
-          "name": "Charmander",
-          "set": "B2b",
-          "number": "7"
-        },
-        {
-          "id": "B2b-8",
-          "count": 2,
-          "name": "Charmeleon",
-          "set": "B2b",
-          "number": "8"
-        },
-        {
-          "id": "C1-18",
-          "count": 2,
-          "name": "Charizard",
-          "set": "C1",
-          "number": "18"
-        },
-        {
-          "id": "A4a-10",
-          "count": 2,
-          "name": "Entei ex",
-          "set": "A4a",
-          "number": "10"
-        },
-        {
-          "id": "PROMO-A-7",
-          "count": 2,
-          "name": "Professor's Research",
-          "set": "P-A",
-          "number": "7"
-        },
-        {
-          "id": "C1-126",
-          "count": 2,
-          "name": "Blue's Provocation",
-          "set": "C1",
-          "number": "126"
-        },
-        {
-          "id": "C1-127",
-          "count": 1,
-          "name": "Serena's Choice",
-          "set": "C1",
-          "number": "127"
-        },
-        {
-          "id": "B1-225",
-          "count": 1,
-          "name": "Copycat",
-          "set": "B1",
-          "number": "225"
-        },
-        {
-          "id": "PROMO-A-5",
-          "count": 2,
-          "name": "Poké Ball",
-          "set": "P-A",
-          "number": "5"
-        },
-        {
-          "id": "B1-217",
-          "count": 2,
-          "name": "Flame Patch",
-          "set": "B1",
-          "number": "217"
-        },
-        {
-          "id": "A3-144",
-          "count": 1,
-          "name": "Rare Candy",
-          "set": "A3",
-          "number": "144"
-        },
-        {
-          "id": "B4-155",
-          "count": 1,
-          "name": "Rainbow Cave",
-          "set": "B4",
-          "number": "155"
-        }
-      ],
-      "listSource": "https://play.limitlesstcg.com/tournament/6b04544eada8eea1c94d0d47/player/n7hs4/decklist",
-      "listsSampled": 18,
-      "cardUsage": [
-        {
-          "id": "A4a-10",
-          "usagePct": 100,
-          "modalCount": 2
-        },
-        {
-          "id": "B1-217",
-          "usagePct": 100,
-          "modalCount": 2
-        },
-        {
-          "id": "B2b-8",
-          "usagePct": 100,
-          "modalCount": 2
-        },
-        {
-          "id": "B4-155",
-          "usagePct": 100,
-          "modalCount": 1
-        },
-        {
-          "id": "C1-126",
-          "usagePct": 100,
-          "modalCount": 2
-        },
-        {
-          "id": "C1-18",
-          "usagePct": 100,
-          "modalCount": 2
-        },
-        {
-          "id": "PROMO-A-5",
-          "usagePct": 100,
-          "modalCount": 2
-        },
-        {
-          "id": "B1-225",
-          "usagePct": 94,
-          "modalCount": 1
-        },
-        {
-          "id": "B2b-7",
-          "usagePct": 89,
-          "modalCount": 2
-        },
-        {
-          "id": "C1-127",
-          "usagePct": 83,
-          "modalCount": 1
-        },
-        {
-          "id": "PROMO-A-7",
           "usagePct": 78,
           "modalCount": 2
         },
         {
-          "id": "B1-223",
+          "id": "A2-155",
+          "usagePct": 67,
+          "modalCount": 1
+        },
+        {
+          "id": "A2b-70",
           "usagePct": 56,
           "modalCount": 1
         },
         {
-          "id": "A3-144",
+          "id": "B1-225",
+          "usagePct": 56,
+          "modalCount": 1
+        },
+        {
+          "id": "B4-154",
           "usagePct": 44,
           "modalCount": 1
         },
         {
-          "id": "A2b-8",
-          "usagePct": 17,
+          "id": "A2-147",
+          "usagePct": 22,
           "modalCount": 2
         },
         {
-          "id": "C1-123",
+          "id": "PROMO-A-6",
           "usagePct": 17,
           "modalCount": 1
+        },
+        {
+          "id": "PROMO-B-37",
+          "usagePct": 17,
+          "modalCount": 2
         }
       ]
     },
     {
-      "rank": 10,
-      "previousRank": 9,
+      "rank": 11,
+      "previousRank": 10,
       "name": "Mega Charizard Y ex Entei ex",
       "tier": "A",
-      "wilsonLowerBoundPct": 50.48,
-      "winratePct": 50.59,
-      "sharePct": 12.68,
-      "games": 7085,
-      "record": "3584-3351-150",
+      "wilsonLowerBoundPct": 50.39,
+      "winratePct": 50.45,
+      "sharePct": 12.76,
+      "games": 8152,
+      "record": "4113-3873-166",
       "curatedId": "mega-charizard-entei",
       "cards": [
         {
@@ -1750,7 +1948,7 @@
         }
       ],
       "listSource": "https://play.limitlesstcg.com/tournament/6ae6b6910d00101b48bf3b1c/player/vinsgg/decklist",
-      "listsSampled": 16,
+      "listsSampled": 17,
       "cardUsage": [
         {
           "id": "A4a-10",
@@ -1799,61 +1997,61 @@
         },
         {
           "id": "C1-126",
-          "usagePct": 81,
+          "usagePct": 82,
           "modalCount": 1
         },
         {
           "id": "B1-225",
-          "usagePct": 63,
+          "usagePct": 71,
           "modalCount": 1
         },
         {
           "id": "B4-155",
-          "usagePct": 63,
+          "usagePct": 65,
           "modalCount": 1
         },
         {
           "id": "A2b-70",
-          "usagePct": 44,
-          "modalCount": 1
-        },
-        {
-          "id": "B4-153",
-          "usagePct": 44,
-          "modalCount": 1
-        },
-        {
-          "id": "B1-223",
-          "usagePct": 38,
-          "modalCount": 1
-        },
-        {
-          "id": "A2-147",
-          "usagePct": 31,
-          "modalCount": 1
-        },
-        {
-          "id": "C1-123",
-          "usagePct": 31,
+          "usagePct": 35,
           "modalCount": 1
         },
         {
           "id": "A3a-64",
-          "usagePct": 25,
+          "usagePct": 35,
+          "modalCount": 1
+        },
+        {
+          "id": "B1-223",
+          "usagePct": 35,
+          "modalCount": 1
+        },
+        {
+          "id": "B4-153",
+          "usagePct": 35,
+          "modalCount": 1
+        },
+        {
+          "id": "C1-123",
+          "usagePct": 29,
+          "modalCount": 1
+        },
+        {
+          "id": "A2-147",
+          "usagePct": 24,
           "modalCount": 1
         }
       ]
     },
     {
-      "rank": 11,
-      "previousRank": 13,
+      "rank": 12,
+      "previousRank": 11,
       "name": "Hydreigon Mega Sableye ex",
       "tier": "A",
-      "wilsonLowerBoundPct": 50.42,
-      "winratePct": 55.04,
-      "sharePct": 0.44,
-      "games": 278,
-      "record": "153-118-7",
+      "wilsonLowerBoundPct": 50.27,
+      "winratePct": 54.06,
+      "sharePct": 0.53,
+      "games": 394,
+      "record": "213-172-9",
       "curatedId": "hydreigon-mega-sableye",
       "cards": [
         {
@@ -1956,7 +2154,7 @@
         }
       ],
       "listSource": "https://play.limitlesstcg.com/tournament/6ae727bd0d00101b48bf3da0/player/kirteppat/decklist",
-      "listsSampled": 16,
+      "listsSampled": 17,
       "cardUsage": [
         {
           "id": "A3-144",
@@ -1989,13 +2187,13 @@
           "modalCount": 1
         },
         {
-          "id": "PROMO-A-5",
+          "id": "B4-148",
           "usagePct": 100,
           "modalCount": 2
         },
         {
-          "id": "B4-148",
-          "usagePct": 94,
+          "id": "PROMO-A-5",
+          "usagePct": 100,
           "modalCount": 2
         },
         {
@@ -2004,47 +2202,47 @@
           "modalCount": 1
         },
         {
-          "id": "A2-150",
+          "id": "B2b-69",
           "usagePct": 88,
+          "modalCount": 1
+        },
+        {
+          "id": "A1-225",
+          "usagePct": 82,
+          "modalCount": 1
+        },
+        {
+          "id": "A2-150",
+          "usagePct": 82,
           "modalCount": 1
         },
         {
           "id": "PROMO-A-7",
-          "usagePct": 88,
+          "usagePct": 59,
           "modalCount": 2
         },
         {
-          "id": "A1-225",
-          "usagePct": 81,
-          "modalCount": 1
-        },
-        {
-          "id": "B2b-69",
-          "usagePct": 75,
-          "modalCount": 1
-        },
-        {
           "id": "B2-145",
-          "usagePct": 56,
+          "usagePct": 53,
           "modalCount": 1
         },
         {
-          "id": "B1-151",
-          "usagePct": 25,
+          "id": "B3-147",
+          "usagePct": 18,
           "modalCount": 1
         }
       ]
     },
     {
-      "rank": 12,
-      "previousRank": 11,
+      "rank": 13,
+      "previousRank": 12,
       "name": "Umbreon Mega Absol ex",
       "tier": "A",
-      "wilsonLowerBoundPct": 50.06,
-      "winratePct": 52.68,
-      "sharePct": 1.17,
-      "games": 708,
-      "record": "373-320-15",
+      "wilsonLowerBoundPct": 50.24,
+      "winratePct": 52.82,
+      "sharePct": 1.08,
+      "games": 744,
+      "record": "393-336-15",
       "cards": [
         {
           "id": "B1-184",
@@ -2146,7 +2344,7 @@
         }
       ],
       "listSource": "https://play.limitlesstcg.com/tournament/6af0a90de99f3235a75e42f5/player/soap728/decklist",
-      "listsSampled": 18,
+      "listsSampled": 17,
       "cardUsage": [
         {
           "id": "A2-150",
@@ -2194,228 +2392,52 @@
           "modalCount": 2
         },
         {
-          "id": "A1-225",
-          "usagePct": 83,
+          "id": "A3a-64",
+          "usagePct": 88,
           "modalCount": 1
         },
         {
-          "id": "A3a-64",
-          "usagePct": 83,
+          "id": "A1-225",
+          "usagePct": 82,
           "modalCount": 1
         },
         {
           "id": "C1-127",
-          "usagePct": 78,
+          "usagePct": 82,
           "modalCount": 2
         },
         {
           "id": "A2-146",
-          "usagePct": 61,
+          "usagePct": 65,
           "modalCount": 1
         },
         {
           "id": "B3-147",
-          "usagePct": 56,
+          "usagePct": 59,
           "modalCount": 1
         },
         {
           "id": "A2b-70",
-          "usagePct": 28,
+          "usagePct": 24,
           "modalCount": 1
         },
         {
           "id": "B2-145",
-          "usagePct": 22,
-          "modalCount": 1
-        }
-      ]
-    },
-    {
-      "rank": 13,
-      "previousRank": 10,
-      "name": "Dedenne ex Indeedee ex",
-      "tier": "B",
-      "wilsonLowerBoundPct": 49.84,
-      "winratePct": 52.48,
-      "sharePct": 1.08,
-      "games": 625,
-      "record": "328-281-16",
-      "cards": [
-        {
-          "id": "B3b-24",
-          "count": 2,
-          "name": "Dedenne ex",
-          "set": "B3b",
-          "number": "24"
-        },
-        {
-          "id": "A3-66",
-          "count": 2,
-          "name": "Oricorio",
-          "set": "A3",
-          "number": "66"
-        },
-        {
-          "id": "B1-121",
-          "count": 1,
-          "name": "Indeedee ex",
-          "set": "B1",
-          "number": "121"
-        },
-        {
-          "id": "B2-17",
-          "count": 1,
-          "name": "Teal Mask Ogerpon ex",
-          "set": "B2",
-          "number": "17"
-        },
-        {
-          "id": "PROMO-A-7",
-          "count": 2,
-          "name": "Professor's Research",
-          "set": "P-A",
-          "number": "7"
-        },
-        {
-          "id": "B1-225",
-          "count": 2,
-          "name": "Copycat",
-          "set": "B1",
-          "number": "225"
-        },
-        {
-          "id": "A2-150",
-          "count": 1,
-          "name": "Cyrus",
-          "set": "A2",
-          "number": "150"
-        },
-        {
-          "id": "A1-225",
-          "count": 1,
-          "name": "Sabrina",
-          "set": "A1",
-          "number": "225"
-        },
-        {
-          "id": "PROMO-A-5",
-          "count": 2,
-          "name": "Poké Ball",
-          "set": "P-A",
-          "number": "5"
-        },
-        {
-          "id": "B2-147",
-          "count": 2,
-          "name": "Protective Poncho",
-          "set": "B2",
-          "number": "147"
-        },
-        {
-          "id": "C1-123",
-          "count": 2,
-          "name": "Eviolite",
-          "set": "C1",
-          "number": "123"
-        },
-        {
-          "id": "B3b-64",
-          "count": 2,
-          "name": "Small Balloon",
-          "set": "B3b",
-          "number": "64"
-        }
-      ],
-      "listSource": "https://play.limitlesstcg.com/tournament/6b03615bada8eea1c94d0752/player/semant1c24/decklist",
-      "listsSampled": 14,
-      "cardUsage": [
-        {
-          "id": "A3-66",
-          "usagePct": 100,
-          "modalCount": 2
-        },
-        {
-          "id": "B1-121",
-          "usagePct": 100,
-          "modalCount": 2
-        },
-        {
-          "id": "B1-225",
-          "usagePct": 100,
-          "modalCount": 2
-        },
-        {
-          "id": "B3b-24",
-          "usagePct": 100,
-          "modalCount": 2
-        },
-        {
-          "id": "B3b-64",
-          "usagePct": 100,
-          "modalCount": 2
-        },
-        {
-          "id": "PROMO-A-5",
-          "usagePct": 100,
-          "modalCount": 2
-        },
-        {
-          "id": "PROMO-A-7",
-          "usagePct": 100,
-          "modalCount": 2
-        },
-        {
-          "id": "C1-123",
-          "usagePct": 93,
-          "modalCount": 2
-        },
-        {
-          "id": "A2-150",
-          "usagePct": 86,
-          "modalCount": 1
-        },
-        {
-          "id": "B2-147",
-          "usagePct": 71,
-          "modalCount": 2
-        },
-        {
-          "id": "A2-147",
-          "usagePct": 57,
-          "modalCount": 1
-        },
-        {
-          "id": "B2-154",
-          "usagePct": 57,
-          "modalCount": 1
-        },
-        {
-          "id": "B2-17",
-          "usagePct": 36,
-          "modalCount": 1
-        },
-        {
-          "id": "B4-149",
-          "usagePct": 36,
-          "modalCount": 1
-        },
-        {
-          "id": "C1-127",
-          "usagePct": 36,
+          "usagePct": 18,
           "modalCount": 1
         }
       ]
     },
     {
       "rank": 14,
-      "previousRank": 12,
+      "previousRank": 14,
       "name": "Mega Sceptile ex Greninja",
       "tier": "B",
-      "wilsonLowerBoundPct": 49.57,
-      "winratePct": 50.94,
-      "sharePct": 2.18,
-      "games": 1276,
-      "record": "650-591-35",
+      "wilsonLowerBoundPct": 49.79,
+      "winratePct": 51.05,
+      "sharePct": 2.12,
+      "games": 1426,
+      "record": "728-660-38",
       "curatedId": "mega-sceptile-greninja",
       "cards": [
         {
@@ -2609,217 +2631,14 @@
     },
     {
       "rank": 15,
-      "previousRank": 20,
-      "name": "Dragonair Mega Rayquaza ex",
-      "tier": "B",
-      "wilsonLowerBoundPct": 49.09,
-      "winratePct": 51.95,
-      "sharePct": 0.85,
-      "games": 512,
-      "record": "266-231-15",
-      "cards": [
-        {
-          "id": "C1-98",
-          "count": 2,
-          "name": "Dratini",
-          "set": "C1",
-          "number": "98"
-        },
-        {
-          "id": "B4-117",
-          "count": 2,
-          "name": "Dragonair",
-          "set": "B4",
-          "number": "117"
-        },
-        {
-          "id": "B3a-54",
-          "count": 2,
-          "name": "Gouging Fire",
-          "set": "B3a",
-          "number": "54"
-        },
-        {
-          "id": "B4-120",
-          "count": 1,
-          "name": "Mega Rayquaza ex",
-          "set": "B4",
-          "number": "120"
-        },
-        {
-          "id": "PROMO-A-7",
-          "count": 2,
-          "name": "Professor's Research",
-          "set": "P-A",
-          "number": "7"
-        },
-        {
-          "id": "B1-225",
-          "count": 2,
-          "name": "Copycat",
-          "set": "B1",
-          "number": "225"
-        },
-        {
-          "id": "B3a-72",
-          "count": 1,
-          "name": "Professor Sada",
-          "set": "B3a",
-          "number": "72"
-        },
-        {
-          "id": "A1-225",
-          "count": 1,
-          "name": "Sabrina",
-          "set": "A1",
-          "number": "225"
-        },
-        {
-          "id": "A2b-70",
-          "count": 1,
-          "name": "Pokémon Center Lady",
-          "set": "A2b",
-          "number": "70"
-        },
-        {
-          "id": "C1-127",
-          "count": 1,
-          "name": "Serena's Choice",
-          "set": "C1",
-          "number": "127"
-        },
-        {
-          "id": "PROMO-A-5",
-          "count": 2,
-          "name": "Poké Ball",
-          "set": "P-A",
-          "number": "5"
-        },
-        {
-          "id": "B3a-69",
-          "count": 1,
-          "name": "Ancient Booster Energy Capsule",
-          "set": "B3a",
-          "number": "69"
-        },
-        {
-          "id": "B4-155",
-          "count": 2,
-          "name": "Rainbow Cave",
-          "set": "B4",
-          "number": "155"
-        }
-      ],
-      "listSource": "https://play.limitlesstcg.com/tournament/6b03b413ada8eea1c94d0a1a/player/pauk55/decklist",
-      "listsSampled": 15,
-      "cardUsage": [
-        {
-          "id": "B1-225",
-          "usagePct": 100,
-          "modalCount": 2
-        },
-        {
-          "id": "B4-117",
-          "usagePct": 100,
-          "modalCount": 2
-        },
-        {
-          "id": "B4-120",
-          "usagePct": 100,
-          "modalCount": 1
-        },
-        {
-          "id": "B4-155",
-          "usagePct": 100,
-          "modalCount": 2
-        },
-        {
-          "id": "PROMO-A-5",
-          "usagePct": 100,
-          "modalCount": 2
-        },
-        {
-          "id": "PROMO-A-7",
-          "usagePct": 100,
-          "modalCount": 2
-        },
-        {
-          "id": "A1-225",
-          "usagePct": 93,
-          "modalCount": 1
-        },
-        {
-          "id": "A2b-70",
-          "usagePct": 80,
-          "modalCount": 1
-        },
-        {
-          "id": "C1-98",
-          "usagePct": 67,
-          "modalCount": 2
-        },
-        {
-          "id": "B3a-54",
-          "usagePct": 60,
-          "modalCount": 2
-        },
-        {
-          "id": "B3a-72",
-          "usagePct": 53,
-          "modalCount": 1
-        },
-        {
-          "id": "C1-127",
-          "usagePct": 53,
-          "modalCount": 1
-        },
-        {
-          "id": "B3a-69",
-          "usagePct": 40,
-          "modalCount": 1
-        },
-        {
-          "id": "B3b-64",
-          "usagePct": 33,
-          "modalCount": 1
-        },
-        {
-          "id": "B4-124",
-          "usagePct": 33,
-          "modalCount": 2
-        },
-        {
-          "id": "A2-150",
-          "usagePct": 27,
-          "modalCount": 1
-        },
-        {
-          "id": "C1-123",
-          "usagePct": 27,
-          "modalCount": 2
-        },
-        {
-          "id": "B2b-51",
-          "usagePct": 20,
-          "modalCount": 2
-        },
-        {
-          "id": "B3-147",
-          "usagePct": 20,
-          "modalCount": 1
-        }
-      ]
-    },
-    {
-      "rank": 16,
-      "previousRank": 15,
+      "previousRank": 16,
       "name": "Mega Lucario ex Lucario",
       "tier": "B",
-      "wilsonLowerBoundPct": 48.97,
-      "winratePct": 50.22,
-      "sharePct": 5.02,
-      "games": 2672,
-      "record": "1342-1296-34",
+      "wilsonLowerBoundPct": 49.34,
+      "winratePct": 50.53,
+      "sharePct": 4.96,
+      "games": 3016,
+      "record": "1524-1456-36",
       "curatedId": "mega-lucario",
       "cards": [
         {
@@ -2936,7 +2755,7 @@
         }
       ],
       "listSource": "https://play.limitlesstcg.com/tournament/6ae7fbcb0d00101b48bf45b5/player/hectordf/decklist",
-      "listsSampled": 11,
+      "listsSampled": 10,
       "cardUsage": [
         {
           "id": "A2-150",
@@ -2964,6 +2783,11 @@
           "modalCount": 1
         },
         {
+          "id": "B3-78",
+          "usagePct": 100,
+          "modalCount": 1
+        },
+        {
           "id": "B3-81",
           "usagePct": 100,
           "modalCount": 2
@@ -2979,82 +2803,283 @@
           "modalCount": 2
         },
         {
-          "id": "B3-78",
-          "usagePct": 91,
+          "id": "C1-127",
+          "usagePct": 90,
           "modalCount": 1
         },
         {
           "id": "PROMO-A-2",
-          "usagePct": 91,
-          "modalCount": 1
-        },
-        {
-          "id": "C1-127",
-          "usagePct": 82,
+          "usagePct": 80,
           "modalCount": 1
         },
         {
           "id": "A2-91",
-          "usagePct": 73,
-          "modalCount": 1
-        },
-        {
-          "id": "B3-147",
-          "usagePct": 73,
-          "modalCount": 1
-        },
-        {
-          "id": "B3-79",
-          "usagePct": 73,
-          "modalCount": 1
-        },
-        {
-          "id": "A1-154",
-          "usagePct": 64,
+          "usagePct": 70,
           "modalCount": 1
         },
         {
           "id": "B2-145",
-          "usagePct": 64,
+          "usagePct": 70,
           "modalCount": 1
         },
         {
-          "id": "A1-225",
-          "usagePct": 45,
+          "id": "B3-147",
+          "usagePct": 70,
+          "modalCount": 1
+        },
+        {
+          "id": "B3-79",
+          "usagePct": 70,
+          "modalCount": 1
+        },
+        {
+          "id": "A1-154",
+          "usagePct": 60,
           "modalCount": 1
         },
         {
           "id": "A2b-70",
-          "usagePct": 45,
+          "usagePct": 50,
+          "modalCount": 1
+        },
+        {
+          "id": "A1-225",
+          "usagePct": 40,
           "modalCount": 1
         },
         {
           "id": "A2b-42",
-          "usagePct": 27,
+          "usagePct": 30,
           "modalCount": 1
         },
         {
           "id": "B2-147",
-          "usagePct": 27,
+          "usagePct": 30,
           "modalCount": 1
         },
         {
           "id": "B3-86",
-          "usagePct": 27,
+          "usagePct": 30,
+          "modalCount": 1
+        },
+        {
+          "id": "B3b-64",
+          "usagePct": 20,
+          "modalCount": 1
+        }
+      ]
+    },
+    {
+      "rank": 16,
+      "previousRank": 19,
+      "name": "Miraidon ex Magnezone",
+      "tier": "B",
+      "wilsonLowerBoundPct": 48.76,
+      "winratePct": 51.28,
+      "sharePct": 1.12,
+      "games": 743,
+      "record": "381-346-16",
+      "curatedId": "miraidon-magnezone",
+      "cards": [
+        {
+          "id": "B1a-24",
+          "count": 2,
+          "name": "Magnemite",
+          "set": "B1a",
+          "number": "24"
+        },
+        {
+          "id": "A1-98",
+          "count": 2,
+          "name": "Magneton",
+          "set": "A1",
+          "number": "98"
+        },
+        {
+          "id": "B1a-26",
+          "count": 1,
+          "name": "Magnezone",
+          "set": "B1a",
+          "number": "26"
+        },
+        {
+          "id": "B3a-19",
+          "count": 2,
+          "name": "Miraidon ex",
+          "set": "B3a",
+          "number": "19"
+        },
+        {
+          "id": "A3a-21",
+          "count": 2,
+          "name": "Zeraora",
+          "set": "A3a",
+          "number": "21"
+        },
+        {
+          "id": "PROMO-A-7",
+          "count": 2,
+          "name": "Professor's Research",
+          "set": "P-A",
+          "number": "7"
+        },
+        {
+          "id": "B3a-73",
+          "count": 1,
+          "name": "Professor Turo",
+          "set": "B3a",
+          "number": "73"
+        },
+        {
+          "id": "B1-225",
+          "count": 1,
+          "name": "Copycat",
+          "set": "B1",
+          "number": "225"
+        },
+        {
+          "id": "A2-150",
+          "count": 1,
+          "name": "Cyrus",
+          "set": "A2",
+          "number": "150"
+        },
+        {
+          "id": "B1-226",
+          "count": 1,
+          "name": "Lisia",
+          "set": "B1",
+          "number": "226"
+        },
+        {
+          "id": "B1a-68",
+          "count": 1,
+          "name": "Clemont",
+          "set": "B1a",
+          "number": "68"
+        },
+        {
+          "id": "A1-225",
+          "count": 1,
+          "name": "Sabrina",
+          "set": "A1",
+          "number": "225"
+        },
+        {
+          "id": "PROMO-A-5",
+          "count": 2,
+          "name": "Poké Ball",
+          "set": "P-A",
+          "number": "5"
+        },
+        {
+          "id": "A2-147",
+          "count": 1,
+          "name": "Giant Cape",
+          "set": "A2",
+          "number": "147"
+        }
+      ],
+      "listSource": "https://play.limitlesstcg.com/tournament/6ae25e2222fd412b92a4ee06/player/brendon68/decklist",
+      "listsSampled": 17,
+      "cardUsage": [
+        {
+          "id": "A1-98",
+          "usagePct": 100,
+          "modalCount": 2
+        },
+        {
+          "id": "B1a-24",
+          "usagePct": 100,
+          "modalCount": 2
+        },
+        {
+          "id": "B1a-26",
+          "usagePct": 100,
+          "modalCount": 1
+        },
+        {
+          "id": "B1a-68",
+          "usagePct": 100,
+          "modalCount": 1
+        },
+        {
+          "id": "B3a-19",
+          "usagePct": 100,
+          "modalCount": 2
+        },
+        {
+          "id": "B3a-73",
+          "usagePct": 100,
+          "modalCount": 1
+        },
+        {
+          "id": "PROMO-A-5",
+          "usagePct": 100,
+          "modalCount": 2
+        },
+        {
+          "id": "PROMO-A-7",
+          "usagePct": 100,
+          "modalCount": 2
+        },
+        {
+          "id": "A2-150",
+          "usagePct": 94,
+          "modalCount": 1
+        },
+        {
+          "id": "B1-226",
+          "usagePct": 94,
+          "modalCount": 1
+        },
+        {
+          "id": "A3a-21",
+          "usagePct": 88,
+          "modalCount": 2
+        },
+        {
+          "id": "B1-225",
+          "usagePct": 82,
+          "modalCount": 1
+        },
+        {
+          "id": "A1-225",
+          "usagePct": 76,
+          "modalCount": 1
+        },
+        {
+          "id": "A2-147",
+          "usagePct": 71,
+          "modalCount": 1
+        },
+        {
+          "id": "C1-127",
+          "usagePct": 41,
+          "modalCount": 1
+        },
+        {
+          "id": "A3-66",
+          "usagePct": 29,
+          "modalCount": 1
+        },
+        {
+          "id": "C1-123",
+          "usagePct": 24,
           "modalCount": 1
         }
       ]
     },
     {
       "rank": 17,
-      "previousRank": 14,
+      "previousRank": 17,
       "name": "Mega Manectric ex Heliolisk",
       "tier": "B",
-      "wilsonLowerBoundPct": 48.95,
-      "winratePct": 50.44,
-      "sharePct": 3.02,
-      "games": 1711,
-      "record": "863-818-30",
+      "wilsonLowerBoundPct": 48.75,
+      "winratePct": 50.19,
+      "sharePct": 2.84,
+      "games": 1827,
+      "record": "917-879-31",
       "curatedId": "mega-manectric-heliolisk",
       "cards": [
         {
@@ -3204,12 +3229,12 @@
         },
         {
           "id": "B3b-65",
-          "usagePct": 78,
+          "usagePct": 72,
           "modalCount": 1
         },
         {
           "id": "A1-225",
-          "usagePct": 72,
+          "usagePct": 67,
           "modalCount": 1
         },
         {
@@ -3224,21 +3249,26 @@
         },
         {
           "id": "B3-147",
-          "usagePct": 28,
+          "usagePct": 33,
+          "modalCount": 1
+        },
+        {
+          "id": "A3a-64",
+          "usagePct": 17,
           "modalCount": 1
         }
       ]
     },
     {
       "rank": 18,
-      "previousRank": 16,
-      "name": "Giratina ex Dragonair",
+      "previousRank": 15,
+      "name": "Dragonair Mega Rayquaza ex",
       "tier": "B",
-      "wilsonLowerBoundPct": 48.58,
-      "winratePct": 49.82,
-      "sharePct": 3.42,
-      "games": 1985,
-      "record": "989-958-38",
+      "wilsonLowerBoundPct": 48.47,
+      "winratePct": 51.09,
+      "sharePct": 0.95,
+      "games": 644,
+      "record": "329-299-16",
       "cards": [
         {
           "id": "C1-98",
@@ -3255,18 +3285,25 @@
           "number": "117"
         },
         {
-          "id": "C1-101",
+          "id": "B3a-54",
           "count": 2,
-          "name": "Giratina ex",
-          "set": "C1",
-          "number": "101"
+          "name": "Gouging Fire",
+          "set": "B3a",
+          "number": "54"
         },
         {
-          "id": "B4-124",
+          "id": "B4-120",
           "count": 1,
-          "name": "Drampa",
+          "name": "Mega Rayquaza ex",
           "set": "B4",
-          "number": "124"
+          "number": "120"
+        },
+        {
+          "id": "PROMO-A-7",
+          "count": 2,
+          "name": "Professor's Research",
+          "set": "P-A",
+          "number": "7"
         },
         {
           "id": "B1-225",
@@ -3276,11 +3313,11 @@
           "number": "225"
         },
         {
-          "id": "PROMO-A-7",
-          "count": 2,
-          "name": "Professor's Research",
-          "set": "P-A",
-          "number": "7"
+          "id": "B3a-72",
+          "count": 1,
+          "name": "Professor Sada",
+          "set": "B3a",
+          "number": "72"
         },
         {
           "id": "A1-225",
@@ -3311,18 +3348,11 @@
           "number": "5"
         },
         {
-          "id": "B3-147",
+          "id": "B3a-69",
           "count": 1,
-          "name": "Field Blower",
-          "set": "B3",
-          "number": "147"
-        },
-        {
-          "id": "C1-123",
-          "count": 1,
-          "name": "Eviolite",
-          "set": "C1",
-          "number": "123"
+          "name": "Ancient Booster Energy Capsule",
+          "set": "B3a",
+          "number": "69"
         },
         {
           "id": "B4-155",
@@ -3332,8 +3362,8 @@
           "number": "155"
         }
       ],
-      "listSource": "https://play.limitlesstcg.com/tournament/6aebb4d60c463890f304b691/player/lightxz/decklist",
-      "listsSampled": 16,
+      "listSource": "https://play.limitlesstcg.com/tournament/6b03b413ada8eea1c94d0a1a/player/pauk55/decklist",
+      "listsSampled": 15,
       "cardUsage": [
         {
           "id": "B1-225",
@@ -3346,19 +3376,14 @@
           "modalCount": 2
         },
         {
+          "id": "B4-120",
+          "usagePct": 100,
+          "modalCount": 1
+        },
+        {
           "id": "B4-155",
           "usagePct": 100,
           "modalCount": 2
-        },
-        {
-          "id": "C1-101",
-          "usagePct": 100,
-          "modalCount": 2
-        },
-        {
-          "id": "C1-123",
-          "usagePct": 100,
-          "modalCount": 1
         },
         {
           "id": "PROMO-A-5",
@@ -3372,262 +3397,86 @@
         },
         {
           "id": "A1-225",
-          "usagePct": 88,
+          "usagePct": 87,
           "modalCount": 1
         },
         {
           "id": "A2b-70",
-          "usagePct": 88,
+          "usagePct": 80,
           "modalCount": 1
         },
         {
-          "id": "B4-124",
-          "usagePct": 88,
-          "modalCount": 1
+          "id": "B3a-54",
+          "usagePct": 67,
+          "modalCount": 2
         },
         {
-          "id": "B3-147",
-          "usagePct": 81,
-          "modalCount": 1
-        },
-        {
-          "id": "C1-127",
-          "usagePct": 81,
+          "id": "B3a-72",
+          "usagePct": 60,
           "modalCount": 1
         },
         {
           "id": "C1-98",
-          "usagePct": 69,
+          "usagePct": 60,
           "modalCount": 2
         },
         {
+          "id": "C1-127",
+          "usagePct": 47,
+          "modalCount": 1
+        },
+        {
+          "id": "B3a-69",
+          "usagePct": 40,
+          "modalCount": 1
+        },
+        {
           "id": "A2-150",
-          "usagePct": 38,
+          "usagePct": 33,
+          "modalCount": 1
+        },
+        {
+          "id": "B3b-64",
+          "usagePct": 33,
+          "modalCount": 1
+        },
+        {
+          "id": "B4-124",
+          "usagePct": 33,
+          "modalCount": 2
+        },
+        {
+          "id": "C1-123",
+          "usagePct": 27,
+          "modalCount": 2
+        },
+        {
+          "id": "B2b-51",
+          "usagePct": 20,
+          "modalCount": 2
+        },
+        {
+          "id": "B3-147",
+          "usagePct": 20,
           "modalCount": 1
         },
         {
           "id": "B4-116",
-          "usagePct": 19,
+          "usagePct": 20,
           "modalCount": 2
         }
       ]
     },
     {
       "rank": 19,
-      "previousRank": 19,
-      "name": "Miraidon ex Magnezone",
-      "tier": "B",
-      "wilsonLowerBoundPct": 48.58,
-      "winratePct": 51.13,
-      "sharePct": 1.19,
-      "games": 710,
-      "record": "363-331-16",
-      "curatedId": "miraidon-magnezone",
-      "cards": [
-        {
-          "id": "B1a-24",
-          "count": 2,
-          "name": "Magnemite",
-          "set": "B1a",
-          "number": "24"
-        },
-        {
-          "id": "A1-98",
-          "count": 2,
-          "name": "Magneton",
-          "set": "A1",
-          "number": "98"
-        },
-        {
-          "id": "B1a-26",
-          "count": 1,
-          "name": "Magnezone",
-          "set": "B1a",
-          "number": "26"
-        },
-        {
-          "id": "B3a-19",
-          "count": 2,
-          "name": "Miraidon ex",
-          "set": "B3a",
-          "number": "19"
-        },
-        {
-          "id": "A3a-21",
-          "count": 2,
-          "name": "Zeraora",
-          "set": "A3a",
-          "number": "21"
-        },
-        {
-          "id": "PROMO-A-7",
-          "count": 2,
-          "name": "Professor's Research",
-          "set": "P-A",
-          "number": "7"
-        },
-        {
-          "id": "B3a-73",
-          "count": 1,
-          "name": "Professor Turo",
-          "set": "B3a",
-          "number": "73"
-        },
-        {
-          "id": "B1-225",
-          "count": 1,
-          "name": "Copycat",
-          "set": "B1",
-          "number": "225"
-        },
-        {
-          "id": "A2-150",
-          "count": 1,
-          "name": "Cyrus",
-          "set": "A2",
-          "number": "150"
-        },
-        {
-          "id": "B1-226",
-          "count": 1,
-          "name": "Lisia",
-          "set": "B1",
-          "number": "226"
-        },
-        {
-          "id": "B1a-68",
-          "count": 1,
-          "name": "Clemont",
-          "set": "B1a",
-          "number": "68"
-        },
-        {
-          "id": "A1-225",
-          "count": 1,
-          "name": "Sabrina",
-          "set": "A1",
-          "number": "225"
-        },
-        {
-          "id": "PROMO-A-5",
-          "count": 2,
-          "name": "Poké Ball",
-          "set": "P-A",
-          "number": "5"
-        },
-        {
-          "id": "A2-147",
-          "count": 1,
-          "name": "Giant Cape",
-          "set": "A2",
-          "number": "147"
-        }
-      ],
-      "listSource": "https://play.limitlesstcg.com/tournament/6ae25e2222fd412b92a4ee06/player/brendon68/decklist",
-      "listsSampled": 18,
-      "cardUsage": [
-        {
-          "id": "A1-98",
-          "usagePct": 100,
-          "modalCount": 2
-        },
-        {
-          "id": "B1a-24",
-          "usagePct": 100,
-          "modalCount": 2
-        },
-        {
-          "id": "B1a-26",
-          "usagePct": 100,
-          "modalCount": 1
-        },
-        {
-          "id": "B1a-68",
-          "usagePct": 100,
-          "modalCount": 1
-        },
-        {
-          "id": "B3a-19",
-          "usagePct": 100,
-          "modalCount": 2
-        },
-        {
-          "id": "B3a-73",
-          "usagePct": 100,
-          "modalCount": 1
-        },
-        {
-          "id": "PROMO-A-5",
-          "usagePct": 100,
-          "modalCount": 2
-        },
-        {
-          "id": "PROMO-A-7",
-          "usagePct": 100,
-          "modalCount": 2
-        },
-        {
-          "id": "A2-150",
-          "usagePct": 94,
-          "modalCount": 1
-        },
-        {
-          "id": "B1-226",
-          "usagePct": 94,
-          "modalCount": 1
-        },
-        {
-          "id": "A3a-21",
-          "usagePct": 89,
-          "modalCount": 2
-        },
-        {
-          "id": "B1-225",
-          "usagePct": 89,
-          "modalCount": 1
-        },
-        {
-          "id": "A1-225",
-          "usagePct": 72,
-          "modalCount": 1
-        },
-        {
-          "id": "A2-147",
-          "usagePct": 67,
-          "modalCount": 1
-        },
-        {
-          "id": "C1-127",
-          "usagePct": 33,
-          "modalCount": 1
-        },
-        {
-          "id": "A3-66",
-          "usagePct": 28,
-          "modalCount": 1
-        },
-        {
-          "id": "C1-123",
-          "usagePct": 22,
-          "modalCount": 1
-        },
-        {
-          "id": "A2b-70",
-          "usagePct": 17,
-          "modalCount": 1
-        }
-      ]
-    },
-    {
-      "rank": 20,
-      "previousRank": 17,
+      "previousRank": 20,
       "name": "Umbreon Mega Sableye ex",
       "tier": "B",
-      "wilsonLowerBoundPct": 48.35,
-      "winratePct": 50.55,
-      "sharePct": 1.3,
-      "games": 819,
-      "record": "414-385-20",
+      "wilsonLowerBoundPct": 48.29,
+      "winratePct": 50.48,
+      "sharePct": 1.19,
+      "games": 842,
+      "record": "425-397-20",
       "cards": [
         {
           "id": "B1-184",
@@ -3834,6 +3683,189 @@
           "id": "A2-110",
           "usagePct": 16,
           "modalCount": 1
+        }
+      ]
+    },
+    {
+      "rank": 20,
+      "previousRank": 18,
+      "name": "Giratina ex Dragonair",
+      "tier": "B",
+      "wilsonLowerBoundPct": 48.13,
+      "winratePct": 49.34,
+      "sharePct": 3.12,
+      "games": 2041,
+      "record": "1007-995-39",
+      "cards": [
+        {
+          "id": "C1-98",
+          "count": 2,
+          "name": "Dratini",
+          "set": "C1",
+          "number": "98"
+        },
+        {
+          "id": "B4-117",
+          "count": 2,
+          "name": "Dragonair",
+          "set": "B4",
+          "number": "117"
+        },
+        {
+          "id": "C1-101",
+          "count": 2,
+          "name": "Giratina ex",
+          "set": "C1",
+          "number": "101"
+        },
+        {
+          "id": "B4-124",
+          "count": 1,
+          "name": "Drampa",
+          "set": "B4",
+          "number": "124"
+        },
+        {
+          "id": "B1-225",
+          "count": 2,
+          "name": "Copycat",
+          "set": "B1",
+          "number": "225"
+        },
+        {
+          "id": "PROMO-A-7",
+          "count": 2,
+          "name": "Professor's Research",
+          "set": "P-A",
+          "number": "7"
+        },
+        {
+          "id": "A1-225",
+          "count": 1,
+          "name": "Sabrina",
+          "set": "A1",
+          "number": "225"
+        },
+        {
+          "id": "A2b-70",
+          "count": 1,
+          "name": "Pokémon Center Lady",
+          "set": "A2b",
+          "number": "70"
+        },
+        {
+          "id": "C1-127",
+          "count": 1,
+          "name": "Serena's Choice",
+          "set": "C1",
+          "number": "127"
+        },
+        {
+          "id": "PROMO-A-5",
+          "count": 2,
+          "name": "Poké Ball",
+          "set": "P-A",
+          "number": "5"
+        },
+        {
+          "id": "B3-147",
+          "count": 1,
+          "name": "Field Blower",
+          "set": "B3",
+          "number": "147"
+        },
+        {
+          "id": "C1-123",
+          "count": 1,
+          "name": "Eviolite",
+          "set": "C1",
+          "number": "123"
+        },
+        {
+          "id": "B4-155",
+          "count": 2,
+          "name": "Rainbow Cave",
+          "set": "B4",
+          "number": "155"
+        }
+      ],
+      "listSource": "https://play.limitlesstcg.com/tournament/6aebb4d60c463890f304b691/player/lightxz/decklist",
+      "listsSampled": 16,
+      "cardUsage": [
+        {
+          "id": "B1-225",
+          "usagePct": 100,
+          "modalCount": 2
+        },
+        {
+          "id": "B4-117",
+          "usagePct": 100,
+          "modalCount": 2
+        },
+        {
+          "id": "B4-155",
+          "usagePct": 100,
+          "modalCount": 2
+        },
+        {
+          "id": "C1-101",
+          "usagePct": 100,
+          "modalCount": 2
+        },
+        {
+          "id": "C1-123",
+          "usagePct": 100,
+          "modalCount": 1
+        },
+        {
+          "id": "PROMO-A-5",
+          "usagePct": 100,
+          "modalCount": 2
+        },
+        {
+          "id": "PROMO-A-7",
+          "usagePct": 100,
+          "modalCount": 2
+        },
+        {
+          "id": "A1-225",
+          "usagePct": 88,
+          "modalCount": 1
+        },
+        {
+          "id": "A2b-70",
+          "usagePct": 88,
+          "modalCount": 1
+        },
+        {
+          "id": "B4-124",
+          "usagePct": 88,
+          "modalCount": 1
+        },
+        {
+          "id": "B3-147",
+          "usagePct": 81,
+          "modalCount": 1
+        },
+        {
+          "id": "C1-127",
+          "usagePct": 81,
+          "modalCount": 1
+        },
+        {
+          "id": "C1-98",
+          "usagePct": 69,
+          "modalCount": 2
+        },
+        {
+          "id": "A2-150",
+          "usagePct": 38,
+          "modalCount": 1
+        },
+        {
+          "id": "B4-116",
+          "usagePct": 19,
+          "modalCount": 2
         }
       ]
     }
