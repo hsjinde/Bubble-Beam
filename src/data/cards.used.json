@@ -191,6 +191,18 @@
     "imageUrl": "https://cdn.pokemon-tcg.exchange/images/cards-by-set/A4/21.webp",
     "deckBuilderNr": 877
   },
+  "A4-32": {
+    "id": "A4-32",
+    "nameEN": "Magby",
+    "imageUrl": "https://cdn.pokemon-tcg.exchange/images/cards-by-set/A4/32.webp",
+    "deckBuilderNr": 888
+  },
+  "A4-66": {
+    "id": "A4-66",
+    "nameEN": "Pichu",
+    "imageUrl": "https://cdn.pokemon-tcg.exchange/images/cards-by-set/A4/66.webp",
+    "deckBuilderNr": 922
+  },
   "A4-120": {
     "id": "A4-120",
     "nameEN": "Absol",
@@ -641,6 +653,24 @@
     "imageUrl": "https://cdn.pokemon-tcg.exchange/images/cards-by-set/B3b/24.webp",
     "deckBuilderNr": 1922
   },
+  "B3b-31": {
+    "id": "B3b-31",
+    "nameEN": "Carbink",
+    "imageUrl": "https://cdn.pokemon-tcg.exchange/images/cards-by-set/B3b/31.webp",
+    "deckBuilderNr": 1929
+  },
+  "B3b-32": {
+    "id": "B3b-32",
+    "nameEN": "Mega Diancie ex",
+    "imageUrl": "https://cdn.pokemon-tcg.exchange/images/cards-by-set/B3b/32.webp",
+    "deckBuilderNr": 1930
+  },
+  "B3b-35": {
+    "id": "B3b-35",
+    "nameEN": "Flutter Mane",
+    "imageUrl": "https://cdn.pokemon-tcg.exchange/images/cards-by-set/B3b/35.webp",
+    "deckBuilderNr": 1933
+  },
   "B3b-41": {
     "id": "B3b-41",
     "nameEN": "Mega Sableye ex",
@@ -761,6 +791,12 @@
     "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C1/C1_018_EN.webp",
     "deckBuilderNr": 2195
   },
+  "C1-56": {
+    "id": "C1-56",
+    "nameEN": "Mega Mewtwo X ex",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C1/C1_056_EN.webp",
+    "deckBuilderNr": 2233
+  },
   "C1-84": {
     "id": "C1-84",
     "nameEN": "Umbreon",
@@ -772,12 +808,6 @@
     "nameEN": "Dratini",
     "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C1/C1_098_EN.webp",
     "deckBuilderNr": 2275
-  },
-  "C1-101": {
-    "id": "C1-101",
-    "nameEN": "Giratina ex",
-    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C1/C1_101_EN.webp",
-    "deckBuilderNr": 2278
   },
   "C1-123": {
     "id": "C1-123",

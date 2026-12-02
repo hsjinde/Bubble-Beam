@@ -3,7 +3,7 @@
 給下一個接手的人（Claude Code 或 `agy`）。這份檔案記錄目前的 UI／前端品質狀態與待辦，
 每輪工作結束時更新它，不要讓它過期。
 
-最後更新：2026-11-30
+最後更新：2026-12-02
 
 ---
 
@@ -824,6 +824,24 @@ CLAUDE.md 與 skill 寫的「約 40 次、~30s」是加入取樣前的數字，�
 
 **⚠ 這輪 github.com DNS 解析失敗，沒有 `git fetch`，只在本機 commit、沒有 push，所以還沒上線。**
 網路恢復後要先 pull；如果遠端也改過 `meta.json`，名次基準要由人決定。
+
+---
+
+## 2026-12-02 這輪：排行榜更新（`/tcg-pocket-tier-list`）
+
+升降箭頭以 11-30 為基準：3 升、4 降、12 持平、1 新進。前四名仍是 S 段那四副，`Mega Altaria ex Espeon`（53.77%）
+續居第一，`Magnezone Miraidon ex` 與 `Mega Altaria ex Greninja` 互換 #2／#3。新進榜 #19 `Mega Mewtwo X ex Mega Diancie ex`。
+20 列全繁中，不用補譯名。
+
+- 新進那副沒有能量設定（QR 原本只出 19 張）：查 Limitless 卡片頁招式費用，Mega Mewtwo X ex（C1-56）`PPC`、
+  Flutter Mane（B3b-35）`PC`、Carbink（B3b-31）`P`、Mega Diancie ex（B3b-32）全無色 → `deck-energy.json` 補 `["Psychic"]`，QR 20/20。
+- 策展 tier 26 副全部不變；`indeedee-giratina` 仍不在資料裡，tier 未動。
+- 採用率文案改兩處（使用者同意後套用）：蜂女王頁 Serena's Choice 78→80%、赤日 67→60%、Mars 22→30%（取樣 9→10 份）；
+  光電傘蜥頁優雅披風 72→76%、娜姿 67→71%、除障器 33→29%、落雷獸 promo／B2b 67／33→65／35%（取樣 18→17 份）。
+  胡帕頁 64%／36% 與本輪一致。
+
+驗證：`subset-cards.mjs --check`（145 張）與 `generate-deck-qr.mjs --check` 乾淨。瀏覽器實測 `/decks`：資料日期 2026-12-02
+（對照 11-30）、20 列全繁中、展開新進的 Mega Mewtwo X 那列有卡圖與 QR、0 破圖。`git fetch` 成功（與 origin/master 同步），只在本機 commit、未 push。
 
 ---
 
