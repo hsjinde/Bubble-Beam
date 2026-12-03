@@ -3,7 +3,7 @@
 給下一個接手的人（Claude Code 或 `agy`）。這份檔案記錄目前的 UI／前端品質狀態與待辦，
 每輪工作結束時更新它，不要讓它過期。
 
-最後更新：2026-12-02
+最後更新：2026-12-03
 
 ---
 
@@ -824,6 +824,23 @@ CLAUDE.md 與 skill 寫的「約 40 次、~30s」是加入取樣前的數字，�
 
 **⚠ 這輪 github.com DNS 解析失敗，沒有 `git fetch`，只在本機 commit、沒有 push，所以還沒上線。**
 網路恢復後要先 pull；如果遠端也改過 `meta.json`，名次基準要由人決定。
+
+---
+
+## 2026-12-03 這輪：排行榜更新（排程任務，`/tcg-pocket-tier-list`）
+
+升降箭頭以 12-02 為基準：3 升、2 降、15 持平、0 新進／0 掉榜。前四名仍是 S 段那四副，`Mega Altaria ex Espeon`（53.72%）
+續居第一，`Mega Altaria ex Greninja` 與 `Magnezone Miraidon ex` 再度互換回 #2／#3；`Vespiquen ex Shuckle ex` 7→5、
+`Entei ex Charizard` 5→8。20 列全繁中，不用補譯名；QR 20/20。
+
+- 策展 tier 26 副全部不變；`indeedee-giratina` 仍不在資料裡，tier 未動。
+- 攻略文字不用改：引用排名的句子沒有被新資料推翻；策展列中只有 `mega-charizard-entei` 的採用率有變（取樣 17→18），
+  但它的攻略文沒有引用採用率百分比。胡帕、蜂女王、光電傘蜥頁的百分比與本輪一致。
+
+驗證：lint、build（prebuild 重產 QR 與 cards 子集）通過。Playwright 實測 `/decks`：資料日期 2026-12-03（對照 12-02）、
+20 列全繁中、展開未策展列有 21 張卡圖元素、27 個詳情連結皆 200、無 hydration 警告。雲端環境的網路政策擋
+`cdn.pokemon-tcg.exchange`，卡圖在沙盒內載不出來（ERR_TUNNEL_CONNECTION_FAILED），不是站台問題。
+雲端 dev server 要用 `npx vite dev --host 127.0.0.1 --port 8080`（沙盒不支援 IPv6，`npm run dev` 會 EAFNOSUPPORT）。
 
 ---
 
