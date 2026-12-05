@@ -449,6 +449,12 @@
     "imageUrl": "https://cdn.pokemon-tcg.exchange/images/cards-by-set/B2a/37.webp",
     "deckBuilderNr": 1546
   },
+  "B2a-86": {
+    "id": "B2a-86",
+    "nameEN": "Electric Generator",
+    "imageUrl": "https://cdn.pokemon-tcg.exchange/images/cards-by-set/B2a/86.webp",
+    "deckBuilderNr": 1000117
+  },
   "B2b-7": {
     "id": "B2b-7",
     "nameEN": "Charmander",
@@ -850,12 +856,6 @@
     "nameEN": "Professor’s Research",
     "imageUrl": "https://cdn.pokemon-tcg.exchange/images/cards-by-set/PROMO-A/7.webp",
     "deckBuilderNr": 1000004
-  },
-  "PROMO-B-37": {
-    "id": "PROMO-B-37",
-    "nameEN": "Frigibax",
-    "imageUrl": "https://cdn.pokemon-tcg.exchange/images/cards-by-set/PROMO-B/37.webp",
-    "deckBuilderNr": 1599
   },
   "PROMO-B-43": {
     "id": "PROMO-B-43",

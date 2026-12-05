@@ -53,10 +53,16 @@ function toCardId(set, number) {
   return `${mapped}-${number}`;
 }
 
-async function fetchText(url) {
-  const res = await fetch(url, { headers: UA });
-  if (!res.ok) throw new Error(`HTTP ${res.status} for ${url}`);
-  return res.text();
+// Limitless intermittently answers 502/504 under load; a gateway error on one
+// archetype page would otherwise leave that row without a decklist (and no QR),
+// and re-running the whole script to recover would wash out previousRank.
+async function fetchText(url, attempts = 3) {
+  for (let i = 1; ; i++) {
+    const res = await fetch(url, { headers: UA });
+    if (res.ok) return res.text();
+    if (i >= attempts || res.status < 500) throw new Error(`HTTP ${res.status} for ${url}`);
+    await sleep(2000 * i);
+  }
 }
 
 // Pull the structured decklist out of a decklist page's hidden imggen form.

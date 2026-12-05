@@ -3,7 +3,7 @@
 給下一個接手的人（Claude Code 或 `agy`）。這份檔案記錄目前的 UI／前端品質狀態與待辦，
 每輪工作結束時更新它，不要讓它過期。
 
-最後更新：2026-12-03
+最後更新：2026-12-05
 
 ---
 
@@ -824,6 +824,24 @@ CLAUDE.md 與 skill 寫的「約 40 次、~30s」是加入取樣前的數字，�
 
 **⚠ 這輪 github.com DNS 解析失敗，沒有 `git fetch`，只在本機 commit、沒有 push，所以還沒上線。**
 網路恢復後要先 pull；如果遠端也改過 `meta.json`，名次基準要由人決定。
+
+---
+
+## 2026-12-05 這輪：排行榜更新（排程任務，`/tcg-pocket-tier-list`）
+
+升降箭頭以 12-03 為基準：7 升、6 降、6 持平、1 新進／1 掉榜。前四名仍是 S 段那四副，`Mega Altaria ex Espeon`（53.72%）
+續居第一，`Magnezone Miraidon ex` 3→2、`Mega Altaria ex Greninja` 2→3。新進 `Mega Lucario ex Greninja`（#20，樣本 129 場），
+掉榜 `Umbreon Mega Sableye ex`。20 列全繁中，不用補譯名；QR 20/20。
+
+- 策展 tier 兩副變動：`hydreigon-mega-sableye` A→B（12→15 名）、`mega-lucario-greninja` C→B（新進榜）；
+  `indeedee-giratina` 仍不在資料裡，tier 未動。
+- 攻略文字不用改：胡帕、蜂女王、光電傘蜥頁引用的採用率與本輪取樣完全一致，沒有排名句被推翻。
+- **`update-meta.mjs` 加了 5xx 重試**（最多 3 次、2s/4s 退避）：這輪 Limitless 連續回 502/504，
+  第一次跑時 `Mega Manectric ex Heliolisk` 的牌表抓失敗、整列沒卡也沒 QR。重跑整支腳本前要先把 `meta.json`
+  還原成上一份，否則會洗掉 previousRank——這輪就是先還原 12-03 版再重跑的。
+
+驗證：lint、build 通過。Playwright 實測 `/decks`：資料日期 2026-12-05（對照 12-03）、20 列全繁中、
+展開未策展列有 16 張卡圖元素、所有詳情連結 200、console 無錯誤與 hydration 警告。
 
 ---
 
