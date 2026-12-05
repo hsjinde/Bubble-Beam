@@ -888,7 +888,7 @@ const decks: Deck[] = [
   {
     id: "hydreigon-mega-sableye",
     name: "三首惡龍 Mega勾魂眼ex",
-    tier: "A",
+    tier: "B",
     energy: ["Darkness"],
     difficulty: "難",
     summary: "三階惡龍收割網：三首惡龍滿破壞力群體點傷，搭配 Mega勾魂眼ex 偷取資源並徹底擊垮後排。",
@@ -1163,7 +1163,7 @@ const decks: Deck[] = [
   {
     id: "mega-lucario-greninja",
     name: "Mega路卡利歐ex 甲賀忍蛙",
-    tier: "C",
+    tier: "B",
     energy: ["Fighting"],
     difficulty: "中",
     summary: "格鬥系的削血版本：Mega路卡利歐ex 靠神奇糖果跳級，甲賀忍蛙每回合手裏劍補刀壓線。",
