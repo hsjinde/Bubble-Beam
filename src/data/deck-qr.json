@@ -35,19 +35,19 @@
       "Darkness"
     ]
   },
-  "Vespiquen ex Shuckle ex": {
-    "code": "DZiWlJiWlJiWqJiXKpiXwJiYfpiYfpiaXpiaXpibgJibvJibvJidTAcAIkIAIkIANgYATP4ATP4ATQgATQgBAQ==",
-    "file": "vespiquen-ex-shuckle-ex.png",
-    "energy": [
-      "Grass"
-    ]
-  },
   "Dedenne ex Indeedee ex": {
     "code": "DpiWnpiWnpiWqJiY4piaXpiaXpiauJiauJia/picFpicFpidJJidJJidTAYAGUYAGUYALv4ANgYASxQASxQCBAU=",
     "file": "dedenne-ex-indeedee-ex.png",
     "energy": [
       "Lightning",
       "Psychic"
+    ]
+  },
+  "Vespiquen ex Shuckle ex": {
+    "code": "DZiWlJiWlJiWqJiXKpiXwJiYfpiYfpiaXpiaXpibgJibvJibvJidTAcAIkIAIkIANgYATP4ATP4ATQgATQgBAQ==",
+    "file": "vespiquen-ex-shuckle-ex.png",
+    "energy": [
+      "Grass"
     ]
   },
   "Suicune ex Baxcalibur": {
@@ -62,6 +62,13 @@
     "file": "hoopa-ex-mega-sableye-ex.png",
     "energy": [
       "Darkness"
+    ]
+  },
+  "Mega Lucario ex Greninja": {
+    "code": "C5iWnpiWnpiWqJiWqJiXwJiYYJiYYJiaXpiaXpibipibxgkAA2YAA2YAA3oAA3oADogAE84ALoYALoYARDQBBg==",
+    "file": "mega-lucario-ex-greninja.png",
+    "energy": [
+      "Fighting"
     ]
   },
   "Entei ex Charizard": {
@@ -99,32 +106,10 @@
       "Grass"
     ]
   },
-  "Hydreigon Mega Sableye ex": {
-    "code": "DZiWnpiWnpiWqJiXKpiXwJiYYJiYYJiaXpiaXpibdpiccJiccJidTAcAMCoAMFIAMFIAMGYAMGYARYgAS74BBw==",
-    "file": "hydreigon-mega-sableye-ex.png",
-    "energy": [
-      "Darkness"
-    ]
-  },
-  "Mega Manectric ex Heliolisk": {
-    "code": "DZiWnpiWnpiWqJiWqJiXKpiXwJiaXpiacpiacpiahpiahpia9JicIAcANBIANBIAPooAP8AAP8AATvwATvwBBA==",
-    "file": "mega-manectric-ex-heliolisk.png",
-    "energy": [
-      "Lightning"
-    ]
-  },
   "Miraidon ex Magnezone": {
     "code": "C5iWnpiWnpiWqJiWqJiXKpiXopiXwJiaXpiaaJiahpicAgkAA9QAA9QAHPIAHPIAM+oAM+oAM/4AR6QAR6QBBA==",
     "file": "miraidon-ex-magnezone.png",
     "energy": [
-      "Lightning"
-    ]
-  },
-  "Dragonair Mega Rayquaza ex": {
-    "code": "C5iWlJiWnpiWnpiWqJiWqJiXKpiaXpiaXpib+JictpictgkAIrAAJAQASQIASQIAUSIAUSIAUSwAUSwAUUoCAgQ=",
-    "file": "dragonair-mega-rayquaza-ex.png",
-    "energy": [
-      "Fire",
       "Lightning"
     ]
   },
@@ -135,11 +120,26 @@
       "Psychic"
     ]
   },
-  "Mega Lucario ex Greninja": {
-    "code": "C5iWnpiWnpiWqJiWqJiXwJiYYJiYYJiaXpiaXpibipibxgkAA2YAA2YAA3oAA3oADogAE84ALoYALoYARDQBBg==",
-    "file": "mega-lucario-ex-greninja.png",
+  "Dragonair Mega Rayquaza ex": {
+    "code": "C5iWlJiWnpiWnpiWqJiWqJiXKpiaXpiaXpib+JictpictgkAIrAAJAQASQIASQIAUSIAUSIAUSwAUSwAUUoCAgQ=",
+    "file": "dragonair-mega-rayquaza-ex.png",
     "energy": [
-      "Fighting"
+      "Fire",
+      "Lightning"
+    ]
+  },
+  "Mega Manectric ex Heliolisk": {
+    "code": "DZiWnpiWnpiWqJiWqJiXKpiXwJiaXpiacpiacpiahpiahpia9JicIAcANBIANBIAPooAP8AAP8AATvwATvwBBA==",
+    "file": "mega-manectric-ex-heliolisk.png",
+    "energy": [
+      "Lightning"
+    ]
+  },
+  "Hydreigon Mega Sableye ex": {
+    "code": "DZiWnpiWnpiWqJiXKpiXwJiYYJiYYJiaXpiaXpibdpiccJiccJidTAcAMCoAMFIAMFIAMGYAMGYARYgAS74BBw==",
+    "file": "hydreigon-mega-sableye-ex.png",
+    "energy": [
+      "Darkness"
     ]
   }
 }
