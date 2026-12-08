@@ -3,7 +3,7 @@
 給下一個接手的人（Claude Code 或 `agy`）。這份檔案記錄目前的 UI／前端品質狀態與待辦，
 每輪工作結束時更新它，不要讓它過期。
 
-最後更新：2026-12-05
+最後更新：2026-12-08
 
 ---
 
@@ -1006,3 +1006,22 @@ curl -s -H "Cache-Control: no-cache" https://pokemon.19980803.xyz/decks | grep -
 - 不要 force push / rebase / amend 已推送的歷史（會弄壞 Lovable 端的歷史）。
 - 生成檔不要手改：`cards.json`、`cards.used.json`、`meta.json`、`routeTree.gen.ts`。
 - 跑 dev server 一律用 `preview_start`（config name `piplup-dev`），不要用 Bash 起。
+
+---
+
+## 2026-12-08 這輪：雙週排程刷新 `/pokopia/videos`
+
+現有 32 支 oEmbed 全數存活；汰換 11 支（季節過期的萬聖作、已轉做他遊戲的主播、被續集取代的 DLC #1），
+換上 Applin 蘋果活動、Delibird 聖誕活動與「樹果自動回收」自動化的新作，總數仍 32。
+
+給下次排程：
+
+- `fetch-yt.mjs channels` **只要一個 handle 抓不到 ytInitialData 就整批中止、不寫檔**。
+  handle 多時用 shell 迴圈一個一個跑（每個各自 `--json`），失敗的那個再單獨看。
+- 清單裡現役主播的 handle 可以用 oEmbed 的 `author_url` 反查（`fetch-yt.mjs verify` 不輸出，
+  直接 curl `youtube.com/oembed?url=…&format=json`）。這輪查到的：`@May_orangeto`（めいチャンネル）、
+  `@mayu_channel25`、`@Tyotyodara`（ちょちょ）、`@__momota_`、`@asuka_poke`、`@ayucreate`、
+  `@omochi_acnh`（おもち）、`@nicotama`、`@yurimotosuzu`（ゆりも）、`@pokoatown`（頻道名已改為 `koa🌸`）、
+  `@multi64-games`（Multi Craft）、`@mimimarugame`、`@vanniscozyworld`、`@origo_ali`、`@lantanch`（蘭たん，
+  主力是 Fire Emblem，Pokopia 只有 DLC 系列）。
+- `channels` 的 `ageDays` 對「1 month ago」一律給 30，實際可能接近 60 天，判斷近期時要打折。

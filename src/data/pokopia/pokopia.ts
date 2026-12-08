@@ -157,16 +157,16 @@ export const BOOKMARKS: Bookmark[] = [
  * `title`／`channel` 為 YouTube 原始資料（標題保留日文／英文原文，符合本站專有名詞慣例）；
  * 縮圖走 i.ytimg.com/vi/{id}/hqdefault.jpg，連結走 youtube.com/watch?v={id}。
  *
- * 選片依據（2026-11-05 更新）：從已知主播頻道出發，抓各頻道 videos 頁的觀看數／發布時間，再用 YouTube
- * 搜尋（本月上傳、依觀看數）補上新冒出的熱門建築主播，並逐支用 YouTube oEmbed 查證存在＋取回官方標題
- * （同時濾掉混入頻道的他遊戲影片，如 Disney Dreamlight Valley、Splatoon、あつ森、Minecraft）。
+ * 選片依據（2026-12-08 更新）：從已知主播頻道出發，抓各頻道 videos 頁的觀看數／發布時間，
+ * 並逐支用 YouTube oEmbed 查證存在＋取回官方標題（同時濾掉混入頻道的他遊戲影片，如
+ * Disney Dreamlight Valley、Splatoon、あつ森、Minecraft、Fire Emblem）。
  * 更新時沿用同一套查證流程，絕不憑印象填 id。這頁只收「建築成品／技巧」，patch notes、活動攻略、
  * DLC 情報解析與密室逃脫地圖遊玩影片刻意不收。
  *
- * 本次更新動向：涼太ぱんけーき♭ 轉做 Pokopia 密室逃脫與 Splatoon、かぴぱか create 轉做 Minecraft、
- * すくると與わむ近 3–5 個月沒有新作，三者只留經典作；HorribleGaming 仍高產（萬聖鬼鎮系列）。
- * 新進的是近期熱門的日系建築主播（めいチャンネル、ゆりも、mayu channel、ちょちょ、おもち等），
- * 萬聖節活動家具帶出一波鬼屋／糖果店作品。
+ * 本次更新動向：萬聖節過後改收啃果蟲（Applin）蘋果活動與信使鳥聖誕活動的新作；自動化流行
+ * 「樹果自動回收」設施；ジャック・オ・蘭たん 的海底城鎮系列完結（#5 取代 #1）。
+ * 涼太ぱんけーき♭（密室逃脫）、かぴぱか create（Minecraft）、すくると 已無新建築作而退出清單；
+ * わむ、Haruchi create 只保留經典作。
  */
 export const VIDEOS: VideoInspiration[] = [
   // ── 城市・街景 ─────────────────────────────────────────────────
@@ -187,17 +187,18 @@ export const VIDEOS: VideoInspiration[] = [
     group: "city",
   },
   {
-    id: "iGqfPRKHjQo",
-    title: "海底の町の建築、はじまるよ～！｜ぽこあポケモンDLC #1",
+    id: "-mH1R1l4obY",
+    title: "海底の街、完成です｜ぽこあポケモンDLC #5",
     channel: "ジャック・オ・蘭たん",
-    blurb: "DLC 海底小鎮從零開始蓋，看水下城鎮怎麼規劃起步。",
+    blurb: "蘭たん的海底城鎮系列完結篇，泡泡海底 DLC 整座水下街區一次看完。",
     group: "city",
   },
   {
-    id: "ZgwE9xk-MOQ",
-    title: "【島紹介】ぽこポケとは思えない「サイバーパンクな街」が凄すぎる！【ぽこあポケモン】",
-    channel: "すくると",
-    blurb: "賽博龐克風城市島導覽，霓虹高樓的震撼範例。",
+    id: "5IuwBvHQGSQ",
+    title:
+      "Pokémon Pokopia~MY NEW TRADITIONAL JAPANESE TOWN~ENTRY DESIGN~BLEAK BEACH NATURAL TOWN #pokopia #1",
+    channel: "HorribleGaming",
+    blurb: "Bleak Beach 新開的傳統和風小鎮，從入口動線開始規劃。",
     group: "city",
   },
   // ── 住宅・別墅 ─────────────────────────────────────────────────
@@ -230,19 +231,19 @@ export const VIDEOS: VideoInspiration[] = [
     group: "house",
   },
   {
-    id: "8JHUVsq-L2Y",
+    id: "DmRDUnGiD84",
     title:
-      "Pokémon Pokopia~REALISTIC MODERN VILLA HABITAT HOME DESIGN~BLEAK BEACH~SPEED BUILD~#pokopia",
+      "Pokémon Pokopia~HOLIDAY A-FRAME LOG CABIN DESIGN~BUBBLY BASIN~DELIBIRD CHRISTMAS EVENT DESIGN",
     channel: "HorribleGaming",
-    blurb: "Bleak Beach 的寫實現代海濱別墅，結合棲地與高級豪宅造景。",
+    blurb: "用信使鳥聖誕活動家具蓋 A 字型木屋，冬季節慶住宅範例。",
     group: "house",
   },
   {
-    id: "TuhSytDfEP8",
+    id: "PWoJQiJCPSQ",
     title:
-      "【ぽこポケ】必要な素材少なめ🔰森の中の小さなコテージの作り方＆解説【ぽこあポケモン建築】",
-    channel: "すくると",
-    blurb: "極簡資材打造森林溫馨小木屋，新手也能輕鬆上手。",
+      "【ぽこあポケモン】りんご農園と赤い屋根のお家づくり🍎 イベント家具を使った洋風建築と内装｜Pokopia",
+    channel: "あゆ create",
+    blurb: "蘋果園配紅屋頂洋房，用活動家具做外觀與室內裝潢。",
     group: "house",
   },
   {
@@ -269,18 +270,18 @@ export const VIDEOS: VideoInspiration[] = [
     group: "shop",
   },
   {
-    id: "JxVbfnT-OkM",
-    title: "【ぽこあポケモン】ハロウィンのお菓子屋さん🎃 イベント家具を使ったお店づくり｜建築",
-    channel: "あゆ create",
-    blurb: "用萬聖節活動家具開一間糖果店，季節限定小店的範例。",
+    id: "EIRWyGPDccQ",
+    title:
+      "【ぽこポケ】カジッチュイベント新アイテムでアップルパイ屋さんを作る🍎「みついりりんご」集めにも使える屋上りんご園付き【pokopia build】",
+    channel: "mayu channel",
+    blurb: "用啃果蟲活動新家具開蘋果派店，屋頂還附蘋果園。",
     group: "shop",
   },
   {
-    id: "aLZAW3kcS9M",
-    title:
-      "【ぽこあ建築】ドライブスルー付き！ぽこあポケモンの世界にマクドナルドを復活させてみた【ぽこあポケモン】",
-    channel: "涼太ぱんけーき♭",
-    blurb: "附得來速車道的麥當勞，速食店招牌的還原度爆表。",
+    id: "QbbR8A9Bmyc",
+    title: "【ぽこあポケモン】実は簡単！クリスマスマーケットのかわいい屋台の作り方｜小さなお店5選",
+    channel: "めいチャンネル",
+    blurb: "5 種聖誕市集小攤位，做法簡單、適合點綴街角。",
     group: "shop",
   },
   // ── 主題・地標・遊樂 ───────────────────────────────────────────
@@ -307,11 +308,10 @@ export const VIDEOS: VideoInspiration[] = [
     group: "landmark",
   },
   {
-    id: "7nBNt4n2CYw",
-    title:
-      "【ぽこあポケモン】ガチで作りこんだ「巨大水上遊園地」のクオリティが限界突破すぎる…！【観覧車】ぽこポケ│建築",
-    channel: "かぴぱか create",
-    blurb: "有摩天輪的巨大水上遊樂園，大型主題設施天花板。",
+    id: "shpRo2r2MwE",
+    title: "【ぽこポケ】ゴツゴツやま街の火山をともしびやま風にリメイク！｜ファイヤーのすみか🐦‍🔥🌋",
+    channel: "ちょちょ",
+    blurb: "把城鎮裡的火山整個重新改造，做成火焰鳥棲息的熔岩地標。",
     group: "landmark",
   },
   // ── 機關・自動化 ───────────────────────────────────────────────
@@ -324,10 +324,10 @@ export const VIDEOS: VideoInspiration[] = [
     group: "automation",
   },
   {
-    id: "IqNU_Fuu1Zc",
-    title: "I Automated My Pokopia Farm! - Explained",
-    channel: "Super Galom",
-    blurb: "全自動農場的機關原理拆解，英文但圖解清楚。",
+    id: "kbLDJqEwt2s",
+    title: "【ぽこポケ】白えのぐ不足を解決！🎨きのみ自動収穫装置付きラボ【pokopia build】",
+    channel: "mayu channel",
+    blurb: "附樹果自動收成裝置的研究所，順便解決白色顏料不足。",
     group: "automation",
   },
   {
@@ -339,10 +339,10 @@ export const VIDEOS: VideoInspiration[] = [
     group: "automation",
   },
   {
-    id: "XuwJzDk9y8w",
-    title: "The ONLY Crafting Base You Need in Pokopia! This Build FIXES Storage",
-    channel: "zoibean",
-    blurb: "一次解決收納痛點的製作基地，機能流必看。",
+    id: "Jp2vPG-N97M",
+    title: "【ぽこポケ】木の実自動回収付き📦🪟海辺の大きな倉庫をつくる！￤pokopia ￤どんよりうみべ",
+    channel: "momota",
+    blurb: "附樹果自動回收的海邊大倉庫，收納與自動化一次到位。",
     group: "automation",
   },
   // ── 自然造景 ───────────────────────────────────────────────────
@@ -356,7 +356,7 @@ export const VIDEOS: VideoInspiration[] = [
   {
     id: "PPYu0saIBe4",
     title: "元の地形を活かした段々畑づくり！崖×建築キットでパサパサこうやを開拓",
-    channel: "ぽこあタウン koa",
+    channel: "koa🌸",
     blurb: "利用懸崖地形做梯田，把乾燥荒野開墾成田園風景。",
     group: "nature",
   },
@@ -369,11 +369,11 @@ export const VIDEOS: VideoInspiration[] = [
     group: "nature",
   },
   {
-    id: "spDVWmZlqh4",
+    id: "HS5A1XPsjuo",
     title:
-      "Pokémon Pokopia~NATURAL CAMPSITE DESIGN~OVERGROWN NATURAL TOWN AESTHETIC~MULTIPLE HABITATS~ #pokopia",
-    channel: "HorribleGaming",
-    blurb: "野趣露營地，蔓草叢生的自然風小鎮造景。",
+      "【ぽこあポケモン】カジッチュたちのりんご農園🍎元の地形を活かした街づくりPart3！ドンヨリうみべの再建&アレンジ",
+    channel: "めいチャンネル",
+    blurb: "順著峽谷地形打造啃果蟲的蘋果農園，自然地形改造範例。",
     group: "nature",
   },
   // ── 設計技巧・綜合 ─────────────────────────────────────────────
@@ -408,11 +408,10 @@ export const VIDEOS: VideoInspiration[] = [
     group: "tips",
   },
   {
-    id: "9kb5lr5zT_o",
-    title:
-      "【ぽこポケ】整地する前にみて！壊したらあかんアイテムを紹介！！【資料の活用方法も解説】こわれたアーチタイル、こわれたまちの街灯、こわれた本棚",
-    channel: "わむのスローライフっぽい",
-    blurb: "整地前必看：哪些既有物件千萬別拆，拆了就再也拿不回來。",
+    id: "IvNUSZRk14Q",
+    title: "How to Build Roofs Like a Pro │ Pokémon Pokopia",
+    channel: "Vanni’s Cozy World",
+    blurb: "屋頂的做法與變化，讓房子外觀一眼升級的通用技巧。",
     group: "tips",
   },
 ];
