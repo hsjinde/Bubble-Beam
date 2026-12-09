@@ -30,7 +30,21 @@ Pokopia 與首頁沒動。下面 07-23 那段提到的「Tier 徽章金屬立體
 - 重跑過 `scripts/subset-fonts.mjs`，字型子集已更新。
 
 unslop 分支自己的實測（石墨深色）：淺色 0 處失敗、最低 4.63；深色 0 處失敗、最低 4.69。
-整合後（深海深色＋unslop）的重測數字見下方「整合後實測」。
+**整合後實測**（`claude/integrate-2026-12-09`，深海深色＋unslop，算繪色 WCAG）：
+
+| 頁面                                    | 淺色 fail／最低 | 深色 fail／最低 |
+| --------------------------------------- | --------------- | --------------- |
+| `/decks`（展開全部列，2099 個文字元素） | 0／4.63         | 0／4.60         |
+| `/decks/mega-altaria-espeon`            | 0／5.07         | 0／5.55         |
+| `/decks/schedule`                       | 0／5.07         | 0／5.55         |
+
+375px 寬 `/decks` 深色展開一列：`scrollWidth` = 375，無水平溢位。
+
+同一輪也併進了兩個純新增的實驗目錄（不進 app；合併時跑過 prettier，`npm run lint` 才會乾淨）：
+`research/deck-code-probe/`（QR 匯入可行性研究，已由正式的 `deck-code.ts` 取代，留作紀錄）
+與 `experiments/agent-chat/`（兩個 pi agent 互相對話的 relay demo）。
+`claude/tier-list-skills-update-mz436w`（2026-09-16 的排行榜快照）**刻意沒併**：已被 12-08 的資料取代，
+併進來只會倒退生成檔。
 
 `/decks` 與全站於 2026-07-23 完成 UI/UX Pro Max 全站視覺質感優化（導入 Google Fonts `Plus Jakarta Sans` / `Noto Sans TC`、首頁雙卡片微透光與懸浮質感、Tier 徽章金屬立體度、MetaRanking 排行榜 StatBar 漸層過渡動畫、Pokopia 暖色焦點環與過渡細節）。WCAG AA 對比度全數通過，卡片索引子集化完美維持 (18.0 KB)。
 

@@ -15,11 +15,11 @@ import { StringDecoder } from "node:string_decoder";
  * }}
  */
 export function spawnAgent({ model, cwd, name }) {
-  const proc = spawn(
-    "pi",
-    ["--mode", "rpc", "--model", model, "--name", name],
-    { cwd, stdio: ["pipe", "pipe", "inherit"], shell: true },
-  );
+  const proc = spawn("pi", ["--mode", "rpc", "--model", model, "--name", name], {
+    cwd,
+    stdio: ["pipe", "pipe", "inherit"],
+    shell: true,
+  });
 
   const listeners = [];
   const decoder = new StringDecoder("utf8");
@@ -88,11 +88,7 @@ export function waitForReady(agent, timeoutMs) {
     }, timeoutMs);
 
     agent.onEvent((event) => {
-      if (
-        event.type === "response" &&
-        event.command === "get_state" &&
-        event.id === requestId
-      ) {
+      if (event.type === "response" && event.command === "get_state" && event.id === requestId) {
         clearTimeout(timer);
         resolve();
       }
@@ -129,16 +125,9 @@ export function waitForSettled(agent, timeoutMs) {
         resolve();
         return;
       }
-      if (
-        event.type === "message_update" &&
-        event.assistantMessageEvent?.type === "error"
-      ) {
+      if (event.type === "message_update" && event.assistantMessageEvent?.type === "error") {
         clearTimeout(timer);
-        reject(
-          new Error(
-            `agent error: ${event.assistantMessageEvent.reason ?? "unknown"}`,
-          ),
-        );
+        reject(new Error(`agent error: ${event.assistantMessageEvent.reason ?? "unknown"}`));
         return;
       }
       if (
@@ -146,11 +135,7 @@ export function waitForSettled(agent, timeoutMs) {
         event.stopReason === "error"
       ) {
         clearTimeout(timer);
-        reject(
-          new Error(
-            `agent error: ${event.errorMessage ?? "unknown"}`,
-          ),
-        );
+        reject(new Error(`agent error: ${event.errorMessage ?? "unknown"}`));
       }
     });
   });

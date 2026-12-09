@@ -8,12 +8,12 @@
 //
 // Output: JSONL on stdout, one record per (version, ecLevel, mask).
 
-const path = require('path');
-const crypto = require('crypto');
+const path = require("path");
+const crypto = require("crypto");
 
 const VENDOR = path.join(
-  process.execPath.replace(/\/bin\/node$/, ''),
-  'lib/node_modules/npm/node_modules/qrcode-terminal/vendor/QRCode'
+  process.execPath.replace(/\/bin\/node$/, ""),
+  "lib/node_modules/npm/node_modules/qrcode-terminal/vendor/QRCode",
 );
 
 // The vendored copy has one typo: its version 15 / level H row is
@@ -22,7 +22,7 @@ const VENDOR = path.join(
 // agrees with the geometric codeword count, so this is patched rather than
 // treated as a disagreement. Must be done before index.js is required, so the
 // encoder picks up the corrected function from the module cache.
-const QRRSBlock = require(VENDOR + '/QRRSBlock.js');
+const QRRSBlock = require(VENDOR + "/QRRSBlock.js");
 const _origGetRSBlocks = QRRSBlock.getRSBlocks;
 QRRSBlock.getRSBlocks = function (typeNumber, errorCorrectLevel) {
   if (typeNumber === 15 && errorCorrectLevel === 2 /* H */) {
@@ -34,9 +34,9 @@ QRRSBlock.getRSBlocks = function (typeNumber, errorCorrectLevel) {
   return _origGetRSBlocks.call(this, typeNumber, errorCorrectLevel);
 };
 
-const QRCode = require(VENDOR + '/index.js');
-const QRUtil = require(VENDOR + '/QRUtil.js');
-const QRMode = require(VENDOR + '/QRMode.js');
+const QRCode = require(VENDOR + "/index.js");
+const QRUtil = require(VENDOR + "/QRUtil.js");
+const QRMode = require(VENDOR + "/QRMode.js");
 
 const EC_LEVELS = { L: 1, M: 0, Q: 3, H: 2 };
 
@@ -52,7 +52,7 @@ function lcg(seed) {
 function makePayload(len, seed) {
   const rnd = lcg(seed);
   // Printable ASCII keeps charCodeAt() == byte value in the vendored library.
-  let out = '';
+  let out = "";
   for (let i = 0; i < len; i++) out += String.fromCharCode(32 + (rnd() % 95));
   return out;
 }
@@ -66,11 +66,11 @@ function capacityBytes(version, ecName) {
 }
 
 const versions = process.argv[2]
-  ? process.argv[2].split(',').map(Number)
+  ? process.argv[2].split(",").map(Number)
   : Array.from({ length: 40 }, (_, i) => i + 1);
 
 for (const version of versions) {
-  for (const ecName of ['L', 'M', 'Q', 'H']) {
+  for (const ecName of ["L", "M", "Q", "H"]) {
     const cap = capacityBytes(version, ecName);
     // Three payload sizes: full, roughly half, and short (exercises padding).
     const lengths = [cap, Math.max(1, Math.floor(cap / 2)), Math.min(cap, 3)];
@@ -84,23 +84,20 @@ for (const version of versions) {
         const n = qr.getModuleCount();
         const rows = [];
         for (let r = 0; r < n; r++) {
-          let row = '';
-          for (let c = 0; c < n; c++) row += qr.isDark(r, c) ? '1' : '0';
+          let row = "";
+          for (let c = 0; c < n; c++) row += qr.isDark(r, c) ? "1" : "0";
           rows.push(row);
         }
-        const digest = crypto
-          .createHash('sha256')
-          .update(rows.join('\n'))
-          .digest('hex');
+        const digest = crypto.createHash("sha256").update(rows.join("\n")).digest("hex");
         process.stdout.write(
           JSON.stringify({
             version,
             ec: ecName,
             mask,
             size: n,
-            payload_hex: Buffer.from(payload, 'latin1').toString('hex'),
+            payload_hex: Buffer.from(payload, "latin1").toString("hex"),
             sha256: digest,
-          }) + '\n'
+          }) + "\n",
         );
       }
     }

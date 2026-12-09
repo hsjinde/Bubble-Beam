@@ -115,19 +115,19 @@ quiet zone、以及**色彩統計（相異色數、平均飽和度）**——用
 
 ## 檔案
 
-| 檔案 | 作用 |
-| --- | --- |
-| `probe.py` | CLI 進入點（decode / analyze / compare） |
-| `qrspec.py` | 規格表格、GF(256)、BCH、mask、區塊配置 |
-| `qrencode.py` | 編碼器（只為了產生驗證用的 ground truth） |
-| `qrdecode.py` | 解碼器：二值化 → finder → 透視取樣 → BCH → RS → bitstream |
-| `rsdecode.py` | Reed–Solomon 解碼（Berlekamp–Massey / Chien / Forney） |
-| `analyze.py` | 解不出來時的結構分析 |
-| `imageio.py` | 純 stdlib 的 PNG 編解碼 |
-| `chrome_bridge.py` | 用內建 Chromium 處理 JPEG 等格式，並製造劣化測試樣本 |
-| `gen_reference.cjs` | 用 npm 內建的獨立實作產生對照矩陣 |
-| `compare_encoder.py` | 逐模組比對我們的編碼器與對照實作 |
-| `tests.py` / `test_degraded.py` | 驗證套件 |
+| 檔案                            | 作用                                                      |
+| ------------------------------- | --------------------------------------------------------- |
+| `probe.py`                      | CLI 進入點（decode / analyze / compare）                  |
+| `qrspec.py`                     | 規格表格、GF(256)、BCH、mask、區塊配置                    |
+| `qrencode.py`                   | 編碼器（只為了產生驗證用的 ground truth）                 |
+| `qrdecode.py`                   | 解碼器：二值化 → finder → 透視取樣 → BCH → RS → bitstream |
+| `rsdecode.py`                   | Reed–Solomon 解碼（Berlekamp–Massey / Chien / Forney）    |
+| `analyze.py`                    | 解不出來時的結構分析                                      |
+| `imageio.py`                    | 純 stdlib 的 PNG 編解碼                                   |
+| `chrome_bridge.py`              | 用內建 Chromium 處理 JPEG 等格式，並製造劣化測試樣本      |
+| `gen_reference.cjs`             | 用 npm 內建的獨立實作產生對照矩陣                         |
+| `compare_encoder.py`            | 逐模組比對我們的編碼器與對照實作                          |
+| `tests.py` / `test_degraded.py` | 驗證套件                                                  |
 
 ## 已知限制
 

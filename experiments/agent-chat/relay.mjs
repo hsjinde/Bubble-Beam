@@ -2,14 +2,7 @@ import { execSync } from "node:child_process";
 import { mkdirSync, appendFileSync } from "node:fs";
 import { join } from "node:path";
 import { spawnAgent, waitForReady, waitForSettled, getLastText } from "./rpc-agent.mjs";
-import {
-  AGENT_A,
-  AGENT_B,
-  CWD,
-  MAX_TURNS,
-  TURN_TIMEOUT_MS,
-  OPENING_PROMPT,
-} from "./config.mjs";
+import { AGENT_A, AGENT_B, CWD, MAX_TURNS, TURN_TIMEOUT_MS, OPENING_PROMPT } from "./config.mjs";
 
 const SPAWN_TIMEOUT_MS = 3000;
 
@@ -61,7 +54,9 @@ function registerSpeakerLogger(speaker, context, log) {
     const { turnNumber, speakerLabel } = context;
     log.write({ turn: turnNumber, speaker: speakerLabel, event });
     if (event.type === "tool_execution_start") {
-      console.log(`[turn ${turnNumber}]   (tool) ${speakerLabel} ran ${event.toolName}: ${JSON.stringify(event.args)}`);
+      console.log(
+        `[turn ${turnNumber}]   (tool) ${speakerLabel} ran ${event.toolName}: ${JSON.stringify(event.args)}`,
+      );
     }
   });
 }
@@ -85,9 +80,7 @@ async function main() {
   checkGitClean(CWD);
 
   const log = openLog();
-  console.log(
-    `[spawn] ${AGENT_A.name} (${AGENT_A.model}), ${AGENT_B.name} (${AGENT_B.model})`,
-  );
+  console.log(`[spawn] ${AGENT_A.name} (${AGENT_A.model}), ${AGENT_B.name} (${AGENT_B.model})`);
 
   const agentA = spawnAgent({ model: AGENT_A.model, cwd: CWD, name: AGENT_A.name });
   const agentB = spawnAgent({ model: AGENT_B.model, cwd: CWD, name: AGENT_B.name });
