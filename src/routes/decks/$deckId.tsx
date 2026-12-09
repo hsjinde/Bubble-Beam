@@ -106,7 +106,7 @@ function DeckPager({ current }: { current: string }) {
   if (!prev && !next) return null;
 
   const card =
-    "flex min-h-11 flex-col justify-center rounded-xl border border-guide-tint bg-guide-surface p-4 shadow-xs transition-shadow hover:shadow-md";
+    "flex min-h-11 flex-col justify-center rounded-xl border border-guide-tint bg-guide-surface p-4 transition-colors hover:border-guide-accent hover:bg-guide-bg-highlight";
 
   return (
     <nav
@@ -115,8 +115,10 @@ function DeckPager({ current }: { current: string }) {
     >
       {prev && (
         <Link to="/decks/$deckId" params={{ deckId: prev.id }} className={`group ${card}`}>
-          <span className="text-xs font-semibold text-guide-ink-muted">← 上一套</span>
-          <span className="mt-0.5 font-bold text-guide-ink group-hover:underline">{prev.name}</span>
+          <span className="text-xs font-medium text-guide-ink-muted">← 上一套</span>
+          <span className="mt-0.5 font-semibold text-guide-ink group-hover:underline">
+            {prev.name}
+          </span>
         </Link>
       )}
       {next && (
@@ -126,8 +128,10 @@ function DeckPager({ current }: { current: string }) {
           params={{ deckId: next.id }}
           className={`group ${card} sm:text-right ${prev ? "" : "sm:col-start-2"}`}
         >
-          <span className="text-xs font-semibold text-guide-ink-muted">下一套 →</span>
-          <span className="mt-0.5 font-bold text-guide-ink group-hover:underline">{next.name}</span>
+          <span className="text-xs font-medium text-guide-ink-muted">下一套 →</span>
+          <span className="mt-0.5 font-semibold text-guide-ink group-hover:underline">
+            {next.name}
+          </span>
         </Link>
       )}
     </nav>
@@ -160,7 +164,7 @@ function DeckDetailPage() {
         ← 返回牌組列表
       </Link>
 
-      <div className="mt-4 rounded-2xl border border-guide-tint bg-guide-surface p-6 shadow-sm">
+      <div className="mt-4 rounded-2xl border border-guide-tint bg-guide-surface p-6">
         <div className="flex flex-wrap items-center gap-3">
           <TierBadge tier={deck.tier} />
           {/* font-bold 而非 extrabold：全站唯一一處 800 字重，為它多載一整個字重不划算 */}
@@ -170,8 +174,8 @@ function DeckDetailPage() {
               <EnergyIcon key={e} type={e} />
             ))}
           </span>
-          <span className="rounded-full border border-guide-accent/30 bg-guide-tint/80 px-3 py-0.5 text-xs font-bold text-guide-ink-deep">
-            操作難度：{deck.difficulty}
+          <span className="text-sm text-guide-ink-muted">
+            操作難度 <span className="font-medium text-guide-ink-body">{deck.difficulty}</span>
           </span>
         </div>
         <p className="mt-4 text-base leading-relaxed text-guide-ink-body">{deck.summary}</p>
@@ -204,7 +208,7 @@ function DeckDetailPage() {
       {deck.matchups && deck.matchups.length > 0 && (
         <>
           <SectionHeading className="mt-10">主要對局分析與觀念</SectionHeading>
-          <div className="mt-4 space-y-3.5">
+          <div className="mt-4 space-y-3">
             {deck.matchups.map((m) => {
               // 對手若也有策展攻略就連過去。63 筆目前 100% 對得上，但打錯字或
               // 提到尚未策展的牌組時會落空——那時退成純文字，不要渲染死連結。
@@ -212,12 +216,10 @@ function DeckDetailPage() {
               return (
                 <div
                   key={m.vs}
-                  className="rounded-xl border border-guide-tint bg-guide-surface p-5 shadow-xs transition-shadow hover:shadow-md"
+                  className="rounded-xl border border-guide-tint bg-guide-surface p-5"
                 >
                   <div className="flex flex-wrap items-center gap-2">
-                    <span className="rounded-full bg-guide-tint px-2.5 py-0.5 text-xs font-bold text-guide-ink-deep">
-                      VS
-                    </span>
+                    <span className="text-xs font-medium text-guide-ink-muted">對上</span>
                     {/*
                       底線不指定顏色＝跟著 currentColor（guide-ink，5.5:1）。
                       原本用 decoration-guide-accent 只有 2.62:1，
@@ -227,7 +229,7 @@ function DeckDetailPage() {
                       <Link
                         to="/decks/$deckId"
                         params={{ deckId: opponent.id }}
-                        className="inline-flex min-h-11 items-center gap-1 text-base font-bold text-guide-ink underline underline-offset-4"
+                        className="inline-flex min-h-11 items-center gap-1 text-base font-semibold text-guide-ink underline underline-offset-4"
                       >
                         {m.vs}
                         <span aria-hidden="true" className="text-xs">
@@ -235,7 +237,7 @@ function DeckDetailPage() {
                         </span>
                       </Link>
                     ) : (
-                      <span className="text-base font-bold text-guide-ink">{m.vs}</span>
+                      <span className="text-base font-semibold text-guide-ink">{m.vs}</span>
                     )}
                   </div>
                   <p className="mt-2 text-sm leading-relaxed text-guide-ink-body">{m.note}</p>

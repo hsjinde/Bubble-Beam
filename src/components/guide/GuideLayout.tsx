@@ -17,10 +17,13 @@ export function GuideLayout({ children }: { children: ReactNode }) {
         <nav className="mx-auto flex max-w-5xl flex-wrap items-center gap-x-6 gap-y-1 px-4 py-2">
           <Link to="/" className="group inline-flex min-h-11 items-center gap-1.5 text-guide-ink">
             {/*
-             * 首頁個性延續：手寫 logo ＋ 首頁既有的手繪水花，呼應那個好玩的波加曼世界，
-             * 補「點進攻略站就變冷冰冰表格」的情感斷崖。用的是首頁 identity（既有 doodle
-             * 品牌語言），非新造 sketchy SVG；克制在 header 一處，其餘導覽維持正式。
-             * hover 轉動由 styles.css 的全域 reduced-motion 保險絲覆蓋。
+             * 首頁個性延續：手寫 logo ＋ 首頁塗鴉層（Doodles）的手繪泡泡，呼應那個好玩的
+             * 波加曼世界，補「點進攻略站就變冷冰冰表格」的情感斷崖。克制在 header 一處，
+             * 其餘導覽維持正式。
+             *
+             * 原本用的是塗鴉層的四角星。它在首頁混在泡泡、小魚之間沒問題，但單獨擺在
+             * 字標旁邊會被讀成 AI 產品的 ✧ sparkle 記號，所以換成同一套塗鴉裡的泡泡。
+             * 路徑與 Doodles.tsx 的 bubble 相同，改那邊時這裡要一起改。
              */}
             <svg
               width="18"
@@ -31,24 +34,28 @@ export function GuideLayout({ children }: { children: ReactNode }) {
               strokeWidth={3}
               strokeLinecap="round"
               strokeLinejoin="round"
-              className="text-guide-accent transition-transform duration-300 group-hover:rotate-[18deg]"
+              className="text-guide-accent"
               aria-hidden="true"
             >
-              <path d="M32 6 Q34 26 54 32 Q34 34 32 58 Q30 34 10 32 Q30 26 32 6 Z" />
+              <path d="M20 44 Q10 34 16 22 Q24 10 38 14 Q52 18 50 34 Q48 50 32 50 Q22 50 20 44 Z" />
+              <path d="M26 22 Q22 26 24 32" strokeWidth={2} opacity={0.7} />
             </svg>
             <span className="font-handwritten text-xl font-bold">Piplup!</span>
           </Link>
-          {/* exact：否則 /decks/schedule 與各攻略頁下父路由也會被標成 active */}
+          {/*
+            exact：否則 /decks/schedule 與各攻略頁下父路由也會被標成 active。
+            目前所在的分頁用水藍底線標出（TanStack 會給 active 連結 aria-current="page"）。
+          */}
           <Link
             to="/decks"
             activeOptions={{ exact: true }}
-            className="inline-flex min-h-11 items-center font-semibold whitespace-nowrap text-guide-ink hover:underline"
+            className="inline-flex min-h-11 items-center font-medium whitespace-nowrap text-guide-ink decoration-guide-accent decoration-2 underline-offset-8 hover:underline aria-[current=page]:underline"
           >
             牌組攻略
           </Link>
           <Link
             to="/decks/schedule"
-            className="inline-flex min-h-11 items-center font-semibold whitespace-nowrap text-guide-ink hover:underline"
+            className="inline-flex min-h-11 items-center font-medium whitespace-nowrap text-guide-ink decoration-guide-accent decoration-2 underline-offset-8 hover:underline aria-[current=page]:underline"
           >
             行事曆
           </Link>
@@ -61,7 +68,7 @@ export function GuideLayout({ children }: { children: ReactNode }) {
           <div className="ml-auto flex items-center gap-1">
             <Link
               to="/pokopia"
-              className="inline-flex min-h-11 items-center gap-1 rounded-full border border-guide-tint px-3.5 text-sm font-semibold whitespace-nowrap text-guide-ink transition hover:border-guide-accent hover:bg-guide-bg"
+              className="inline-flex min-h-11 items-center gap-1 rounded-full border border-guide-tint px-3.5 text-sm font-medium whitespace-nowrap text-guide-ink transition-colors hover:border-guide-accent hover:bg-guide-bg"
             >
               Pokopia 建築
               <span aria-hidden="true">→</span>

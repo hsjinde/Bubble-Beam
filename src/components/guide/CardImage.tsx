@@ -3,7 +3,7 @@ import { getCard } from "@/data/cards";
 
 function Placeholder({ label }: { label: string }) {
   return (
-    <div className="flex aspect-[63/88] w-full items-center justify-center rounded-lg border-2 border-guide-accent bg-gradient-to-br from-guide-tint to-guide-accent p-1 text-center text-xs font-semibold text-guide-ink">
+    <div className="flex aspect-[63/88] w-full items-center justify-center rounded-lg border border-dashed border-guide-ink-muted bg-guide-bg-panel p-1 text-center text-xs font-medium text-guide-ink-body">
       {label}
     </div>
   );

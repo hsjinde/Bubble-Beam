@@ -3,11 +3,33 @@
 給下一個接手的人（Claude Code 或 `agy`）。這份檔案記錄目前的 UI／前端品質狀態與待辦，
 每輪工作結束時更新它，不要讓它過期。
 
-最後更新：2026-12-08
+最後更新：2026-12-09
 
 ---
 
 ## 目前狀態
+
+**2026-12-09 攻略站 unslop（polish 模式）**，範圍是 `/decks`、`/decks/$deckId`、`/decks/schedule`，
+Pokopia 與首頁沒動。下面 07-23 那段提到的「Tier 徽章金屬立體度」與「StatBar 漸層過渡動畫」
+**已經拿掉了**，不要加回來：
+
+- 深色模式 `--guide-*` 從靛藍「星空」底改成中性石墨（`#0c0e12`／`#1b1f25`），`ink` 跟 `accent`
+  拆開：`ink` 改成米白（文字、實心鈕、搜尋框框線、焦點環共用），`accent` 保留亮水藍。
+  淺色模式的 `:root` 值**一個都沒改**，首頁 `data-theme="light"` 隔離區塊也沒動。
+- 新 token `--guide-signal`（Wilson 長條填色，淺 `#2a6f97`／深 `#38bdf8`）與
+  `--guide-marker-ring`（50% 分界線描邊）。Wilson 長條是全頁唯一用強調色畫的資料，
+  使用率長條改成中性色 `ink-muted/50`。長條不做寬度動畫。
+- 表頭去掉 `tracking-wider` 與全大寫（`TIER`→`Tier`、`WILSON 下界`→`Wilson 下界`）；百分比一律兩位小數＋`tabular-nums`。
+- 「攻略」藥丸改成英文原名那行後面的「・附攻略」文字；展開箭頭改用 lucide `ChevronDown`。
+- TierBadge 去掉內側高光與 hover 放大；DeckCard／DeckPager 去掉 hover 位移與陰影，改成框線換色；
+  VS、操作難度、活動類型、擴充包代號等小藥丸改成安靜的文字；行事曆時間軸改成一張有分隔線的清單。
+- logo 旁的四角星換成 `Doodles.tsx` 的手繪泡泡（四角星單獨放在字標旁會被讀成 AI ✧ 記號）；
+  導覽目前所在分頁加上水藍底線（`aria-[current=page]`）。
+- `/decks` 引言改寫成平實的事實（拿掉「精準校正…真實反映客觀實力」這類宣傳腔），日期另起一行。
+- 重跑過 `scripts/subset-fonts.mjs`，字型子集已更新。
+
+實測（瀏覽器 canvas 解析算繪色，`/decks` 展開全部列，2211 個文字元素）：淺色 0 處失敗、最低 4.63；
+深色 0 處失敗、最低 4.69。搜尋框框線淺 5.07／深 15.67；深色漲跌藥丸 vs 一般列 1.25／1.30（區間內）。
 
 `/decks` 與全站於 2026-07-23 完成 UI/UX Pro Max 全站視覺質感優化（導入 Google Fonts `Plus Jakarta Sans` / `Noto Sans TC`、首頁雙卡片微透光與懸浮質感、Tier 徽章金屬立體度、MetaRanking 排行榜 StatBar 漸層過渡動畫、Pokopia 暖色焦點環與過渡細節）。WCAG AA 對比度全數通過，卡片索引子集化完美維持 (18.0 KB)。
 

@@ -100,14 +100,20 @@ function DecksPage() {
     <GuideLayout>
       <NextSetBanner />
       <h1 className="text-2xl font-bold text-guide-ink sm:text-3xl">TCG Pocket 環境排行榜</h1>
-      <p className="mt-2 text-guide-ink-muted">
-        本排行榜整合 Limitless 大賽統計數據，採用 95% Wilson
-        信賴區間下界進行名次排序，精準校正小樣本帶來的勝率偏差，真實反映牌組的客觀實力與穩定度。牌組名以繁體中文顯示，下方小字為
-        Limitless 的英文原名，方便對照賽事牌表。帶有連結的牌組附有詳細攻略。資料更新日期：
-        {formatSnapshotDate(meta.fetchedAt)}
+      {/*
+        引言只講事實：資料從哪來、怎麼排、名字怎麼讀、什麼時候的資料。
+        原本有「精準校正…真實反映客觀實力與穩定度」這類宣傳腔，排序理由交給下面的 <details>。
+      */}
+      <p className="mt-2 max-w-3xl leading-relaxed text-guide-ink-muted">
+        依 Limitless 賽事數據排出的 Top {meta.decks.length}，名次看的是勝率的 95% Wilson
+        下界，不是勝率本身。牌組名以繁中顯示，下方小字是 Limitless
+        英文原名；標有「附攻略」的牌組有完整攻略。
+      </p>
+      <p className="mt-2 text-sm tabular-nums text-guide-ink-muted">
+        資料更新於 {formatSnapshotDate(meta.fetchedAt)}
         {meta.previousFetchedAt
-          ? `；「名次變動」與 ${formatSnapshotDate(meta.previousFetchedAt)} 的排行相比。`
-          : "。"}
+          ? `，名次變動與 ${formatSnapshotDate(meta.previousFetchedAt)} 相比`
+          : ""}
       </p>
 
       {/*
@@ -116,8 +122,8 @@ function DecksPage() {
         本來也只有滑鼠停留才會出現，觸控與鍵盤使用者拿不到。
         改成 <details>：預設收合不佔版面，但任何裝置都打得開，也進得了搜尋與翻譯。
       */}
-      <details className="mt-3 rounded-xl border border-guide-tint bg-guide-surface/70 px-4 text-sm">
-        <summary className="flex min-h-11 cursor-pointer items-center font-semibold text-guide-ink">
+      <details className="mt-4 rounded-xl border border-guide-tint bg-guide-surface px-4 text-sm">
+        <summary className="flex min-h-11 cursor-pointer items-center font-medium text-guide-ink">
           為什麼不直接照勝率排？
         </summary>
         <div className="pb-4 text-guide-ink-body">

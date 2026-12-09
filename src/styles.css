@@ -118,6 +118,7 @@
   --color-guide-ink-body: var(--guide-ink-body);
   --color-guide-ink-muted: var(--guide-ink-muted);
   --color-guide-on-ink: var(--guide-on-ink);
+  --color-guide-signal: var(--guide-signal);
 
   /*
    * 手寫體 wordmark（首頁的「Piplup!」與兩個子站 header 的 logo）。
@@ -219,6 +220,14 @@
   --guide-on-ink: #ffffff;
 
   /*
+   * signal：排行榜唯一的主圖表（Wilson 下界長條）的填色，全頁唯一用強調色畫的資料。
+   * 淺色沿用 ink 的深水藍，深色是亮水藍（深色的 ink 是米白，不能拿來當資料色）。
+   * marker-ring 是長條上 50% 分界線兩側的描邊，讓那條線在填色與軌道上都看得見。
+   */
+  --guide-signal: #2a6f97;
+  --guide-marker-ring: rgba(29, 82, 115, 0.55);
+
+  /*
    * Tier 段位色階。刻意「低飽和金屬段位感」，與 EnergyIcon 的鮮豔屬性色區隔：
    * 屬性色已佔滿高飽和黃(雷)／綠(草)／藍(水)／紅(火)／紫(超)…，tier 若也用鮮豔
    * 色相就會跟屬性圖示撞色（原本 S 金撞雷、A 藍撞水、B 綠撞草）。改走柔和段位路線，
@@ -271,8 +280,9 @@
    * 量測基準（藥丸的存在感刻意做得很輕，與淺色模式對齊）：
    *   淺色 up   #d1003c / #fce7ec = 4.71；藥丸底 vs 白列 1.18、vs Tier S 列 1.13
    *   淺色 down #007a4c / #e2f3ec = 4.69
-   *   深色 up   #fb8ba5 / #57192c = 5.91；藥丸底 vs 一般列 1.20、vs Tier S 列 1.29
-   *   深色 down #45cf95 / #0d3a28 = 6.42；藥丸底 vs 一般列 1.26、vs Tier S 列 1.35
+   *   深色 up   #fb8ba5 / #57192c = 5.91；藥丸底 vs 一般列 1.25、vs Tier S 列 ≈1.31
+   *   深色 down #45cf95 / #0d3a28 = 6.42；藥丸底 vs 一般列 1.30、vs Tier S 列 ≈1.37
+   *   （深色列背景 2026-12-09 改成中性石墨 #1b1f25 後重量；一般列為瀏覽器實測值）
    * 換色時「文字 vs 藥丸底」要 ≥4.5:1，「藥丸底 vs 列背景」維持在 1.1–1.4 之間——
    * 太低會看不出藥丸，太高就變成搶戲的色塊。
    */
@@ -285,22 +295,31 @@
 
 .dark {
   /*
-   * /decks 深色模式：Deep Indigo Obsidian (Raycast / Arc 高級星空風格)。
-   * 以沉靜深邃的星空夜藍 (#070913) 為頂級舞台基底，搭配高雅靛藍板塊 (#0e1120)
-   * 與微光高亮列 (#15192e)，輔以通透極光冰藍 (#f8fafc / #38bdf8) 與微光邊框 (#465b9c)。
+   * /decks 深色模式：中性石墨底（只帶一點點藍），水藍只留給真正有意義的地方。
+   *
+   * 原本 ink 與 accent 是同一個 #38bdf8，標題、名次、標籤、框線、篩選鈕全部發亮，
+   * 等於沒有東西被強調；底色也是明顯的靛藍，整頁讀起來是「藍色的頁面」。
+   * 現在拆開：
+   * - ink 翻成米白。它同時是文字、實心填色（bg-guide-ink + on-ink）、搜尋框框線與
+   *   全域焦點環，四個角色在米白下都成立（實心鈕變成「米白底＋深字」）。
+   * - accent／signal 保留亮水藍，只給 logo 記號、hover 框線與 Wilson 長條。
+   * - tint（框線、軌道、小標籤底）改成中性髮絲線，不再是發光靛藍框。
+   * 改任何一個值都要重量 RankChangeBadge 藥丸底 vs 列背景（見 :root 的 1.1–1.4 區間）。
    */
-  --guide-bg: #070913;
-  --guide-bg-panel: #0e1120;
-  --guide-bg-highlight: #15192e;
-  --guide-surface: #1b203a;
-  --guide-ink: #38bdf8;
+  --guide-bg: #0c0e12;
+  --guide-bg-panel: #121519;
+  --guide-bg-highlight: #171a1f;
+  --guide-surface: #1b1f25;
+  --guide-ink: #e2e8f0;
   --guide-ink-deep: #f8fafc;
   --guide-ink-body: #cbd5e1;
   --guide-ink-muted: #94a3b8;
   --guide-accent: #38bdf8;
-  --guide-tint: #465b9c;
-  /* 壓在 bg-guide-ink（深色模式下為亮天空藍）上的前景色 */
-  --guide-on-ink: #070913;
+  --guide-signal: #38bdf8;
+  --guide-marker-ring: rgba(226, 232, 240, 0.7);
+  --guide-tint: #2e343d;
+  /* 壓在 bg-guide-ink（深色模式下為米白）上的前景色 */
+  --guide-on-ink: #0c0e12;
 
   /*
    * /pokopia 暖棕系深色值（色相 ≈ 27°）。與 /decks 的水藍區隔在深色模式維持。

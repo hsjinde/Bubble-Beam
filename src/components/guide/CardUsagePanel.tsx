@@ -25,14 +25,11 @@ function UsageTile({ entry }: { entry: MetaCardUsage }) {
   return (
     <figure className="relative">
       <CardImage cardId={entry.id} />
-      <span className="absolute -top-1 -right-1 rounded-full bg-guide-ink px-1.5 py-0.5 text-[0.65rem] font-bold text-guide-on-ink shadow">
+      <span className="absolute -top-1 -right-1 rounded-full bg-guide-ink px-1.5 py-0.5 text-[11px] font-bold tabular-nums text-guide-on-ink shadow-sm">
         ×{entry.modalCount}
       </span>
       <figcaption className="mt-1">
-        <span
-          className="block truncate text-center text-[0.7rem] text-guide-ink-muted"
-          title={name}
-        >
+        <span className="block truncate text-center text-[11px] text-guide-ink-muted" title={name}>
           {name}
         </span>
         {/* 長條是視覺輔助，數字本身已在下一行提供給螢幕報讀者 */}
@@ -45,7 +42,7 @@ function UsageTile({ entry }: { entry: MetaCardUsage }) {
             style={{ width: `${entry.usagePct}%` }}
           />
         </span>
-        <span className="block text-center text-[0.7rem] font-semibold text-guide-ink-deep">
+        <span className="block text-center text-[11px] font-medium tabular-nums text-guide-ink-deep">
           {entry.usagePct}%
         </span>
       </figcaption>
@@ -81,8 +78,11 @@ export function CardUsagePanel({
         {bands.map((band) => (
           <div key={band.key}>
             <div className="flex flex-wrap items-baseline gap-x-2">
-              <span className="rounded-full bg-guide-tint px-2.5 py-0.5 text-xs font-bold text-guide-ink-deep">
-                {band.label} {band.cards.length}
+              <span className="text-xs font-semibold text-guide-ink">
+                {band.label}
+                <span className="ml-1 font-normal tabular-nums text-guide-ink-muted">
+                  {band.cards.length}
+                </span>
               </span>
               <span className="text-xs text-guide-ink-muted">{band.hint}</span>
             </div>
