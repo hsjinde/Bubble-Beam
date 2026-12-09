@@ -12,6 +12,7 @@ import type { MetaTier } from "@/data/types";
  *   C 藍灰   #d4dbe2 / #334a57 → 6.66:1
  *   D 中性灰 #e3e3e6 / #4d4d54 → 6.55:1
  * 改任何一組顏色時請一併重算對比（S 金與雷屬性黃的 redmean 色距 114，不撞）。
+ * 深色模式另有一組「中明度底＋淺字」，定義與對比數字在 styles.css 的 .dark 區塊。
  */
 const TIER_STYLES: Record<MetaTier, { bg: string; ink: string }> = {
   S: { bg: "var(--tier-s-bg)", ink: "var(--tier-s-ink)" },
