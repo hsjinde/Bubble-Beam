@@ -1,5 +1,6 @@
 import { Fragment, useCallback, useMemo, useState } from "react";
 import { Link } from "@tanstack/react-router";
+import { ChevronDown } from "lucide-react";
 import { toDeckNameTC } from "@/data/deck-name";
 import { getDeck } from "@/data/decks";
 import { META_TIER_ORDER } from "@/data/types";
@@ -13,38 +14,50 @@ import { TierBadge } from "./TierBadge";
 import { parseSet, toggleInParam, useDebouncedSearchParam, useDecksSearch } from "./useDecksSearch";
 
 /**
+ * 百分比一律兩位小數。上游給的是數字，52 與 51.96 並排時會變成「52%」對「51.96%」，
+ * 同一欄的小數點對不齊、也像是兩種精度。
+ */
+const pct = (n: number) => `${n.toFixed(2)}%`;
+
+/**
  * 迷你數據條：把窄值域的數字差異視覺化。value/min/max 定義尺標，marker 畫一條
  * 參考線（Wilson 下界用來標 50% 正負勝率分界，放大排名差異的同時守住統計誠實）。
  * aria-hidden：數字本身已提供給螢幕報讀者，條只是視覺輔助、不重複報讀。
- * 顏色走品牌藍系（軌道 guide-tint／填充 guide-ink），不碰 tier／屬性／漲跌色域。
+ * 顏色：軌道 guide-tint；Wilson 下界用 guide-signal，使用率用中性的 ink-muted——
+ * 一排兩條長條若同色就分不出主次。不碰 tier／屬性／漲跌色域。
+ * 值在執行期不會變，所以不做寬度動畫（那只是在載入時晃一下，什麼也沒說明）。
  */
 function StatBar({
   value,
   min,
   max,
   marker,
+  tone = "signal",
 }: {
   value: number;
   min: number;
   max: number;
   marker?: number;
+  /** signal＝主資料（Wilson 下界，全頁唯一用強調色的資料）；neutral＝次要資料 */
+  tone?: "signal" | "neutral";
 }) {
   const clamp = (n: number) => Math.max(0, Math.min(100, n));
   const pct = clamp(((value - min) / (max - min)) * 100);
   const markerPct = marker != null ? clamp(((marker - min) / (max - min)) * 100) : null;
   return (
     <div
-      className="relative mt-1 h-1.5 w-full overflow-hidden rounded-full bg-guide-tint/70"
+      className="relative mt-1 h-1.5 w-full overflow-hidden rounded-full bg-guide-tint"
       aria-hidden="true"
     >
       <div
-        className="h-full rounded-full bg-gradient-to-r from-guide-accent to-guide-ink transition-all duration-500 ease-out"
+        className={`h-full rounded-full ${tone === "signal" ? "bg-guide-signal" : "bg-guide-ink-muted/50"}`}
         style={{ width: `${pct}%` }}
       />
       {markerPct != null && (
-        // 白線＋深藍描邊：在深藍填充（≥50%）與淺藍軌道（<50%）兩種背景都清楚
+        // 表面色細線＋描邊（--guide-marker-ring 分淺／深給值）：在填色與軌道兩種背景都清楚。
+        // 這條 50% 分界線是排行榜的招牌細節，只出現在 Wilson 長條上。
         <div
-          className="absolute inset-y-0 w-px bg-guide-surface shadow-[0_0_0_0.5px_rgba(29,82,115,0.55)]"
+          className="absolute inset-y-0 w-px bg-guide-surface shadow-[0_0_0_0.5px_var(--guide-marker-ring)]"
           style={{ left: `${markerPct}%` }}
         />
       )}
@@ -58,13 +71,25 @@ function StatBar({
  * 英文一定要留著，不是排版裝飾——玩家拿它去 Limitless 對牌表，而 `toDeckNameTC()`
  * 翻不出來時（新寶可夢還沒進 pokemon-names.json）它就是唯一的顯示內容。
  */
-function DeckName({ name }: { name: string }) {
+function DeckName({ name, curated = false }: { name: string; curated?: boolean }) {
   const tc = toDeckNameTC(name);
-  if (!tc) return <span>{name}</span>;
+  // 「附攻略」接在英文原名那一行後面：安靜的文字標記，不另佔一行、也不做成藥丸。
+  // 它在展開鈕裡面，所以只能是文字，不能是另一個連結。
+  const note = curated ? <span className="whitespace-nowrap">・附攻略</span> : null;
+  if (!tc)
+    return (
+      <span className="flex min-w-0 flex-col items-start leading-tight">
+        <span>{name}</span>
+        {note && <span className="text-xs font-normal text-guide-ink-muted">{note}</span>}
+      </span>
+    );
   return (
-    <span className="flex flex-col items-start leading-tight">
+    <span className="flex min-w-0 flex-col items-start leading-tight">
       <span>{tc}</span>
-      <span className="text-xs font-normal text-guide-ink-muted">{name}</span>
+      <span className="text-xs font-normal text-guide-ink-muted">
+        {name}
+        {note}
+      </span>
     </span>
   );
 }
@@ -81,7 +106,7 @@ function ExpandedList({ deck }: { deck: MetaDeck }) {
       <div className="mb-3 flex flex-wrap items-center gap-3 text-xs text-guide-ink-muted">
         {/* 桌面版表格已顯示這些欄位，手機版被隱藏，改在展開區補顯示 */}
         <span className="font-semibold text-guide-ink md:hidden">
-          Wilson 下界 {deck.wilsonLowerBoundPct}%・使用率 {deck.sharePct}%・
+          Wilson 下界 {pct(deck.wilsonLowerBoundPct)}・使用率 {pct(deck.sharePct)}・
           {deck.games.toLocaleString()} 場（{deck.record}）
         </span>
         {/* hover 原本是 #5fa8d3（更亮），白字會掉到 2.62:1；改成加深，hover 態才不會比靜態難讀 */}
@@ -89,7 +114,7 @@ function ExpandedList({ deck }: { deck: MetaDeck }) {
           <Link
             to="/decks/$deckId"
             params={{ deckId: deck.curatedId }}
-            className="inline-flex min-h-11 items-center rounded-full bg-guide-ink px-4 text-xs font-semibold text-guide-on-ink shadow-sm transition hover:bg-guide-ink-deep"
+            className="inline-flex min-h-11 items-center rounded-full bg-guide-ink px-4 text-xs font-semibold text-guide-on-ink transition-colors hover:bg-guide-ink-deep"
           >
             查看完整攻略 →
           </Link>
@@ -187,7 +212,7 @@ export function MetaRanking({ decks }: { decks: MetaDeck[] }) {
           type="search"
           value={query}
           onChange={(e) => setQuery(e.target.value)}
-          placeholder="搜尋牌組名稱（中英皆可，如「密勒頓」或 Miraidon）"
+          placeholder="中英文牌組名，如「密勒頓」或 Miraidon"
           className="mt-1 block min-h-11 w-full rounded-lg border border-guide-ink bg-guide-surface px-3 text-sm text-guide-ink-body placeholder:text-slate-500 dark:placeholder:text-slate-400 sm:max-w-sm"
         />
       </div>
@@ -204,7 +229,7 @@ export function MetaRanking({ decks }: { decks: MetaDeck[] }) {
           role="group"
           aria-label="依 Tier 篩選排行榜（可複選）"
         >
-          <span className="mr-1 text-xs font-semibold text-guide-ink">Tier</span>
+          <span className="mr-1 text-xs font-medium text-guide-ink-muted">Tier</span>
           {availableTiers.map((t) => (
             <Chip key={t} active={tiers.has(t)} onClick={() => toggleTier(t)}>
               {t}
@@ -217,7 +242,7 @@ export function MetaRanking({ decks }: { decks: MetaDeck[] }) {
                 setQuery("");
                 patch({ q: undefined, tier: undefined });
               }}
-              className="min-h-9 rounded-full px-3 text-sm font-semibold text-guide-ink-deep underline hover:text-guide-ink"
+              className="min-h-9 rounded-full px-3 text-sm font-medium text-guide-ink-deep underline transition-colors hover:text-guide-ink"
             >
               清除篩選
             </button>
@@ -227,7 +252,7 @@ export function MetaRanking({ decks }: { decks: MetaDeck[] }) {
           type="button"
           onClick={toggleAll}
           disabled={expandableRanks.length === 0}
-          className="ml-auto min-h-9 rounded-full border border-guide-tint bg-guide-surface px-3.5 text-sm font-semibold text-guide-ink transition hover:border-guide-accent disabled:cursor-not-allowed disabled:opacity-40"
+          className="ml-auto min-h-9 rounded-full border border-guide-tint bg-guide-surface px-3.5 text-sm font-medium text-guide-ink transition-colors hover:border-guide-accent disabled:cursor-not-allowed disabled:opacity-40"
         >
           {allExpanded ? "收合全部" : "展開全部"}
         </button>
@@ -245,45 +270,42 @@ export function MetaRanking({ decks }: { decks: MetaDeck[] }) {
           排行榜裡沒有符合的牌組。Top {decks.length} 只收錄上榜牌組，冷門牌組不會出現在這裡。
         </p>
       ) : (
-        <div className="overflow-x-auto rounded-xl border border-guide-tint bg-guide-surface shadow-sm">
-          <table className="w-full text-sm md:min-w-[640px]">
+        <div className="overflow-x-auto rounded-xl border border-guide-tint bg-guide-surface">
+          <table className="w-full text-sm tabular-nums md:min-w-[640px]">
             <thead>
-              <tr className="border-b border-guide-tint bg-guide-bg-highlight text-left text-guide-ink">
+              <tr className="border-b border-guide-tint bg-guide-bg-highlight text-left text-guide-ink-muted">
                 <th
                   scope="col"
-                  className="px-2 py-2.5 font-bold whitespace-nowrap text-xs tracking-wider md:px-3"
+                  className="px-2 py-2.5 font-medium whitespace-nowrap text-xs md:px-3"
                   title="名次；旁邊是與上次更新相比的變化"
                 >
                   #
                 </th>
-                <th scope="col" className="px-2 py-2.5 font-bold text-xs tracking-wider md:px-3">
-                  TIER
+                <th scope="col" className="px-2 py-2.5 font-medium text-xs md:px-3">
+                  Tier
                 </th>
-                <th scope="col" className="px-2 py-2.5 font-bold text-xs tracking-wider md:px-3">
+                <th scope="col" className="px-2 py-2.5 font-medium text-xs md:px-3">
                   牌組
                 </th>
                 <th
                   scope="col"
-                  className="hidden px-3 py-2.5 text-right font-bold text-xs tracking-wider md:table-cell"
+                  className="hidden px-3 py-2.5 text-right font-medium text-xs md:table-cell"
                   title="Wilson score 95% 信賴下界"
                 >
-                  WILSON 下界
+                  Wilson 下界
                 </th>
-                <th
-                  scope="col"
-                  className="px-2 py-2.5 text-right font-bold text-xs tracking-wider md:px-3"
-                >
+                <th scope="col" className="px-2 py-2.5 text-right font-medium text-xs md:px-3">
                   勝率
                 </th>
                 <th
                   scope="col"
-                  className="hidden px-3 py-2.5 text-right font-bold text-xs tracking-wider md:table-cell"
+                  className="hidden px-3 py-2.5 text-right font-medium text-xs md:table-cell"
                 >
                   使用率
                 </th>
                 <th
                   scope="col"
-                  className="hidden px-3 py-2.5 text-right font-bold text-xs tracking-wider md:table-cell"
+                  className="hidden px-3 py-2.5 text-right font-medium text-xs md:table-cell"
                 >
                   場數 (W-L-T)
                 </th>
@@ -302,7 +324,7 @@ export function MetaRanking({ decks }: { decks: MetaDeck[] }) {
                     >
                       <td className="px-2 py-2 whitespace-nowrap md:px-3">
                         <span className="inline-flex items-center gap-1.5">
-                          <span className="font-bold text-guide-ink">{d.rank}</span>
+                          <span className="font-semibold text-guide-ink">{d.rank}</span>
                           <RankChangeBadge deck={d} />
                         </span>
                       </td>
@@ -317,41 +339,40 @@ export function MetaRanking({ decks }: { decks: MetaDeck[] }) {
                             aria-expanded={isExpanded}
                             aria-controls={`deck-cards-${d.rank}`}
                             // min-h-11：手機上這是本頁主要互動，原本只有 20px 高
-                            className="flex min-h-11 w-full cursor-pointer flex-wrap items-center gap-x-1.5 gap-y-1 text-left text-guide-ink-body hover:text-guide-ink"
+                            className="flex min-h-11 w-full cursor-pointer items-center gap-2 text-left text-guide-ink-body transition-colors hover:text-guide-ink"
                           >
-                            <DeckName name={d.name} />
-                            {d.curatedId && (
-                              <span className="rounded-full bg-guide-tint px-2 py-0.5 text-xs font-semibold text-guide-ink-deep">
-                                攻略
-                              </span>
-                            )}
-                            <span aria-hidden="true" className="text-xs text-guide-ink">
-                              {isExpanded ? "▲" : "▼"}
-                            </span>
+                            <DeckName name={d.name} curated={!!d.curatedId} />
+                            <ChevronDown
+                              aria-hidden="true"
+                              strokeWidth={1.5}
+                              className={`h-4 w-4 shrink-0 text-guide-ink-muted transition-transform duration-150 ${
+                                isExpanded ? "rotate-180" : ""
+                              }`}
+                            />
                           </button>
                         ) : (
-                          <DeckName name={d.name} />
+                          <DeckName name={d.name} curated={!!d.curatedId} />
                         )}
                       </td>
                       <td className="hidden px-3 py-2 md:table-cell">
                         <div className="ml-auto flex w-24 flex-col items-end">
                           <span className="font-semibold text-guide-ink-body">
-                            {d.wilsonLowerBoundPct}%
+                            {pct(d.wilsonLowerBoundPct)}
                           </span>
                           <StatBar value={d.wilsonLowerBoundPct} min={45} max={55} marker={50} />
                         </div>
                       </td>
                       <td className="px-2 py-2 text-right text-guide-ink-muted md:px-3">
-                        {d.winratePct}%
+                        {pct(d.winratePct)}
                       </td>
                       <td className="hidden px-3 py-2 md:table-cell">
                         <div className="ml-auto flex w-20 flex-col items-end">
-                          <span className="text-guide-ink-muted">{d.sharePct}%</span>
-                          <StatBar value={d.sharePct} min={0} max={maxShare} />
+                          <span className="text-guide-ink-muted">{pct(d.sharePct)}</span>
+                          <StatBar value={d.sharePct} min={0} max={maxShare} tone="neutral" />
                         </div>
                       </td>
                       {/* 與左邊「勝率」欄同一個 token，別再各自寫一套 slate 色階 */}
-                      <td className="hidden px-3 py-2 text-right text-guide-ink-muted md:table-cell">
+                      <td className="hidden px-3 py-2 text-right whitespace-nowrap text-guide-ink-muted md:table-cell">
                         {d.games.toLocaleString()} ({d.record})
                       </td>
                     </tr>

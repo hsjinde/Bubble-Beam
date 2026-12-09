@@ -118,6 +118,7 @@
   --color-guide-ink-body: var(--guide-ink-body);
   --color-guide-ink-muted: var(--guide-ink-muted);
   --color-guide-on-ink: var(--guide-on-ink);
+  --color-guide-signal: var(--guide-signal);
 
   /*
    * 手寫體 wordmark（首頁的「Piplup!」與兩個子站 header 的 logo）。
@@ -219,6 +220,14 @@
   --guide-on-ink: #ffffff;
 
   /*
+   * signal：排行榜唯一的主圖表（Wilson 下界長條）的填色，全頁唯一用強調色畫的資料。
+   * 淺色沿用 ink 的深水藍，深色用深海 accent #5fa8d3（比 ink 暗一階，長條不會跟文字搶）。
+   * marker-ring 是長條上 50% 分界線兩側的描邊，讓那條線在填色與軌道上都看得見。
+   */
+  --guide-signal: #2a6f97;
+  --guide-marker-ring: rgba(29, 82, 115, 0.55);
+
+  /*
    * Tier 段位色階。刻意「低飽和金屬段位感」，與 EnergyIcon 的鮮豔屬性色區隔：
    * 屬性色已佔滿高飽和黃(雷)／綠(草)／藍(水)／紅(火)／紫(超)…，tier 若也用鮮豔
    * 色相就會跟屬性圖示撞色（原本 S 金撞雷、A 藍撞水、B 綠撞草）。改走柔和段位路線，
@@ -311,6 +320,9 @@
   --guide-ink-body: #c3d6df;
   --guide-ink-muted: #8aa4b1;
   --guide-accent: #5fa8d3;
+  /* Wilson 長條填色：深海版直接用 accent；vs 軌道 tint #2a5468 ≈3.1:1 */
+  --guide-signal: #5fa8d3;
+  --guide-marker-ring: rgba(230, 243, 250, 0.7);
   --guide-tint: #2a5468;
   /* 壓在 bg-guide-ink（深色模式下為淺海藍）上的前景色，9.24:1 */
   --guide-on-ink: #0a1a22;

@@ -10,7 +10,7 @@ export function DeckCard({ deck }: { deck: Deck }) {
     <Link
       to="/decks/$deckId"
       params={{ deckId: deck.id }}
-      className="block min-w-0 rounded-xl border border-guide-tint bg-guide-surface p-4 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md"
+      className="block min-w-0 rounded-xl border border-guide-tint bg-guide-surface p-4 transition-colors hover:border-guide-accent hover:bg-guide-bg-highlight"
     >
       <div className="flex items-start gap-4">
         <div className="w-20 shrink-0">
@@ -20,7 +20,7 @@ export function DeckCard({ deck }: { deck: Deck }) {
         <div className="min-w-0">
           <div className="flex items-center gap-2">
             <TierBadge tier={deck.tier} />
-            <h3 className="min-w-0 flex-1 truncate text-lg font-bold text-guide-ink">
+            <h3 className="min-w-0 flex-1 truncate text-lg font-semibold text-guide-ink">
               {deck.name}
             </h3>
           </div>

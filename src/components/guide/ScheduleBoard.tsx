@@ -43,12 +43,12 @@ function EventCard({ event, now }: { event: GameEvent; now: number }) {
   // 8/9 開始、8/16 結束的活動會在 8/3 顯示成「13 天後開始」（那是到結束日的天數）。
   const days = daysUntil(isUpcoming ? event.startAt : (event.endAt ?? event.startAt), now);
   return (
-    <li className="rounded-xl border border-guide-tint bg-guide-surface p-4 shadow-xs">
+    <li className="rounded-xl border border-guide-tint bg-guide-surface p-4">
       <div className="flex flex-wrap items-center gap-2">
-        <span className="rounded-full bg-guide-tint px-2.5 py-0.5 text-xs font-bold text-guide-ink-deep">
+        <span className="text-xs font-medium text-guide-ink-muted">
           {EVENT_TYPE_LABEL[event.type]}
         </span>
-        <span className="rounded-full bg-guide-ink px-2.5 py-0.5 text-xs font-bold text-guide-on-ink">
+        <span className="rounded-full bg-guide-ink px-2.5 py-0.5 text-xs font-semibold tabular-nums text-guide-on-ink">
           {isUpcoming
             ? days <= 0
               ? "即將開始"
@@ -60,7 +60,7 @@ function EventCard({ event, now }: { event: GameEvent; now: number }) {
       </div>
       {/* 繁中為主、英文原名小字並列，與排行榜的牌組名同一套體例。
           官方還沒公布繁中名的（titleTC 缺）就只出英文，不自己編譯名。 */}
-      <h3 className="mt-2 font-bold text-guide-ink">
+      <h3 className="mt-2 font-semibold text-guide-ink">
         {event.titleTC ?? event.title}
         {event.titleTC && (
           <span className="mt-0.5 block text-xs font-normal text-guide-ink-muted">
@@ -68,7 +68,7 @@ function EventCard({ event, now }: { event: GameEvent; now: number }) {
           </span>
         )}
       </h3>
-      <p className="mt-1 text-sm text-guide-ink-muted">
+      <p className="mt-1 text-sm tabular-nums text-guide-ink-muted">
         {formatDate(event.startAt)}
         {event.endAt ? ` – ${formatDate(event.endAt)}` : " 發售"}
       </p>
@@ -126,27 +126,24 @@ export function ScheduleBoard() {
           共 {timeline.length} 個擴充包，發售日與卡數來自社群卡片資料庫，隨上游自動更新。
           繁中包名取自官方公告；官方沒有正式繁中名的（promo 系列）保留英文原名。
         </p>
-        <ol className="mt-4 space-y-2">
+        <ol className="mt-4 divide-y divide-guide-tint rounded-xl border border-guide-tint bg-guide-surface">
           {timeline.map((s) => (
-            <li
-              key={s.code}
-              className="flex flex-wrap items-baseline gap-x-3 gap-y-1 rounded-xl border border-guide-tint bg-guide-surface px-4 py-3"
-            >
-              <span className="w-20 shrink-0 text-sm font-semibold text-guide-ink-muted">
+            <li key={s.code} className="flex flex-wrap items-baseline gap-x-3 gap-y-1 px-4 py-3">
+              <span className="w-20 shrink-0 text-sm tabular-nums text-guide-ink-muted">
                 {s.releaseDate.replace(/-/g, "/")}
               </span>
-              <span className="rounded-full bg-guide-tint px-2 py-0.5 text-xs font-bold text-guide-ink-deep">
-                {s.code}
-              </span>
+              <span className="w-16 shrink-0 font-mono text-xs text-guide-ink-muted">{s.code}</span>
               {/* 與上方活動卡同一套體例：有繁中名就繁中為主、英文原名小字並列 */}
-              <span className="font-semibold text-guide-ink">
+              <span className="font-medium text-guide-ink">
                 {s.nameTC ?? s.nameEN}
                 {s.nameTC && (
                   <span className="ml-2 text-xs font-normal text-guide-ink-muted">{s.nameEN}</span>
                 )}
               </span>
               {typeof s.count === "number" && (
-                <span className="text-sm text-guide-ink-muted">{s.count} 張</span>
+                <span className="ml-auto text-sm tabular-nums text-guide-ink-muted">
+                  {s.count} 張
+                </span>
               )}
             </li>
           ))}

@@ -24,9 +24,9 @@ export function Chip({
       aria-pressed={active}
       aria-label={label}
       onClick={onClick}
-      className={`inline-flex min-h-9 items-center gap-1 rounded-full px-3.5 text-sm font-semibold whitespace-nowrap transition ${
+      className={`inline-flex min-h-9 items-center gap-1 rounded-full px-3.5 text-sm font-medium whitespace-nowrap transition-colors ${
         active
-          ? "bg-guide-ink text-guide-on-ink shadow-sm"
+          ? "border border-guide-ink bg-guide-ink text-guide-on-ink"
           : "border border-guide-tint bg-guide-surface text-guide-ink hover:border-guide-accent"
       }`}
     >
