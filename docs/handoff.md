@@ -389,6 +389,13 @@ placeholder `slate-500` 4.76:1、不加 `focus:outline-none`），不要重新�
   - **重要不變式**：首頁相關元件（`routes/index.tsx`、`GuideEntry.tsx`、`PokopiaEntry.tsx`、`Doodles.tsx`、`VideoBackdrop.tsx`）**嚴禁使用 `dark:` Tailwind utility**，因為 `@custom-variant dark` 會匹配 `<html>` 的 `.dark` class，不受 DOM 樹子選擇器 token 覆寫影響。
 - **雙模式對比度實測結果**：
   - `/decks`（含展開列）、`/decks/$deckId`、`/decks/schedule`、`/pokopia`（含篩選與詳情）、`/pokopia/videos`、`/pokopia/habitats`、`/no-such-page` (404) 等 7 頁雙模式 14 次量測，`failCount` **全數為 0**。
+- **2026-12-09 換掉 /decks 深色色板**：原本的 Deep Indigo（`#070913` 底、全站同一個霓虹 `#38bdf8`）
+  色相偏到 ≈230°，跟淺色品牌藍（≈202°）脫節，看不出是水系站。改成「深海」：`#0a1a22` 底、
+  `#7cc4ea` 標題、沿用淺色的 `#5fa8d3` 當 accent，色相鎖在 ≈200°。同時補了 `--tier-*` 的深色值
+  （原本粉彩實心圓在深底上最刺眼），並把排名藥丸改成「比列更暗的凹槽」。
+  明度階層 `bg < panel < surface < highlight` 是刻意的——highlight 要比 surface 亮，Tier S 列才分得出來。
+  量測：`/decks`（展開全部，2151 個文字元素）、`/decks/$deckId`、`/decks/schedule` 深色 `failCount` 皆 0，最低 4.64。
+  淺色值（`:root`）完全沒動。/pokopia 的深色暖棕色板也沒動。
 
 ### 11. 排行榜資料更新（2026-08-10）
 
