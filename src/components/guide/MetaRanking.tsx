@@ -46,7 +46,7 @@ function StatBar({
   const markerPct = marker != null ? clamp(((marker - min) / (max - min)) * 100) : null;
   return (
     <div
-      className="relative mt-1 h-1.5 w-full overflow-hidden rounded-full bg-guide-tint"
+      className="relative mt-1 h-1.5 w-full overflow-hidden rounded-full bg-guide-track"
       aria-hidden="true"
     >
       <div
@@ -109,12 +109,12 @@ function ExpandedList({ deck }: { deck: MetaDeck }) {
           Wilson 下界 {pct(deck.wilsonLowerBoundPct)}・使用率 {pct(deck.sharePct)}・
           {deck.games.toLocaleString()} 場（{deck.record}）
         </span>
-        {/* hover 原本是 #5fa8d3（更亮），白字會掉到 2.62:1；改成加深，hover 態才不會比靜態難讀 */}
+        {/* 淺色 hover 往深走（往亮走白字會掉到 2.62:1）；深色底是近白，再往白走看不出變化，改成冰藍 accent */}
         {deck.curatedId && (
           <Link
             to="/decks/$deckId"
             params={{ deckId: deck.curatedId }}
-            className="inline-flex min-h-11 items-center rounded-full bg-guide-ink px-4 text-xs font-semibold text-guide-on-ink transition-colors hover:bg-guide-ink-deep"
+            className="inline-flex min-h-11 items-center rounded-full bg-guide-ink px-4 text-xs font-semibold text-guide-on-ink transition-colors hover:bg-guide-ink-deep dark:hover:bg-guide-accent"
           >
             查看完整攻略 →
           </Link>
@@ -213,7 +213,7 @@ export function MetaRanking({ decks }: { decks: MetaDeck[] }) {
           value={query}
           onChange={(e) => setQuery(e.target.value)}
           placeholder="中英文牌組名，如「密勒頓」或 Miraidon"
-          className="mt-1 block min-h-11 w-full rounded-lg border border-guide-ink bg-guide-surface px-3 text-sm text-guide-ink-body placeholder:text-slate-500 dark:placeholder:text-slate-400 sm:max-w-sm"
+          className="mt-1 block min-h-11 w-full rounded-lg border border-guide-field bg-guide-surface px-3 text-sm text-guide-ink-body placeholder:text-slate-500 dark:placeholder:text-slate-400 sm:max-w-sm"
         />
       </div>
 

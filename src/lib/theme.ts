@@ -14,7 +14,7 @@ export const THEME_STORAGE_KEY = "piplup-theme";
 /** 淺色沿用 __root.tsx 既有的 theme-color，不能改——那會動到淺色模式的行為。 */
 const THEME_COLOR: Record<ResolvedTheme, string> = {
   light: "#2a6f97",
-  dark: "#0a1a22", // = .dark 的 --guide-bg
+  dark: "#030710", // = .dark 的 --guide-bg
 };
 
 const DARK_QUERY = "(prefers-color-scheme: dark)";

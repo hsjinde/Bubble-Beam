@@ -119,6 +119,8 @@
   --color-guide-ink-muted: var(--guide-ink-muted);
   --color-guide-on-ink: var(--guide-on-ink);
   --color-guide-signal: var(--guide-signal);
+  --color-guide-track: var(--guide-track);
+  --color-guide-field: var(--guide-field);
 
   /*
    * 手寫體 wordmark（首頁的「Piplup!」與兩個子站 header 的 logo）。
@@ -189,8 +191,7 @@
   /*
    * /decks 攻略頁色板：刻意維持原始十六進位、不轉 oklch。這是既有品牌配色
    * （見 CLAUDE.md）的具名化，不是新配色決定，色值必須逐位元組對應。攻略頁
-   * 不套用上面這組 shadcn/oklch design system，兩者刻意分開。這組沒有 .dark
-   * 對應值——攻略頁沒有深色模式。
+   * 不套用上面這組 shadcn/oklch design system，兩者刻意分開。深色值在 .dark 區塊。
    */
   --guide-ink: #2a6f97;
   --guide-ink-deep: #1d5273;
@@ -211,7 +212,7 @@
    * 深色值見 .dark 區塊。
    *
    * on-ink 是「壓在 bg-guide-ink 上的前景色」。深色模式下 --guide-ink
-   * 會翻成淺藍，白字會爆掉，所以前景必須跟著翻——沿用 Material 的
+   * 會翻成近白，白字會看不見，所以前景必須跟著翻——沿用 Material 的
    * on-<color> 命名慣例。
    */
   --guide-surface: #ffffff;
@@ -221,11 +222,18 @@
 
   /*
    * signal：排行榜唯一的主圖表（Wilson 下界長條）的填色，全頁唯一用強調色畫的資料。
-   * 淺色沿用 ink 的深水藍，深色用深海 accent #5fa8d3（比 ink 暗一階，長條不會跟文字搶）。
+   * 淺色沿用 ink 的深水藍，深色用夜潛的冰藍 #7fc8ff（深色下文字是近白，長條是全頁唯一有彩度的資料）。
    * marker-ring 是長條上 50% 分界線兩側的描邊，讓那條線在填色與軌道上都看得見。
    */
   --guide-signal: #2a6f97;
   --guide-marker-ring: rgba(29, 82, 115, 0.55);
+
+  /*
+   * track：長條圖軌道；field：輸入框邊框。淺色值刻意等於 tint／ink（零視覺變化），
+   * 拆出來是因為深色模式下 tint 要當 hairline、ink 要當近白字，兩者都不能再兼職。
+   */
+  --guide-track: #bfe3f5;
+  --guide-field: #2a6f97;
 
   /*
    * Tier 段位色階。刻意「低飽和金屬段位感」，與 EnergyIcon 的鮮豔屬性色區隔：
@@ -275,15 +283,15 @@
    * 三組都必須分模式給值，理由各不相同：
    * - same 是純文字色，直接踩在頁面背景上。
    * - up／down 是「藥丸底＋文字」的組合。淺色模式的硬編淺粉／淺綠壓在深色頁面
-   *   （#0a1a22）上會變成整頁唯一的亮色塊，重量遠超過它該有的份量。
+   *   （#030710）上會變成整頁唯一的亮色塊，重量遠超過它該有的份量。
    *
    * 量測基準（藥丸的存在感刻意做得很輕，與淺色模式對齊）：
    *   淺色 up   #d1003c / #fce7ec = 4.71；藥丸底 vs 白列 1.18、vs Tier S 列 1.13
    *   淺色 down #007a4c / #e2f3ec = 4.69
-   *   深色 up   #fb8ba5 / #3a0e1c = 7.41；藥丸底 vs 一般列 1.15、vs Tier S 列 1.39
-   *   深色 down #45cf95 / #06261a = 8.16；藥丸底 vs 一般列 1.11、vs Tier S 列 1.34
-   * 深色藥丸是「比列更暗的凹槽」，不是更亮的色塊——深海底的列本身已有明度，
-   * 藥丸往亮走就會跟 Tier S 列（highlight）撞在一起。
+   *   深色 up   #fb8ba5 / #521628 ≈ 6.2；藥丸底 vs 一般列 ≈1.33、vs Tier S 列 ≈1.17
+   *   深色 down #45cf95 / #0c3323 ≈ 7.0；藥丸底 vs 一般列 ≈1.34、vs Tier S 列 ≈1.18
+   * 深色藥丸是「比列略亮的色塊」。夜潛的列已經接近純黑，舊版「比列更暗的凹槽」
+   * 做法在這裡沒有空間（凹槽 vs Tier S 列只剩 1.02，藥丸形狀直接消失）。
    * 換色時「文字 vs 藥丸底」要 ≥4.5:1，「藥丸底 vs 列背景」維持在 1.1–1.4 之間——
    * 太低會看不出藥丸，太高就變成搶戲的色塊。
    */
@@ -296,52 +304,50 @@
 
 .dark {
   /*
-   * /decks 深色模式：「深海」。色相鎖在 ≈200°，與淺色品牌色 #2a6f97 同一個藍，
-   * 不往靛藍／紫偏——前一版 Deep Indigo（#070913 底、#465b9c 邊框，色相 ≈230°）
-   * 一切到深色就看不出是水系站，而且標題／連結／邊框／進度條全用同一個霓虹
-   * #38bdf8，整頁都在發光。參考 getdesign.md 的 Databricks navy-teal 與
-   * Snowflake 深色頁尾。
+   * /decks 深色模式：「夜潛」。依 getdesign.md 兩份 DESIGN.md 組成：
+   *   - LangChain 的深色帶：近黑海軍底 #030710、冰藍 sky #7fc8ff 當唯一強調色、
+   *     冰白實心主按鈕配近黑字（bg-guide-ink + on-ink）。
+   *   - Raycast／Linear 的結構：低彩度表面階梯、1px hairline、不用陰影，
+   *     強調色只給資料（Wilson 長條）、目前分頁、hover 框與連結底線。
+   * 上一版「深海」把底、卡、框、標題全做成同一個飽和藍綠，層次糊成一片。
+   * 這版的藍只留在 accent／signal，文字回到近白，色相仍在 ≈205°（水系，不偏靛紫）。
    *
-   * 明度階層由暗到亮：bg < panel < surface（表格列）< highlight（表頭、Tier S 列、
-   * hover）。highlight 必須比 surface 亮，Tier S 列才分得出來。
-   * accent 直接沿用淺色的 #5fa8d3（在深底上夠亮）；ink 是它提亮的 #7cc4ea。
+   * 明度階層由暗到亮：bg < panel < surface（表格列）< highlight（表頭、Tier S 列、hover）。
+   * tint 在深色模式是 hairline 框線；長條軌道另用 track，輸入框邊框另用 field。
    *
-   * 實測對比（WCAG，算繪值）：
-   *   ink #7cc4ea      / bg 9.24、surface 7.57、highlight 6.27
-   *   ink-muted #8aa4b1 / surface 5.55、highlight 4.60（最低點，別再壓暗）
-   *   ink-deep / tint（「攻略」chip）7.23
+   * 實測對比（WCAG，算繪值）見 docs/handoff.md 的同日段落。
    */
-  --guide-bg: #0a1a22;
-  --guide-bg-panel: #0f242e;
-  --guide-bg-highlight: #183a4b;
-  --guide-surface: #132c38;
-  --guide-ink: #7cc4ea;
-  --guide-ink-deep: #e6f3fa;
-  --guide-ink-body: #c3d6df;
-  --guide-ink-muted: #8aa4b1;
-  --guide-accent: #5fa8d3;
-  /* Wilson 長條填色：深海版直接用 accent；vs 軌道 tint #2a5468 ≈3.1:1 */
-  --guide-signal: #5fa8d3;
-  --guide-marker-ring: rgba(230, 243, 250, 0.7);
-  --guide-tint: #2a5468;
-  /* 壓在 bg-guide-ink（深色模式下為淺海藍）上的前景色，9.24:1 */
-  --guide-on-ink: #0a1a22;
+  --guide-bg: #030710;
+  --guide-bg-panel: #0a0f1a;
+  --guide-surface: #0d1322;
+  --guide-bg-highlight: #161f34;
+  --guide-ink: #eaf4fb;
+  --guide-ink-deep: #ffffff;
+  --guide-ink-body: #b8c5d3;
+  --guide-ink-muted: #8b96a8;
+  --guide-accent: #7fc8ff;
+  --guide-signal: #7fc8ff;
+  --guide-marker-ring: rgba(234, 244, 251, 0.7);
+  --guide-tint: #232c3d;
+  --guide-track: #243049;
+  /* 輸入框邊框，vs surface ≥3:1（WCAG 1.4.11） */
+  --guide-field: #52708f;
+  --guide-on-ink: #030710;
 
   /*
-   * Tier 徽章深色值：淺色那組粉彩實心圓在深底上是整頁最亮的點，改成同色相的
-   * 中明度底＋淺字。底色 vs 一般列約 1.5–2.0、vs Tier S 列 1.3–1.7，徽章看得見
-   * 但不搶戲。文字對比：S 5.65、A 5.82、B 7.01、C 6.88、D 6.95。
+   * Tier 徽章深色值：Raycast 的 soft badge 做法——同色相的暗底＋亮字，
+   * 只有 S 帶金色、A 帶冰藍，B 以下逐級退成中性灰，段位靠明度讀，不靠彩虹。
    */
-  --tier-s-bg: #6b5518;
-  --tier-s-ink: #fbe3a0;
-  --tier-a-bg: #2b6383;
-  --tier-a-ink: #e6f4fc;
-  --tier-b-bg: #25506a;
-  --tier-b-ink: #d6ebf6;
-  --tier-c-bg: #3a4c58;
-  --tier-c-ink: #dce3e9;
-  --tier-d-bg: #44464c;
-  --tier-d-ink: #dcdde1;
+  --tier-s-bg: #3a2f12;
+  --tier-s-ink: #f5cf63;
+  --tier-a-bg: #0f2a44;
+  --tier-a-ink: #7fc8ff;
+  --tier-b-bg: #18253a;
+  --tier-b-ink: #b4cbe2;
+  --tier-c-bg: #1c2433;
+  --tier-c-ink: #a3adbb;
+  --tier-d-bg: #1d2027;
+  --tier-d-ink: #9a9ea6;
 
   /*
    * /pokopia 暖棕系深色值（色相 ≈ 27°）。與 /decks 的水藍區隔在深色模式維持。
@@ -362,9 +368,9 @@
   --rank-same-ink: #93a1ad;
   /* 深色藥丸：改成同色相的深底＋亮字，量測值見 :root 的註解 */
   --rank-up-ink: #fb8ba5;
-  --rank-up-bg: #3a0e1c;
+  --rank-up-bg: #521628;
   --rank-down-ink: #45cf95;
-  --rank-down-bg: #06261a;
+  --rank-down-bg: #0c3323;
 
   /*
    * shadcn/oklch design system 的深色值（只有 404 與 error 頁在用）。
@@ -409,7 +415,7 @@
  * 首頁不參與深色模式：它是全螢幕影片背景＋手繪塗鴉的遊樂場，沒有可反轉的
  * 主題表面。但它**讀 guide token**（index.tsx 的標題與 tint 疊層、GuideEntry
  * 的文字、Doodles 的線條、VideoBackdrop 的 fallback 底），而 .dark 掛在
- * <html> 上是全站生效的——不隔離的話，GuideEntry 的便條紙會變成白底配淺藍字。
+ * <html> 上是全站生效的——不隔離的話，GuideEntry 的便條紙會變成白底配近白字。
  *
  * 自訂屬性沿 DOM 樹繼承（不是視覺樹），所以 GuideEntry／PokopiaEntry 雖然是
  * fixed 定位，仍在 <main> 的子樹內，涵蓋得到。
@@ -422,6 +428,8 @@
  * 要改首頁配色就直接改值。破壞這條的症狀只在「深色模式的首頁」出現，很難聯想。
  */
 .dark [data-theme="light"] {
+  --guide-track: #bfe3f5;
+  --guide-field: #2a6f97;
   --guide-ink: #2a6f97;
   --guide-ink-deep: #1d5273;
   --guide-accent: #5fa8d3;

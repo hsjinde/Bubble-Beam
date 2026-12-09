@@ -35,7 +35,7 @@ function UsageTile({ entry }: { entry: MetaCardUsage }) {
         {/* 長條是視覺輔助，數字本身已在下一行提供給螢幕報讀者 */}
         <span
           aria-hidden="true"
-          className="mt-0.5 block h-1 w-full overflow-hidden rounded-full bg-guide-tint"
+          className="mt-0.5 block h-1 w-full overflow-hidden rounded-full bg-guide-track"
         >
           <span
             className="block h-full rounded-full bg-guide-ink"
