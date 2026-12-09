@@ -1,18 +1,18 @@
 {
-  "fetchedAt": "2026-12-08T01:45:54.976Z",
+  "fetchedAt": "2026-12-09T23:06:23.644Z",
   "source": "https://play.limitlesstcg.com/decks?game=pocket",
-  "previousFetchedAt": "2026-12-05T01:52:45.948Z",
+  "previousFetchedAt": "2026-12-08T01:45:54.976Z",
   "decks": [
     {
       "rank": 1,
       "previousRank": 1,
       "name": "Mega Altaria ex Espeon",
       "tier": "S",
-      "wilsonLowerBoundPct": 53.77,
-      "winratePct": 53.99,
+      "wilsonLowerBoundPct": 53.8,
+      "winratePct": 54.01,
       "sharePct": 5.69,
-      "games": 4377,
-      "record": "2363-1904-110",
+      "games": 4384,
+      "record": "2368-1905-111",
       "curatedId": "mega-altaria-espeon",
       "cards": [
         {
@@ -543,10 +543,10 @@
       "name": "Hoopa ex Mega Absol ex",
       "tier": "S",
       "wilsonLowerBoundPct": 52.32,
-      "winratePct": 52.72,
+      "winratePct": 52.71,
       "sharePct": 7.51,
-      "games": 5723,
-      "record": "3017-2603-103",
+      "games": 5729,
+      "record": "3020-2606-103",
       "curatedId": "hoopa-mega-absol",
       "cards": [
         {
@@ -913,14 +913,14 @@
     },
     {
       "rank": 6,
-      "previousRank": 7,
+      "previousRank": 6,
       "name": "Dedenne ex Indeedee ex",
       "tier": "A",
-      "wilsonLowerBoundPct": 51.96,
-      "winratePct": 53.56,
-      "sharePct": 1.81,
-      "games": 1335,
-      "record": "715-591-29",
+      "wilsonLowerBoundPct": 51.84,
+      "winratePct": 53.44,
+      "sharePct": 1.82,
+      "games": 1338,
+      "record": "715-594-29",
       "cards": [
         {
           "id": "B3b-24",
@@ -1106,12 +1106,12 @@
     },
     {
       "rank": 7,
-      "previousRank": 6,
+      "previousRank": 7,
       "name": "Vespiquen ex Shuckle ex",
       "tier": "A",
       "wilsonLowerBoundPct": 51.73,
       "winratePct": 52.78,
-      "sharePct": 5.08,
+      "sharePct": 5.07,
       "games": 3602,
       "record": "1901-1659-42",
       "curatedId": "vespiquen-shuckle",
@@ -1652,7 +1652,7 @@
     },
     {
       "rank": 10,
-      "previousRank": 20,
+      "previousRank": 10,
       "name": "Mega Lucario ex Greninja",
       "tier": "A",
       "wilsonLowerBoundPct": 51.01,
@@ -1831,7 +1831,7 @@
     },
     {
       "rank": 11,
-      "previousRank": 10,
+      "previousRank": 11,
       "name": "Entei ex Charizard",
       "tier": "A",
       "wilsonLowerBoundPct": 50.93,
@@ -2002,14 +2002,14 @@
     },
     {
       "rank": 12,
-      "previousRank": 11,
+      "previousRank": 12,
       "name": "Mega Charizard Y ex Entei ex",
       "tier": "A",
-      "wilsonLowerBoundPct": 50.28,
-      "winratePct": 50.31,
+      "wilsonLowerBoundPct": 50.26,
+      "winratePct": 50.29,
       "sharePct": 12.81,
-      "games": 8911,
-      "record": "4483-4248-180",
+      "games": 8914,
+      "record": "4483-4251-180",
       "curatedId": "mega-charizard-entei",
       "cards": [
         {
@@ -2208,7 +2208,7 @@
     },
     {
       "rank": 13,
-      "previousRank": 12,
+      "previousRank": 13,
       "name": "Umbreon Mega Absol ex",
       "tier": "A",
       "wilsonLowerBoundPct": 50.24,
@@ -2403,7 +2403,7 @@
     },
     {
       "rank": 14,
-      "previousRank": 13,
+      "previousRank": 14,
       "name": "Mega Lucario ex Lucario",
       "tier": "A",
       "wilsonLowerBoundPct": 50.08,
@@ -2643,12 +2643,12 @@
     },
     {
       "rank": 15,
-      "previousRank": 14,
+      "previousRank": 15,
       "name": "Mega Sceptile ex Greninja",
       "tier": "B",
       "wilsonLowerBoundPct": 49.6,
       "winratePct": 50.86,
-      "sharePct": 2.1,
+      "sharePct": 2.09,
       "games": 1504,
       "record": "765-701-38",
       "curatedId": "mega-sceptile-greninja",
@@ -2844,7 +2844,7 @@
     },
     {
       "rank": 16,
-      "previousRank": 17,
+      "previousRank": 16,
       "name": "Miraidon ex Magnezone",
       "tier": "B",
       "wilsonLowerBoundPct": 49,
@@ -3045,7 +3045,7 @@
     },
     {
       "rank": 17,
-      "previousRank": 19,
+      "previousRank": 17,
       "name": "Mega Mewtwo X ex Mega Diancie ex",
       "tier": "B",
       "wilsonLowerBoundPct": 48.85,
@@ -3443,7 +3443,7 @@
     },
     {
       "rank": 19,
-      "previousRank": 16,
+      "previousRank": 19,
       "name": "Mega Manectric ex Heliolisk",
       "tier": "B",
       "wilsonLowerBoundPct": 48.78,
@@ -3627,7 +3627,7 @@
     },
     {
       "rank": 20,
-      "previousRank": 15,
+      "previousRank": 20,
       "name": "Hydreigon Mega Sableye ex",
       "tier": "B",
       "wilsonLowerBoundPct": 48.7,
