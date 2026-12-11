@@ -1,18 +1,18 @@
 {
-  "fetchedAt": "2026-12-09T23:06:23.644Z",
+  "fetchedAt": "2026-12-11T23:14:42.349Z",
   "source": "https://play.limitlesstcg.com/decks?game=pocket",
-  "previousFetchedAt": "2026-12-08T01:45:54.976Z",
+  "previousFetchedAt": "2026-12-09T23:06:23.644Z",
   "decks": [
     {
       "rank": 1,
       "previousRank": 1,
       "name": "Mega Altaria ex Espeon",
       "tier": "S",
-      "wilsonLowerBoundPct": 53.8,
-      "winratePct": 54.01,
-      "sharePct": 5.69,
-      "games": 4384,
-      "record": "2368-1905-111",
+      "wilsonLowerBoundPct": 53.83,
+      "winratePct": 54.04,
+      "sharePct": 5.7,
+      "games": 4395,
+      "record": "2375-1909-111",
       "curatedId": "mega-altaria-espeon",
       "cards": [
         {
@@ -395,7 +395,7 @@
       "tier": "S",
       "wilsonLowerBoundPct": 53.05,
       "winratePct": 53.39,
-      "sharePct": 5.18,
+      "sharePct": 5.17,
       "games": 3881,
       "record": "2072-1713-96",
       "cards": [
@@ -542,11 +542,11 @@
       "previousRank": 4,
       "name": "Hoopa ex Mega Absol ex",
       "tier": "S",
-      "wilsonLowerBoundPct": 52.32,
-      "winratePct": 52.71,
+      "wilsonLowerBoundPct": 52.33,
+      "winratePct": 52.73,
       "sharePct": 7.51,
-      "games": 5729,
-      "record": "3020-2606-103",
+      "games": 5737,
+      "record": "3025-2609-103",
       "curatedId": "hoopa-mega-absol",
       "cards": [
         {
@@ -916,11 +916,11 @@
       "previousRank": 6,
       "name": "Dedenne ex Indeedee ex",
       "tier": "A",
-      "wilsonLowerBoundPct": 51.84,
-      "winratePct": 53.44,
-      "sharePct": 1.82,
-      "games": 1338,
-      "record": "715-594-29",
+      "wilsonLowerBoundPct": 51.92,
+      "winratePct": 53.52,
+      "sharePct": 1.84,
+      "games": 1351,
+      "record": "723-599-29",
       "cards": [
         {
           "id": "B3b-24",
@@ -1109,11 +1109,11 @@
       "previousRank": 7,
       "name": "Vespiquen ex Shuckle ex",
       "tier": "A",
-      "wilsonLowerBoundPct": 51.73,
-      "winratePct": 52.78,
-      "sharePct": 5.07,
-      "games": 3602,
-      "record": "1901-1659-42",
+      "wilsonLowerBoundPct": 51.78,
+      "winratePct": 52.82,
+      "sharePct": 5.08,
+      "games": 3612,
+      "record": "1908-1662-42",
       "curatedId": "vespiquen-shuckle",
       "cards": [
         {
@@ -1288,11 +1288,11 @@
       "previousRank": 8,
       "name": "Suicune ex Baxcalibur",
       "tier": "A",
-      "wilsonLowerBoundPct": 51.28,
-      "winratePct": 51.47,
+      "wilsonLowerBoundPct": 51.26,
+      "winratePct": 51.46,
       "sharePct": 7.4,
-      "games": 5193,
-      "record": "2673-2399-121",
+      "games": 5204,
+      "record": "2678-2405-121",
       "curatedId": "suicune-baxcalibur",
       "cards": [
         {
@@ -1834,11 +1834,11 @@
       "previousRank": 11,
       "name": "Entei ex Charizard",
       "tier": "A",
-      "wilsonLowerBoundPct": 50.93,
-      "winratePct": 52.32,
-      "sharePct": 2.08,
-      "games": 1596,
-      "record": "835-727-34",
+      "wilsonLowerBoundPct": 50.89,
+      "winratePct": 52.28,
+      "sharePct": 2.09,
+      "games": 1601,
+      "record": "837-730-34",
       "cards": [
         {
           "id": "B2b-7",
@@ -2008,8 +2008,8 @@
       "wilsonLowerBoundPct": 50.26,
       "winratePct": 50.29,
       "sharePct": 12.81,
-      "games": 8914,
-      "record": "4483-4251-180",
+      "games": 8924,
+      "record": "4488-4256-180",
       "curatedId": "mega-charizard-entei",
       "cards": [
         {
@@ -2406,11 +2406,11 @@
       "previousRank": 14,
       "name": "Mega Lucario ex Lucario",
       "tier": "A",
-      "wilsonLowerBoundPct": 50.08,
-      "winratePct": 51.14,
-      "sharePct": 4.97,
-      "games": 3324,
-      "record": "1700-1582-42",
+      "wilsonLowerBoundPct": 50.13,
+      "winratePct": 51.2,
+      "sharePct": 4.98,
+      "games": 3328,
+      "record": "1704-1582-42",
       "curatedId": "mega-lucario",
       "cards": [
         {
@@ -3050,7 +3050,7 @@
       "tier": "B",
       "wilsonLowerBoundPct": 48.85,
       "winratePct": 50.91,
-      "sharePct": 1.73,
+      "sharePct": 1.72,
       "games": 1159,
       "record": "590-550-19",
       "cards": [
