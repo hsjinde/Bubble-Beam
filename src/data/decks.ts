@@ -462,7 +462,7 @@ const decks: Deck[] = [
   {
     id: "mega-lucario",
     name: "Mega路卡利歐ex",
-    tier: "A",
+    tier: "B",
     energy: ["Fighting"],
     difficulty: "易",
     summary: "格鬥直球對決：Mega路卡利歐ex 單核主砲＋滿配干擾與防護道具。",
@@ -1163,7 +1163,7 @@ const decks: Deck[] = [
   {
     id: "mega-lucario-greninja",
     name: "Mega路卡利歐ex 甲賀忍蛙",
-    tier: "A",
+    tier: "B",
     energy: ["Fighting"],
     difficulty: "中",
     summary: "格鬥系的削血版本：Mega路卡利歐ex 靠神奇糖果跳級，甲賀忍蛙每回合手裏劍補刀壓線。",
