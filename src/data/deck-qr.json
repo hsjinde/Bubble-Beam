@@ -64,23 +64,9 @@
       "Darkness"
     ]
   },
-  "Mega Lucario ex Greninja": {
-    "code": "C5iWnpiWnpiWqJiWqJiXwJiYYJiYYJiaXpiaXpibipibxgkAA2YAA2YAA3oAA3oADogAE84ALoYALoYARDQBBg==",
-    "file": "mega-lucario-ex-greninja.png",
-    "energy": [
-      "Fighting"
-    ]
-  },
   "Entei ex Charizard": {
     "code": "DJiWnpiWnpiWqJiWqJiYYJiaDpiaDpiaXpibgJictpidQpidQggAJ+IAJ+IAPwIAPwIAPwwAPwwAVb4AVb4BAg==",
     "file": "entei-ex-charizard.png",
-    "energy": [
-      "Fire"
-    ]
-  },
-  "Mega Charizard Y ex Entei ex": {
-    "code": "DJiWnpiWnpiWqJiWqJiY4piaDpiaDpiaSpicopictpidQpidTAgAJ+IAJ+IAM4YAPwIAPwIAPwwAPwwAVb4BAg==",
-    "file": "mega-charizard-y-ex-entei-ex.png",
     "energy": [
       "Fire"
     ]
@@ -92,9 +78,23 @@
       "Darkness"
     ]
   },
+  "Mega Charizard Y ex Entei ex": {
+    "code": "DJiWnpiWnpiWqJiWqJiY4piaDpiaDpiaSpicopictpidQpidTAgAJ+IAJ+IAM4YAPwIAPwIAPwwAPwwAVb4BAg==",
+    "file": "mega-charizard-y-ex-entei-ex.png",
+    "energy": [
+      "Fire"
+    ]
+  },
   "Mega Lucario ex Lucario": {
     "code": "DZiWlJiWnpiWnpiWqJiWqJiXwJiaXpiapJiauJibgJiblJibxpidTAcABgQADpIARBYARCAARCAARDQARDQBBg==",
     "file": "mega-lucario-ex-lucario.png",
+    "energy": [
+      "Fighting"
+    ]
+  },
+  "Mega Lucario ex Greninja": {
+    "code": "C5iWnpiWnpiWqJiWqJiXwJiYYJiYYJiaXpiaXpibipibxgkAA2YAA2YAA3oAA3oADogAE84ALoYALoYARDQBBg==",
+    "file": "mega-lucario-ex-greninja.png",
     "energy": [
       "Fighting"
     ]
@@ -113,6 +113,20 @@
       "Lightning"
     ]
   },
+  "Mega Manectric ex Heliolisk": {
+    "code": "DZiWnpiWnpiWqJiWqJiXKpiXwJiaXpiacpiacpiahpiahpia9JicIAcANBIANBIAPooAP8AAP8AATvwATvwBBA==",
+    "file": "mega-manectric-ex-heliolisk.png",
+    "energy": [
+      "Lightning"
+    ]
+  },
+  "Hydreigon Mega Sableye ex": {
+    "code": "DZiWnpiWnpiWqJiXKpiXwJiYYJiYYJiaXpiaXpibdpiccJiccJidTAcAMCoAMFIAMFIAMGYAMGYARYgAS74BBw==",
+    "file": "hydreigon-mega-sableye-ex.png",
+    "energy": [
+      "Darkness"
+    ]
+  },
   "Mega Mewtwo X ex Mega Diancie ex": {
     "code": "D5iWnpiWnpiWqJiWqJiXKpiXwJiYLpiaXpiapJibCJibCJidJJidJJidTJidTAUAS1oAS1oAS2QAS4IAVzoBBQ==",
     "file": "mega-mewtwo-x-ex-mega-diancie-ex.png",
@@ -126,20 +140,6 @@
     "energy": [
       "Fire",
       "Lightning"
-    ]
-  },
-  "Mega Manectric ex Heliolisk": {
-    "code": "DZiWnpiWnpiWqJiWqJiXKpiXwJiaXpiacpiacpiahpiahpia9JicIAcANBIANBIAPooAP8AAP8AATvwATvwBBA==",
-    "file": "mega-manectric-ex-heliolisk.png",
-    "energy": [
-      "Lightning"
-    ]
-  },
-  "Hydreigon Mega Sableye ex": {
-    "code": "DZiWnpiWnpiWqJiXKpiXwJiYYJiYYJiaXpiaXpibdpiccJiccJidTAcAMCoAMFIAMFIAMGYAMGYARYgAS74BBw==",
-    "file": "hydreigon-mega-sableye-ex.png",
-    "energy": [
-      "Darkness"
     ]
   }
 }
