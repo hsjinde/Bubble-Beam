@@ -1062,6 +1062,19 @@ console 無錯誤；三首惡龍 Mega勾魂眼ex 攻略頁顯示 A。
 
 ---
 
+## 2026-12-15 這輪：行事曆收 C2「銀海傳說」與一月活動（排程任務，`/tcg-pocket-schedule`）
+
+純資料輪，改 `events.json`、`set-names-tc.json`（＋ prebuild 重產的字型子集，多 1 個字）。
+
+- **新增**：C2 發售 12/16 09:00（台灣）＝ `2026-12-16T01:00:00Z`，另收勳章任務 12/20–12/31、特典卡牌包 C 第 2 波 1/1–1/15、
+  光之傳承 主題特典卡 1/8–1/28、賽季 C2 1/13–1/27、社群週 1/18–1/25。台灣時間與繁中名取 Pokemon Hubs＋NOWnews（逐字一致），
+  電擊Online（JST）、Pokemon Zone／ptcgpocket.gg（美國日期）、Serebii 的日曆日全部吻合。
+- **官方繁中站從雲端連不上**（代理回 502），所以 url 指向 Pokemon Hubs、C2 繁中名取台灣媒體一致寫法。**下次讀得到官方繁中站時回頭換 url 並核對譯名**。
+- **時間軸**：上游還沒有 C2；上游這輪替全部 set 補了 nameTC（A1a 仍是「幻遊鳥」錯字），overlay 會覆寫，`sets.json` 未提交。
+- **驗證**：prettier、`npm run build` 通過；`/decks/schedule` 12 張卡日期逐一對過來源、無 hydration 警告；`/decks` 提示條顯示 C2「1 天後」。
+
+---
+
 ## 部署與驗證
 
 push 後由 **Cloudflare Workers Builds webhook** 自動觸發，約 60 秒上線。
