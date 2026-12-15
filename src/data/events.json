@@ -263,9 +263,23 @@
     "     Serebii 的 dropevents、wonderpickevents、rankedmatch 還沒有 11 月項目。ptcgpocket.gg 的 Elite Deck Gift Missions 4 頁把結束年份寫成",
     "     2026/1/27，內文又留著 10/28 的舊段落，是筆誤與舊文，本輪不據此收錄。",
     "",
+    "2026-12-15 更新（排程任務：收 C2「銀海傳說」與六筆配套活動）：",
+    "  a. C2 發售：官方新聞稿（pokemon.gamespress.com，12/2）『available beginning Dec. 16』，沒寫時刻；電擊Online『12月16日（水）10:00』（JST）",
+    "     ＝ Pokemon Hubs／NOWnews『12月16日 09:00』（台港時間）＝ ptcgpocket.gg/c2『December 16 2026 at 01:00 AM UTC』，寫 2026-12-16T01:00:00Z。",
+    "     發售時刻固定在 JST 10:00（＝01:00 UTC），所以冬令時間美西是前一天 17:00 PST，不是夏令那個 18:00。",
+    "  b. 五筆活動的台灣時間與繁中名採 Pokemon Hubs（文內註明『均為台灣及香港時間』），NOWnews 逐字相同；電擊Online 的 JST 時刻",
+    "     正好晚一小時，Pokemon Zone／ptcgpocket.gg／Serebii 的日曆日也吻合（前兩者是美國日期、早一天，見 10/30 那段 c）。",
+    "     起訖照本檔慣例寫當天 00:00／23:59（+08:00），精確時刻（14:00 起、13:59 止）寫進 note。",
+    "     url 指向 Pokemon Hubs 而非官方繁中站：pokemontcgpocket.com 這輪從雲端環境連不上（代理回 502），沒有讀到官方繁中公告本文。",
+    "     下一輪讀得到官方繁中站時，要回頭把 url 換成官方公告，並核對 titleTC 有沒有一字之差。",
+    "  c. 『光之傳承 主題特典卡活動』只有兩家台灣媒體的繁中名（逐字一致），英文 title 採 Pokemon Zone／官方英文稿的『Light-Up Relay』。",
+    "  d. 未收：C2 的 Wonder Pick／Drop（各來源都還沒有）；Premium Pass 1/1 起的洛奇亞配件（商店上架，不是活動）。",
+    "  e. fetch-sets.mjs 重跑：上游還沒有 C2（明天才發售），且上游這輪替 27 包都補了 nameTC（含 A1a 仍是錯字『幻遊鳥』）。",
+    "     overlay 會覆寫，畫面沒有差別，所以 sets.json 不提交這次的純譯名差異；C2 的繁中名先預寫進 set-names-tc.json。",
+    "",
     "type：set（新擴充包）／drop（Drop 活動）／wonderpick／ranked（排名賽季）／other"
   ],
-  "updatedAt": "2026-11-09",
+  "updatedAt": "2026-12-15",
   "events": [
     {
       "id": "pika-pika-pikachu-missions-2026-10",
@@ -607,6 +621,65 @@
       "endAt": "2026-12-13T23:59:00+08:00",
       "note": "透過交換與分送取得交換沙漏、開包沙漏等報酬。官方時刻為台灣時間 12/6 14:00 至 12/13 13:59。",
       "url": "https://www.pokemontcgpocket.com/tc/news/87/"
+    },
+    {
+      "id": "c2-legend-of-the-silver-ocean",
+      "type": "set",
+      "title": "Legend of the Silver Ocean（C2）",
+      "titleTC": "銀海傳說",
+      "startAt": "2026-12-16T01:00:00Z",
+      "note": "C 系列第二個擴充包，洛奇亞ex 領銜，另收超級妖火紅狐ex 等新卡。發售時刻為台灣時間 12/16 上午 9 點。洛奇亞ex 等 3 副租用牌組可用到 2027/1/28 08:59（台灣時間）。",
+      "url": "https://pokemon.gamespress.com/New-Pokemon-TCG-Pocket-Themed-Booster-Pack-Legend-of-the-Silver-Ocean-"
+    },
+    {
+      "id": "legend-of-the-silver-ocean-emblem-2026-12",
+      "type": "other",
+      "title": "Legend of the Silver Ocean Emblem Event and Battle Rally Missions",
+      "titleTC": "銀海傳說勳章任務＆對戰聲援任務",
+      "startAt": "2026-12-20T00:00:00+08:00",
+      "endAt": "2026-12-31T23:59:00+08:00",
+      "note": "依對戰勝場取得勳章，同期的對戰聲援任務可拿開包沙漏、閃粉等。官方時刻為台灣時間 12/20 14:00 至 12/31 13:59。",
+      "url": "https://pokemonhubs.com/ptcg-pocket/legend-of-the-silver-ocean/"
+    },
+    {
+      "id": "promo-pack-c-vol-2-2027-01",
+      "type": "other",
+      "title": "Promo Pack C Series Vol. 2",
+      "titleTC": "特典卡牌包C系列第2波",
+      "startAt": "2027-01-01T00:00:00+08:00",
+      "endAt": "2027-01-15T23:59:00+08:00",
+      "note": "每日任務與對戰（隨機對戰、C2＆C1 限定對戰）可拿特典卡牌包；限定對戰獲勝另有配件等獎勵。官方時刻為台灣時間 2027/1/1 14:00 至 1/15 13:59。",
+      "url": "https://pokemonhubs.com/ptcg-pocket/legend-of-the-silver-ocean/"
+    },
+    {
+      "id": "light-up-relay-themed-promo-2027-01",
+      "type": "other",
+      "title": "Light-Up Relay Themed Promo Card Event",
+      "titleTC": "光之傳承 主題特典卡活動",
+      "startAt": "2027-01-08T00:00:00+08:00",
+      "endAt": "2027-01-28T23:59:00+08:00",
+      "note": "為期 3 週、每週追加新任務，依進度取得主題特典卡。官方時刻為台灣時間 2027/1/8 14:00 至 1/28 13:59。",
+      "url": "https://pokemonhubs.com/ptcg-pocket/legend-of-the-silver-ocean/"
+    },
+    {
+      "id": "ranked-season-c2",
+      "type": "ranked",
+      "title": "Ranked Match Season C2",
+      "titleTC": "級別對戰賽 賽季C2",
+      "startAt": "2027-01-13T00:00:00+08:00",
+      "endAt": "2027-01-27T23:59:00+08:00",
+      "note": "C2『銀海傳說』環境的排名賽季，賽季結束時依級別發勳章。官方時刻為台灣時間 2027/1/13 14:00 至 1/27 13:59。",
+      "url": "https://pokemonhubs.com/ptcg-pocket/legend-of-the-silver-ocean/"
+    },
+    {
+      "id": "community-week-2027-01",
+      "type": "other",
+      "title": "Community Week",
+      "titleTC": "社群週",
+      "startAt": "2027-01-18T00:00:00+08:00",
+      "endAt": "2027-01-25T23:59:00+08:00",
+      "note": "透過交換與分送取得交換沙漏、開包沙漏等報酬。官方時刻為台灣時間 2027/1/18 14:00 至 1/25 13:59。",
+      "url": "https://pokemonhubs.com/ptcg-pocket/legend-of-the-silver-ocean/"
     }
   ]
 }
