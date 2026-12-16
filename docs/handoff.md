@@ -9,6 +9,8 @@
 
 ## 目前狀態
 
+**2026-12-17 排程刷新 /decks 排行榜**：Top 20 名次與 tier 與 12-15 完全相同（20 列持平、0 進出榜），只有場數、勝率與使用率小幅變動；`decks.ts` 的 27 個策展 tier 與攻略文字（含卡片採用率 64/36、80/60、76/71/65/35/29%）比對後皆無需改動，譯名全覆蓋。
+
 **2026-12-15 排程刷新 /decks 排行榜**：Limitless 新賽事仍少（各牌組多數只增加數十場），5 升 3 降 12 持平、0 新進。`Mega Lucario ex Greninja` 10→14、`Entei ex Charizard` 11→10、`Umbreon Mega Absol ex` 13→11；`Hydreigon Mega Absol ex` 升到 S。`decks.ts` 改兩處 tier：`mega-lucario`、`mega-lucario-greninja` A→B（Wilson 下界跌破 50%）；攻略文字比對後無排名宣稱需改，譯名全覆蓋。
 
 **2026-12-12 排程刷新 /decks 排行榜**：Limitless 仍幾乎沒有新賽事（各牌組只多了個位數場次），Top 20 名次、tier、代表牌表與卡片採用率都與 12-10 相同（20 列持平）；`decks.ts` 無需改動，譯名全覆蓋。
