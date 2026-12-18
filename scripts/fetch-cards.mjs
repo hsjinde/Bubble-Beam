@@ -29,6 +29,7 @@ const SETS = [
   "B4",
   "B4a",
   "C1",
+  "C2",
   "PROMO-A",
   "PROMO-B",
 ];
@@ -49,7 +50,7 @@ const FALLBACK_IMAGE_BASE = "https://assets.pokemon-zone.com/game-assets/CardPre
 // deckBuilderNr 只能存 null，含這些卡的牌組不出 QR。等 database 補上該 set，下次重跑就
 // 自動走回正常路徑——這時把 set 從這裡拿掉即可，不拿也不會出錯。
 // 不在這裡的 set 遇到 404 照舊 throw，打錯 set 代號才不會被靜靜吞掉。
-const LIMITLESS_FALLBACK_SETS = new Set(["C1"]);
+const LIMITLESS_FALLBACK_SETS = new Set(["C1", "C2"]);
 const LIMITLESS_CARDS = "https://pocket.limitlesstcg.com/cards";
 const LIMITLESS_IMAGE_BASE = "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket";
 const OUT = new URL("../src/data/cards.json", import.meta.url);

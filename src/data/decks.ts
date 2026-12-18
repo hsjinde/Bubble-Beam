@@ -50,7 +50,7 @@ const decks: Deck[] = [
   {
     id: "suicune-baxcalibur",
     name: "水君ex 戟脊龍",
-    tier: "A",
+    tier: "C",
     energy: ["Water"],
     difficulty: "中",
     summary: "水系中速牌組：以戟脊龍為填能引擎，帶動水君ex 與古劍豹ex 連續發動重砲打擊。",
@@ -141,7 +141,7 @@ const decks: Deck[] = [
   {
     id: "mega-sceptile-greninja",
     name: "Mega蜥蜴王ex 甲賀忍蛙",
-    tier: "B",
+    tier: "C",
     energy: ["Grass"],
     difficulty: "中",
     summary: "草系主力：神奇糖果直上 Mega蜥蜴王ex，甲賀忍蛙特性每回合補刀。",
@@ -235,7 +235,7 @@ const decks: Deck[] = [
   {
     id: "mega-altaria-espeon",
     name: "Mega七夕青鳥ex 太陽伊布",
-    tier: "S",
+    tier: "C",
     energy: ["Psychic"],
     difficulty: "中",
     summary: "超能高耐久防守：Mega七夕青鳥ex 龐大 HP 搭配太陽伊布治癒與彈性戰術，後發制人。",
@@ -462,7 +462,7 @@ const decks: Deck[] = [
   {
     id: "mega-lucario",
     name: "Mega路卡利歐ex",
-    tier: "B",
+    tier: "C",
     energy: ["Fighting"],
     difficulty: "易",
     summary: "格鬥直球對決：Mega路卡利歐ex 單核主砲＋滿配干擾與防護道具。",
@@ -655,7 +655,7 @@ const decks: Deck[] = [
   {
     id: "magnezone-miraidon",
     name: "自爆磁怪 密勒頓ex",
-    tier: "S",
+    tier: "C",
     energy: ["Lightning"],
     difficulty: "中",
     summary: "磁怪重砲主攻：以自爆磁怪作為主要火力，花舞鳥與密勒頓ex 前期爭取充能時間並穩固防線。",
@@ -796,7 +796,7 @@ const decks: Deck[] = [
   {
     id: "mega-charizard-entei",
     name: "Mega噴火龍Y ex 炎帝ex",
-    tier: "A",
+    tier: "C",
     energy: ["Fire"],
     difficulty: "易",
     summary:
@@ -888,7 +888,7 @@ const decks: Deck[] = [
   {
     id: "hydreigon-mega-sableye",
     name: "三首惡龍 Mega勾魂眼ex",
-    tier: "B",
+    tier: "C",
     energy: ["Darkness"],
     difficulty: "難",
     summary: "三階惡龍收割網：三首惡龍滿破壞力群體點傷，搭配 Mega勾魂眼ex 偷取資源並徹底擊垮後排。",
@@ -978,7 +978,7 @@ const decks: Deck[] = [
   {
     id: "hoopa-mega-absol",
     name: "胡帕ex Mega阿勃梭魯ex",
-    tier: "S",
+    tier: "C",
     energy: ["Darkness"],
     difficulty: "中",
     summary:
@@ -1025,7 +1025,7 @@ const decks: Deck[] = [
   {
     id: "vespiquen-shuckle",
     name: "蜂女王ex 壺壺ex",
-    tier: "A",
+    tier: "C",
     energy: ["Grass"],
     difficulty: "中",
     summary: "草系一線的耐久牌：蜂女王ex 主線輸出，樹葉披風與芬芳森林堆出誇張耐久。",
@@ -1117,7 +1117,7 @@ const decks: Deck[] = [
   {
     id: "mega-manectric-heliolisk",
     name: "Mega雷電獸ex 光電傘蜥",
-    tier: "B",
+    tier: "C",
     energy: ["Lightning"],
     difficulty: "中",
     summary:
@@ -1163,7 +1163,7 @@ const decks: Deck[] = [
   {
     id: "mega-lucario-greninja",
     name: "Mega路卡利歐ex 甲賀忍蛙",
-    tier: "B",
+    tier: "C",
     energy: ["Fighting"],
     difficulty: "中",
     summary: "格鬥系的削血版本：Mega路卡利歐ex 靠神奇糖果跳級，甲賀忍蛙每回合手裏劍補刀壓線。",
