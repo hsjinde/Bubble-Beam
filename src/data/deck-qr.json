@@ -1,4 +1,25 @@
 {
+  "Entei ex Charizard": {
+    "code": "DJiWnpiWnpiWqJiWqJiYYJiaDpiaDpiaXpictpidQpidQpidTAgAJ+IAJ+IAPwIAPwIAPwwAPwwAVb4AVb4BAg==",
+    "file": "entei-ex-charizard.png",
+    "energy": [
+      "Fire"
+    ]
+  },
+  "Hydreigon Mega Absol ex": {
+    "code": "DpiWnpiWnpiWqJiWqJiXwJiYLpiYYJiYYJiaXpiapJibdpiccJiccJidTAYAMCoAMFIAMFIAMGYAMGYARYgBBw==",
+    "file": "hydreigon-mega-absol-ex.png",
+    "energy": [
+      "Darkness"
+    ]
+  },
+  "Miraidon ex Magnezone": {
+    "code": "CpiWnpiWnpiWqJiXKpiXwJiaXpiahpicApidppidpgoAA9QAA9QAHPIAHPIAM+oAM+oAM/4AM/4AR6QAR6QBBA==",
+    "file": "miraidon-ex-magnezone.png",
+    "energy": [
+      "Lightning"
+    ]
+  },
   "Mega Altaria ex Espeon": {
     "code": "CpiWnpiWnpiWqJiWqJiXKpiaXpiaXpia9JibgJicFgoAKfQALkAAMXQAMXQAMewAMewAQDgAQDgAR64AR64BBQ==",
     "file": "mega-altaria-ex-espeon.png",
@@ -6,11 +27,40 @@
       "Psychic"
     ]
   },
-  "Magnezone Miraidon ex": {
-    "code": "C5iWnpiWnpiWqJiWqJiXwJiYLpiaXpiaaJiahpicApidTAkAA9QAA9QAGUYAGUYAM+oAM+oAM/4AM/4AR6QBBA==",
-    "file": "magnezone-miraidon-ex.png",
+  "Zoroark ex Mega Absol ex": {
+    "code": "DJiWnpiWnpiWqJiWqJiXKpiXwJiYLpiaXpiaXpiapJiccJiccAgAD0YAMCoARSQARSQARS4ARS4ARX4ARYgBBw==",
+    "file": "zoroark-ex-mega-absol-ex.png",
+    "energy": [
+      "Darkness"
+    ]
+  },
+  "Magnezone ex Magnezone": {
+    "code": "CpiWnpiWqJiWqJiXKpiXrJiXwJiahpicApidppidpgoAA9QAA9QAGUYAHPIAHPIAM+oAM+oAM/4AQyYAR6QBBA==",
+    "file": "magnezone-ex-magnezone.png",
     "energy": [
       "Lightning"
+    ]
+  },
+  "Dedenne ex Indeedee ex": {
+    "code": "DpiWnpiWqJiXKpiaXpiaXpiauJiauJia/pibdpicFpicFpidJJidJJidpgYAGUYAGUYALv4ALv4ASxQASxQCBAU=",
+    "file": "dedenne-ex-indeedee-ex.png",
+    "energy": [
+      "Lightning",
+      "Psychic"
+    ]
+  },
+  "Mega Lucario ex Lucario": {
+    "code": "DZiWnpiWnpiWqJiWqJiXKpiXopiXwJiYLpiaXpiblJibxpicFpidTAcADpIAJWwARBYARCAARCAARDQARDQBBg==",
+    "file": "mega-lucario-ex-lucario.png",
+    "energy": [
+      "Fighting"
+    ]
+  },
+  "Vespiquen ex Shuckle ex": {
+    "code": "DZiWlJiWlJiWqJiWqJiXKpiXwJiYfpiYfpiaXpibgJibvJibvJidTAcAIkIAIkIANgYATP4ATP4ATQgATQgBAQ==",
+    "file": "vespiquen-ex-shuckle-ex.png",
+    "energy": [
+      "Grass"
     ]
   },
   "Mega Altaria ex Greninja": {
@@ -21,98 +71,6 @@
       "Psychic"
     ]
   },
-  "Hoopa ex Mega Absol ex": {
-    "code": "EJiWlJiWnpiWnpiWqJiWqJiXwJiXwJiX8piYLpiY4piaXpiapJiapJibgJiccJiccAQAD0YAMCoAUKAAUKABBw==",
-    "file": "hoopa-ex-mega-absol-ex.png",
-    "energy": [
-      "Darkness"
-    ]
-  },
-  "Hydreigon Mega Absol ex": {
-    "code": "DpiWnpiWnpiWqJiXwJiYYJiYYJiaXpiaXpibdpibgJiccJiccJidTJidTAYAMCoAMFIAMFIAMGYAMGYARYgBBw==",
-    "file": "hydreigon-mega-absol-ex.png",
-    "energy": [
-      "Darkness"
-    ]
-  },
-  "Dedenne ex Indeedee ex": {
-    "code": "DpiWnpiWnpiWqJiY4piaXpiaXpiauJiauJia/picFpicFpidJJidJJidTAYAGUYAGUYALv4ANgYASxQASxQCBAU=",
-    "file": "dedenne-ex-indeedee-ex.png",
-    "energy": [
-      "Lightning",
-      "Psychic"
-    ]
-  },
-  "Vespiquen ex Shuckle ex": {
-    "code": "DZiWlJiWlJiWqJiXKpiXwJiYfpiYfpiaXpiaXpibgJibvJibvJidTAcAIkIAIkIANgYATP4ATP4ATQgATQgBAQ==",
-    "file": "vespiquen-ex-shuckle-ex.png",
-    "energy": [
-      "Grass"
-    ]
-  },
-  "Suicune ex Baxcalibur": {
-    "code": "DZiWnpiWnpiWqJiWqJiWxpiX8piYYJiYYJiZtJidJJidJJidTJidTAcAKKAAKKAAPEYAPEYAPFoAPFoAPGQBAw==",
-    "file": "suicune-ex-baxcalibur.png",
-    "energy": [
-      "Water"
-    ]
-  },
-  "Hoopa ex Mega Sableye ex": {
-    "code": "EJiWlJiWnpiWnpiWqJiWqJiXwJiXwJiX8piYLpiY4piapJiapJibgJiccJiccJidTAQAD0YAS74AUKAAUKABBw==",
-    "file": "hoopa-ex-mega-sableye-ex.png",
-    "energy": [
-      "Darkness"
-    ]
-  },
-  "Entei ex Charizard": {
-    "code": "DJiWnpiWnpiWqJiWqJiYYJiaDpiaDpiaXpibgJictpidQpidQggAJ+IAJ+IAPwIAPwIAPwwAPwwAVb4AVb4BAg==",
-    "file": "entei-ex-charizard.png",
-    "energy": [
-      "Fire"
-    ]
-  },
-  "Umbreon Mega Absol ex": {
-    "code": "D5iWlJiWnpiWnpiWqJiXKpiXmJiXwJiY4piaXpiaXpibgJiccJiccJidTJidTAUAMCoAMXQAMXQAWFIAWFIBBw==",
-    "file": "umbreon-mega-absol-ex.png",
-    "energy": [
-      "Darkness"
-    ]
-  },
-  "Mega Charizard Y ex Entei ex": {
-    "code": "DJiWnpiWnpiWqJiWqJiY4piaDpiaDpiaSpicopictpidQpidTAgAJ+IAJ+IAM4YAPwIAPwIAPwwAPwwAVb4BAg==",
-    "file": "mega-charizard-y-ex-entei-ex.png",
-    "energy": [
-      "Fire"
-    ]
-  },
-  "Mega Lucario ex Lucario": {
-    "code": "DZiWlJiWnpiWnpiWqJiWqJiXwJiaXpiapJiauJibgJiblJibxpidTAcABgQADpIARBYARCAARCAARDQARDQBBg==",
-    "file": "mega-lucario-ex-lucario.png",
-    "energy": [
-      "Fighting"
-    ]
-  },
-  "Mega Lucario ex Greninja": {
-    "code": "C5iWnpiWnpiWqJiWqJiXwJiYYJiYYJiaXpiaXpibipibxgkAA2YAA2YAA3oAA3oADogAE84ALoYALoYARDQBBg==",
-    "file": "mega-lucario-ex-greninja.png",
-    "energy": [
-      "Fighting"
-    ]
-  },
-  "Mega Sceptile ex Greninja": {
-    "code": "C5iWnpiWnpiWqJiWqJiXwJiYYJiYYJiaXpicFpidTJidTAkAA2YAA3oAHUIAQTwAQTwAQUYAQVoAQVoATHwBAQ==",
-    "file": "mega-sceptile-ex-greninja.png",
-    "energy": [
-      "Grass"
-    ]
-  },
-  "Miraidon ex Magnezone": {
-    "code": "C5iWnpiWnpiWqJiWqJiXKpiXopiXwJiaXpiaaJiahpicAgkAA9QAA9QAHPIAHPIAM+oAM+oAM/4AR6QAR6QBBA==",
-    "file": "miraidon-ex-magnezone.png",
-    "energy": [
-      "Lightning"
-    ]
-  },
   "Mega Manectric ex Heliolisk": {
     "code": "DZiWnpiWnpiWqJiWqJiXKpiXwJiaXpiacpiacpiahpiahpia9JicIAcANBIANBIAPooAP8AAP8AATvwATvwBBA==",
     "file": "mega-manectric-ex-heliolisk.png",
@@ -120,25 +78,10 @@
       "Lightning"
     ]
   },
-  "Hydreigon Mega Sableye ex": {
-    "code": "DZiWnpiWnpiWqJiXKpiXwJiYYJiYYJiaXpiaXpibdpiccJiccJidTAcAMCoAMFIAMFIAMGYAMGYARYgAS74BBw==",
-    "file": "hydreigon-mega-sableye-ex.png",
+  "Magnezone Miraidon ex": {
+    "code": "C5iWnpiWnpiWqJiWqJiXopiXwJiaaJiahpicApidTJidpgkAA9QAA9QAGUYAGUYAM+oAM+oAM/4AM/4AR6QBBA==",
+    "file": "magnezone-miraidon-ex.png",
     "energy": [
-      "Darkness"
-    ]
-  },
-  "Mega Mewtwo X ex Mega Diancie ex": {
-    "code": "D5iWnpiWnpiWqJiWqJiXKpiXwJiYLpiaXpiapJibCJibCJidJJidJJidTJidTAUAS1oAS1oAS2QAS4IAVzoBBQ==",
-    "file": "mega-mewtwo-x-ex-mega-diancie-ex.png",
-    "energy": [
-      "Psychic"
-    ]
-  },
-  "Dragonair Mega Rayquaza ex": {
-    "code": "C5iWlJiWnpiWnpiWqJiWqJiXKpiaXpiaXpib+JictpictgkAIrAAJAQASQIASQIAUSIAUSIAUSwAUSwAUUoCAgQ=",
-    "file": "dragonair-mega-rayquaza-ex.png",
-    "energy": [
-      "Fire",
       "Lightning"
     ]
   }
