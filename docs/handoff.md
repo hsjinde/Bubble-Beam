@@ -3,11 +3,13 @@
 給下一個接手的人（Claude Code 或 `agy`）。這份檔案記錄目前的 UI／前端品質狀態與待辦，
 每輪工作結束時更新它，不要讓它過期。
 
-最後更新：2026-12-19
+最後更新：2026-12-22
 
 ---
 
 ## 目前狀態
+
+**2026-12-22 排程刷新 /decks 排行榜**：C2 環境樣本已累積到 19 副滿 100 場，比 12-19 的 5 副可靠許多。常數 `MIN_GAMES = 100` 只差一副湊滿 20 列，所以用臨時副本設 **99 場**跑（唯一不到 100 場的是 `Mega Altaria ex Greninja`，99 場）；下一輪應可直接用原腳本。7 升 8 降 1 持平、4 新進。策展 tier 改 3 副（`mega-charizard-entei` C→A、`mega-altaria-espeon` C→B、`miraidon-magnezone` B→C）；`hoopa-mega-absol`、`vespiquen-shuckle` 的卡片採用率改用 C2 牌表重算，`mega-manectric-heliolisk` 掉出 Top 20，拿掉採用率數字。譯名補小球飛魚（官方台灣圖鑑）。QR 13／20，其餘 7 副仍缺能量設定。
 
 **2026-12-19 排程刷新 /decks 排行榜：切到 C2「Legend of the Silver Ocean」環境**：Limitless 預設環境已從 C1 換成新擴充包 C2，只有 6 場賽事、438 名玩家；`MIN_GAMES = 100` 下只有 5 副過門檻，所以比照 10-30 C1 的前例用臨時副本降到 **20 場**跑一次（腳本常數仍是 100，這輪的破例要使用者在 thread 確認）。這輪升降箭頭是 C2 對 C1 的名次，沒有參考價值。
 
