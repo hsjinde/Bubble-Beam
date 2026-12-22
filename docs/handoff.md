@@ -1129,3 +1129,16 @@ curl -s -H "Cache-Control: no-cache" https://pokemon.19980803.xyz/decks | grep -
   `@multi64-games`（Multi Craft）、`@mimimarugame`、`@vanniscozyworld`、`@origo_ali`、`@lantanch`（蘭たん，
   主力是 Fire Emblem，Pokopia 只有 DLC 系列）。
 - `channels` 的 `ageDays` 對「1 month ago」一律給 30，實際可能接近 60 天，判斷近期時要打折。
+
+## 2026-12-22 這輪：雙週排程刷新 `/pokopia/videos`
+
+現有 32 支中 `OGsepaY22-M` 失效（oEmbed 403、縮圖 404）；連同它汰換 9 支，總數仍 32。
+新增以聖誕活動與新 DLC「どきどきデコレーション」家具的作品為主，另同步 1 支被主播改過的標題。
+
+給下次排程：
+
+- 聖誕主題共 5 支（`KeFZqXzWw4U`、`Y64Lo-7CXIY`、`QbbR8A9Bmyc`、`mXJArMcMi9Y`、`UeiMKaHWO0A`），過季後優先檢視。
+- `fetch-yt.mjs channels` 的 ytInitialData 失敗是偶發的，同一個 handle 重試即可；一個 handle 一個行程、
+  4 個並行、失敗重試 3 次，這輪全數抓到。
+- 補查到的 handle：`@rasen_jpn`、`@komame2525`；おもちだっちゃ 的 handle 是日文，要用 oEmbed `author_url` 的編碼值。
+- `@capypaca` 近期全是 Minecraft，`@MSenseiNTD` 近期全是薩爾達，已可跳過。

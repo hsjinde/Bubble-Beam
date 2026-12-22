@@ -171,11 +171,11 @@ export const BOOKMARKS: Bookmark[] = [
 export const VIDEOS: VideoInspiration[] = [
   // ── 城市・街景 ─────────────────────────────────────────────────
   {
-    id: "QsEdzP7cbwo",
+    id: "KeFZqXzWw4U",
     title:
-      "【ぽこあポケモン】元の地形を活かしたおしゃれな街づくり！ドンヨリうみべの入口を再建&アレンジ",
-    channel: "めいチャンネル",
-    blurb: "保留原始地形重建陰沉海濱入口，學怎麼順著地勢排出時髦街區。",
+      "【クリスマスイベント】カラフルな北欧風のマーケット街をつくる|ゴツゴツ山｜ ぽこあポケモン",
+    channel: "ゆりも / Yurimo",
+    blurb: "聖誕活動的彩色北歐風市集街，看燈飾、聖誕樹與街屋怎麼圍出廣場。",
     group: "city",
   },
   {
@@ -204,7 +204,7 @@ export const VIDEOS: VideoInspiration[] = [
   // ── 住宅・別墅 ─────────────────────────────────────────────────
   {
     id: "0PSHgL4sYJk",
-    title: "【ハロウィンイベント】ゴーストポケモンが暮らすお屋敷づくり|ゴツゴツ山｜ ぽこあポケモン",
+    title: "ゴーストポケモンが暮らすお屋敷づくり|ゴツゴツ山｜ ぽこあポケモン",
     channel: "ゆりも / Yurimo",
     blurb: "用萬聖節活動家具替幽靈寶可夢蓋宅邸，氣氛與細節兼具。",
     group: "house",
@@ -224,18 +224,19 @@ export const VIDEOS: VideoInspiration[] = [
     group: "house",
   },
   {
-    id: "maViVm0MY00",
-    title: "【ぽこあポケモン】可愛くておしゃれな家の作り方 ｜ 2軒｜Pokémon Pokopia",
-    channel: "komame🐶🥑",
-    blurb: "兩棟可愛又時髦的小屋做法，照著蓋就有成品。",
+    id: "PH0s3SLPGMM",
+    title:
+      "【ぽこポケ】ナチュラルモダンなカフェ風ハウス🏠❤️カジッチュのイベントアイテムで内装・外装を装飾🍎",
+    channel: "おもちだっちゃ",
+    blurb: "自然摩登的咖啡廳風住宅，內外裝都用啃果蟲活動家具點綴。",
     group: "house",
   },
   {
-    id: "DmRDUnGiD84",
+    id: "Y64Lo-7CXIY",
     title:
-      "Pokémon Pokopia~HOLIDAY A-FRAME LOG CABIN DESIGN~BUBBLY BASIN~DELIBIRD CHRISTMAS EVENT DESIGN",
-    channel: "HorribleGaming",
-    blurb: "用信使鳥聖誕活動家具蓋 A 字型木屋，冬季節慶住宅範例。",
+      "【ぽこポケ】北欧風ログハウス🎄デリバードのイベント家具でクリスマス建築【pokopia build】",
+    channel: "mayu channel",
+    blurb: "用信使鳥活動家具蓋北歐風木屋，座落在空中小島的聖誕老人之家。",
     group: "house",
   },
   {
@@ -255,10 +256,11 @@ export const VIDEOS: VideoInspiration[] = [
   },
   // ── 商店・餐飲 ─────────────────────────────────────────────────
   {
-    id: "uNott9f_Xqc",
-    title: "【ぽこポケ】建築キットが大変身！可愛いお家とおしゃれカフェ🪴☕｜ Pokopia ｜建築キット",
-    channel: "momota",
-    blurb: "把建築套組改造成可愛小屋與咖啡廳，省工又有質感。",
+    id: "SeEpFtuwgzY",
+    title:
+      "【ぽこあポケモン】アプデの新家具でおしゃれな街づくり！空島のお洋服屋さんとアクセサリーショップ【キラキラうきしまの街】",
+    channel: "めいチャンネル",
+    blurb: "用更新後的新家具在空島蓋服飾店與飾品店，現代街邊店面的範例。",
     group: "shop",
   },
   {
@@ -293,11 +295,10 @@ export const VIDEOS: VideoInspiration[] = [
     group: "landmark",
   },
   {
-    id: "CUUNAf-09do",
-    title:
-      "【ぽこポケ】#01🎃ハロウィンアイテムを使ってダイアゴン横丁を作る🧹｜ ゴツゴツやま｜ぽこあポケモンの街づくり｜The Enchated Town【Pokémon Pokopia build】",
-    channel: "みみまる",
-    blurb: "用萬聖節道具打造斜角巷，魔法街道的主題造景。",
+    id: "kuNx_dvpSvw",
+    title: "インフィニティ温泉を完成させる時が来た！！【ぽこあポケモン】",
+    channel: "Asuka",
+    blurb: "無邊際溫泉完成篇，替寶可夢打造泡湯地標。",
     group: "landmark",
   },
   {
@@ -316,11 +317,11 @@ export const VIDEOS: VideoInspiration[] = [
   },
   // ── 機關・自動化 ───────────────────────────────────────────────
   {
-    id: "H4EPU1P1bgU",
+    id: "mXJArMcMi9Y",
     title:
-      "【ぽこあポケモン】ライト点灯＆ゆうれいスモークが自動で動くハロウィン墓地建築🪦👻クロック回路の作り方！【初心者向け】",
+      "【ぽこポケ】真似するだけ！ランダムに光るクリスマスツリーの作り方🎄クロック回路入門【pokopia】",
     channel: "おもちだっちゃ",
-    blurb: "燈光與幽靈煙霧自動運作的萬聖墓地，新手向時脈電路教學。",
+    blurb: "會隨機閃爍的聖誕樹，照著做就能入門時脈電路。",
     group: "automation",
   },
   {
@@ -361,11 +362,10 @@ export const VIDEOS: VideoInspiration[] = [
     group: "nature",
   },
   {
-    id: "ozYyqbEnreo",
-    title:
-      "【ぽこポケ】苔カビゴンが祀られた世界樹【ぽこポケ建築】鳥居｜パーゴラ｜神社｜自然系｜ツタ｜巨大樹｜ツリーハウス",
-    channel: "わむのスローライフっぽい",
-    blurb: "供奉苔蘚卡比獸的神社世界樹，結合鳥居與綠意棲地。",
+    id: "UeiMKaHWO0A",
+    title: "【ぽこポケ】冬の小さな島☃クリスマス家具で島づくり🎄.* ｜pokopia",
+    channel: "momota",
+    blurb: "用聖誕家具布置冬季小島，木屋、針葉樹與水岸搭出雪景氛圍。",
     group: "nature",
   },
   {
@@ -378,11 +378,10 @@ export const VIDEOS: VideoInspiration[] = [
   },
   // ── 設計技巧・綜合 ─────────────────────────────────────────────
   {
-    id: "OGsepaY22-M",
-    title:
-      "【ぽこポケ】知らないと損！小さくて可愛い建築アイディア３０選！｜ぽこあポケモン｜pokopia｜建築",
-    channel: "おもち",
-    blurb: "30 個小巧可愛的建築點子，填空地、補細節的靈感庫。",
+    id: "-ed5MU_RjSU",
+    title: "余ったスペースレイアウト！簡単小さなスキマ建築12選｜ ぽこあポケモン",
+    channel: "ゆりも / Yurimo",
+    blurb: "12 個填補畸零空間的小建築，剩一小塊空地時的靈感目錄。",
     group: "tips",
   },
   {
@@ -393,11 +392,11 @@ export const VIDEOS: VideoInspiration[] = [
     group: "tips",
   },
   {
-    id: "4fOkvKSxzko",
+    id: "9hKKIOcqzvg",
     title:
-      "【ぽこポケ】空き地に困った時の隙間うめミニ建築を考えてみる！自然エリア編【ゆっくり実況】【ぽこあポケモン】",
+      "【ぽこポケ】マホぽよパネェな神アプデ・映えスポットをつくる【ゆっくり実況】【ぽこあポケモン】",
     channel: "にこたま",
-    blurb: "自然區的空地補洞迷你建築，不知道放什麼時的解方。",
+    blurb: "跟著改版新內容打造適合拍照的美景角落，裝飾搭配的實作參考。",
     group: "tips",
   },
   {
