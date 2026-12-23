@@ -71,6 +71,12 @@
     "imageUrl": "https://cdn.pokemon-tcg.exchange/images/cards-by-set/A2/110.webp",
     "deckBuilderNr": 391
   },
+  "A2-146": {
+    "id": "A2-146",
+    "nameEN": "Pokémon Communication",
+    "imageUrl": "https://cdn.pokemon-tcg.exchange/images/cards-by-set/A2/146.webp",
+    "deckBuilderNr": 1000028
+  },
   "A2-147": {
     "id": "A2-147",
     "nameEN": "Giant Cape",
@@ -203,6 +209,12 @@
     "imageUrl": "https://cdn.pokemon-tcg.exchange/images/cards-by-set/A4/21.webp",
     "deckBuilderNr": 877
   },
+  "A4-78": {
+    "id": "A4-78",
+    "nameEN": "Togepi",
+    "imageUrl": "https://cdn.pokemon-tcg.exchange/images/cards-by-set/A4/78.webp",
+    "deckBuilderNr": 934
+  },
   "A4-102": {
     "id": "A4-102",
     "nameEN": "Hitmontop",
@@ -256,12 +268,6 @@
     "nameEN": "Inflatable Boat",
     "imageUrl": "https://cdn.pokemon-tcg.exchange/images/cards-by-set/A4a/67.webp",
     "deckBuilderNr": 1000082
-  },
-  "A4a-68": {
-    "id": "A4a-68",
-    "nameEN": "Memory Light",
-    "imageUrl": "https://cdn.pokemon-tcg.exchange/images/cards-by-set/A4a/68.webp",
-    "deckBuilderNr": 1000083
   },
   "B1-33": {
     "id": "B1-33",
@@ -743,6 +749,12 @@
     "imageUrl": "https://cdn.pokemon-tcg.exchange/images/cards-by-set/B4/103.webp",
     "deckBuilderNr": 2064
   },
+  "B4-142": {
+    "id": "B4-142",
+    "nameEN": "Furfrou",
+    "imageUrl": "https://cdn.pokemon-tcg.exchange/images/cards-by-set/B4/142.webp",
+    "deckBuilderNr": 2103
+  },
   "B4-148": {
     "id": "B4-148",
     "nameEN": "Deceptive Needle",
@@ -790,6 +802,12 @@
     "nameEN": "Blastoise",
     "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C1/C1_031_EN.webp",
     "deckBuilderNr": 2208
+  },
+  "C1-40": {
+    "id": "C1-40",
+    "nameEN": "Froakie",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C1/C1_040_EN.webp",
+    "deckBuilderNr": 2217
   },
   "C1-43": {
     "id": "C1-43",
@@ -839,29 +857,17 @@
     "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C1/C1_127_EN.webp",
     "deckBuilderNr": 1000174
   },
-  "C2-12": {
-    "id": "C2-12",
-    "nameEN": "Fennekin",
-    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_012_EN.webp",
-    "deckBuilderNr": 2306
+  "C2-39": {
+    "id": "C2-39",
+    "nameEN": "Togepi",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_039_EN.webp",
+    "deckBuilderNr": 2296
   },
-  "C2-13": {
-    "id": "C2-13",
-    "nameEN": "Braixen",
-    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_013_EN.webp",
-    "deckBuilderNr": 2319
-  },
-  "C2-14": {
-    "id": "C2-14",
-    "nameEN": "Mega Delphox ex",
-    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_014_EN.webp",
-    "deckBuilderNr": 2320
-  },
-  "C2-25": {
-    "id": "C2-25",
-    "nameEN": "Piplup ex",
-    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_025_EN.webp",
-    "deckBuilderNr": 2331
+  "C2-41": {
+    "id": "C2-41",
+    "nameEN": "Togekiss",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_041_EN.webp",
+    "deckBuilderNr": 2346
   },
   "C2-47": {
     "id": "C2-47",
@@ -892,6 +898,12 @@
     "nameEN": "Silver Feather",
     "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_083_EN.webp",
     "deckBuilderNr": 1000181
+  },
+  "C2-84": {
+    "id": "C2-84",
+    "nameEN": "Giant Bomb",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_084_EN.webp",
+    "deckBuilderNr": 1000182
   },
   "C2-85": {
     "id": "C2-85",
