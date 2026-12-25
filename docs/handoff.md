@@ -3,11 +3,13 @@
 給下一個接手的人（Claude Code 或 `agy`）。這份檔案記錄目前的 UI／前端品質狀態與待辦，
 每輪工作結束時更新它，不要讓它過期。
 
-最後更新：2026-12-24
+最後更新：2026-12-26
 
 ---
 
 ## 目前狀態
+
+**2026-12-26 排程刷新 /decks 排行榜**：28 副滿 100 場，用原腳本。5 升 9 降 3 持平、3 新進（`Suicune ex Baxcalibur`、`Gengar Darkrai`、`Hydreigon Mega Sableye ex`），`Entei ex Charizard` 4→1。策展 tier 改 2 副（`mega-altaria-espeon` B→A、`hoopa-mega-absol` C→B）；`hoopa-mega-absol` 的採用率依新牌表更新。譯名補耿鬼（官方台灣圖鑑 0094；該站 12-25～01-05 年末維護，頁面打不開，是用搜尋結果的頁面標題確認的）。QR 15／20，其餘 5 副仍缺能量設定。
 
 **2026-12-24 排程刷新 /decks 排行榜**：C2 樣本已有 24 副滿 100 場，直接用原腳本（`MIN_GAMES = 100`），不再需要臨時副本。4 升 12 降 2 持平、2 新進（`Mega Sceptile ex Greninja`、`Hoopa ex Togekiss`），`Mega Altaria ex Greninja` 5→1。策展 tier 改 2 副（`miraidon-magnezone` C→A、`mega-sceptile-greninja` C→A）；`hoopa-mega-absol`、`vespiquen-shuckle` 的採用率依新牌表更新，後者下界跌破 45%，拿掉「一線」說法。譯名補波克基斯（官方台灣圖鑑）。`deck-energy.json` 未補，缺能量設定的牌組仍沒有 QR。
 

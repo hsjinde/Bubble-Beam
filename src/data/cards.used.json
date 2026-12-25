@@ -209,12 +209,6 @@
     "imageUrl": "https://cdn.pokemon-tcg.exchange/images/cards-by-set/A4/21.webp",
     "deckBuilderNr": 877
   },
-  "A4-78": {
-    "id": "A4-78",
-    "nameEN": "Togepi",
-    "imageUrl": "https://cdn.pokemon-tcg.exchange/images/cards-by-set/A4/78.webp",
-    "deckBuilderNr": 934
-  },
   "A4-102": {
     "id": "A4-102",
     "nameEN": "Hitmontop",
@@ -430,18 +424,6 @@
     "nameEN": "Teal Mask Ogerpon ex",
     "imageUrl": "https://cdn.pokemon-tcg.exchange/images/cards-by-set/B2/17.webp",
     "deckBuilderNr": 1383
-  },
-  "B2-70": {
-    "id": "B2-70",
-    "nameEN": "Meloetta",
-    "imageUrl": "https://cdn.pokemon-tcg.exchange/images/cards-by-set/B2/70.webp",
-    "deckBuilderNr": 1436
-  },
-  "B2-74": {
-    "id": "B2-74",
-    "nameEN": "Sinistea",
-    "imageUrl": "https://cdn.pokemon-tcg.exchange/images/cards-by-set/B2/74.webp",
-    "deckBuilderNr": 1440
   },
   "B2-145": {
     "id": "B2-145",
@@ -833,6 +815,18 @@
     "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C1/C1_056_EN.webp",
     "deckBuilderNr": 2233
   },
+  "C1-81": {
+    "id": "C1-81",
+    "nameEN": "Gastly",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C1/C1_081_EN.webp",
+    "deckBuilderNr": 2258
+  },
+  "C1-83": {
+    "id": "C1-83",
+    "nameEN": "Gengar",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C1/C1_083_EN.webp",
+    "deckBuilderNr": 2260
+  },
   "C1-123": {
     "id": "C1-123",
     "nameEN": "Eviolite",
@@ -857,35 +851,11 @@
     "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C1/C1_127_EN.webp",
     "deckBuilderNr": 1000174
   },
-  "C2-39": {
-    "id": "C2-39",
-    "nameEN": "Togepi",
-    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_039_EN.webp",
-    "deckBuilderNr": 2296
-  },
-  "C2-41": {
-    "id": "C2-41",
-    "nameEN": "Togekiss",
-    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_041_EN.webp",
-    "deckBuilderNr": 2346
-  },
   "C2-47": {
     "id": "C2-47",
     "nameEN": "Hoopa",
     "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_047_EN.webp",
     "deckBuilderNr": 2352
-  },
-  "C2-48": {
-    "id": "C2-48",
-    "nameEN": "Sinistea",
-    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_048_EN.webp",
-    "deckBuilderNr": 2353
-  },
-  "C2-49": {
-    "id": "C2-49",
-    "nameEN": "Polteageist",
-    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_049_EN.webp",
-    "deckBuilderNr": 2354
   },
   "C2-79": {
     "id": "C2-79",
@@ -934,6 +904,12 @@
     "nameEN": "Professor’s Research",
     "imageUrl": "https://cdn.pokemon-tcg.exchange/images/cards-by-set/PROMO-A/7.webp",
     "deckBuilderNr": 1000004
+  },
+  "PROMO-B-37": {
+    "id": "PROMO-B-37",
+    "nameEN": "Frigibax",
+    "imageUrl": "https://cdn.pokemon-tcg.exchange/images/cards-by-set/PROMO-B/37.webp",
+    "deckBuilderNr": 1599
   },
   "PROMO-B-43": {
     "id": "PROMO-B-43",
