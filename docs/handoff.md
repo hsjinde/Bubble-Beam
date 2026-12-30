@@ -3,11 +3,13 @@
 給下一個接手的人（Claude Code 或 `agy`）。這份檔案記錄目前的 UI／前端品質狀態與待辦，
 每輪工作結束時更新它，不要讓它過期。
 
-最後更新：2026-12-29
+最後更新：2026-12-31
 
 ---
 
 ## 目前狀態
+
+**2026-12-31 排程刷新 /decks 排行榜**：40 副滿 100 場，用原腳本。6 升 12 降 2 持平、0 新進，`Hoopa ex Mega Absol ex` 5→1，`Lugia ex` 20→11。策展 tier 改 3 副（`hoopa-mega-absol` A→S、`vespiquen-shuckle` C→B、`magnezone-ex-magnezone` C→B）；`hoopa-mega-absol`、`vespiquen-shuckle` 的採用率依新牌表更新。譯名全覆蓋、無新增。`deck-energy.json` 未補，缺能量設定的牌組仍沒有 QR。
 
 **2026-12-29 排程刷新 /decks 排行榜**：39 副滿 100 場，用原腳本。3 升 10 降 2 持平、5 新進，`Hoopa ex Mega Sableye ex` 直接進榜第 1。策展 tier 改 3 副（`miraidon-magnezone` A→B、`mega-sceptile-greninja` A→B、`hoopa-mega-absol` B→A）；`hoopa-mega-absol`、`vespiquen-shuckle` 的採用率依新牌表更新。譯名全覆蓋、無新增。`deck-energy.json` 未補，缺能量設定的牌組仍沒有 QR。
 

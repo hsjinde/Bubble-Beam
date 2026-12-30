@@ -203,6 +203,12 @@
     "imageUrl": "https://cdn.pokemon-tcg.exchange/images/cards-by-set/A4/101.webp",
     "deckBuilderNr": 957
   },
+  "A4-102": {
+    "id": "A4-102",
+    "nameEN": "Hitmontop",
+    "imageUrl": "https://cdn.pokemon-tcg.exchange/images/cards-by-set/A4/102.webp",
+    "deckBuilderNr": 958
+  },
   "A4-134": {
     "id": "A4-134",
     "nameEN": "Eevee",
@@ -569,6 +575,12 @@
     "imageUrl": "https://cdn.pokemon-tcg.exchange/images/cards-by-set/B3/149.webp",
     "deckBuilderNr": 1000130
   },
+  "B3-150": {
+    "id": "B3-150",
+    "nameEN": "Cabbie",
+    "imageUrl": "https://cdn.pokemon-tcg.exchange/images/cards-by-set/B3/150.webp",
+    "deckBuilderNr": 1000131
+  },
   "B3-153": {
     "id": "B3-153",
     "nameEN": "Fragrant Forest",
@@ -736,6 +748,12 @@
     "nameEN": "Clear Veil",
     "imageUrl": "https://cdn.pokemon-tcg.exchange/images/cards-by-set/B4/149.webp",
     "deckBuilderNr": 1000153
+  },
+  "B4-153": {
+    "id": "B4-153",
+    "nameEN": "Wally",
+    "imageUrl": "https://cdn.pokemon-tcg.exchange/images/cards-by-set/B4/153.webp",
+    "deckBuilderNr": 1000157
   },
   "B4-154": {
     "id": "B4-154",
