@@ -277,9 +277,29 @@
     "  e. fetch-sets.mjs 重跑：上游還沒有 C2（明天才發售），且上游這輪替 27 包都補了 nameTC（含 A1a 仍是錯字『幻遊鳥』）。",
     "     overlay 會覆寫，畫面沒有差別，所以 sets.json 不提交這次的純譯名差異；C2 的繁中名先預寫進 set-names-tc.json。",
     "",
+    "2027-01-01 更新（排程任務：補新年任務、高級擴充包MEGA 復刻、Elite Deck Gift Missions 4）：",
+    "  a. New Year Gift Missions 12/25–1/14：Pokemon Hubs『2026年12月25日 14:00』至『2027年1月14日 13:59』（註明台灣及香港時間）、",
+    "     GameWith（JST 15:00～14:59）、Serebii、Pokemon Zone、ptcgpocket.gg 全部一致。繁中名「新年禮物任務」只有 Pokemon Hubs 一家，",
+    "     官方繁中站本輪連不上、無法核對，titleTC 先省略。",
+    "  b. 高級擴充包MEGA（B4b）復刻 1/14–1/28：Pokemon Zone 單包頁『Rerun Date: January 14, 2027 - January 28, 2027』＋ ptcgpocket.gg 復刻頁，",
+    "     日曆日一致。收尾時刻打架：theclick.gg 寫 1/28 00:59 UTC（台灣 08:59，與 C2 租用牌組同時收、也與 Pokemon Zone 行程表把它排在",
+    "     1/27（美國日期）收、同日下午才收的 Light-Up Relay 卻排在 1/28 吻合），ptcgpocket.gg 寫 06:00 UTC。endAt 取較早的 08:59——",
+    "     早收比讓讀者以為還買得到安全，兩種讀法都是台灣 1/28。官方未見公告，發售後要回頭核對。",
+    "     type 用 other 不用 set：它是復刻，用 set 會讓 /decks 頁頂的提示條把它當成新擴充包。",
+    "  c. Elite Deck Gift Missions 4 10/30–1/27：11/09 因 ptcgpocket.gg 年份筆誤而未收；這輪 GameWith 寫明 10/30 15:00～1/27 14:59（JST），",
+    "     同期的 Handy Card 也另有 Nintendo Wire 佐證 1/27 結束，所以補收，url 指向 GameWith。",
+    "  d. 開打後對帳：C2 勳章任務（12/20–12/31）、Promo Pack C Vol. 2 與 C2＆C1 限定對戰（1/1–1/15）、Light-Up Relay、Season C2、社群週",
+    "     都與 GameWith 的 JST 時刻吻合，無偏移。Promo Pack C Vol. 2 在 Pokemon Zone／ptcgpocket.gg 標到 1/22，是含兌換的長版，endAt 維持 1/15。",
+    "  e. C3 不收：Pokemon Zone 標 2027-01-28，X 帳號 UniteVids 寫 January 27（美國日期，只看得到標題、沒寫依據），GamePro 標明是「預計」。",
+    "     C2 租用牌組 1/28 08:59 收，方向吻合，但那是推論不是來源；官方與 ptcgpocket.gg 都還沒有。下一輪（1/15）優先看官方稿。",
+    "     NextSetBanner 這段期間空著是預期行為。",
+    "  f. fetch-sets.mjs 重跑：C2（2026-12-16、132 張）進時間軸。上游這輪替所有包補了繁中名，其中 promo 系列填的是代號本身（PROMO-A），",
+    "     不是繁中名，腳本改成遇到「繁中名＝代號」就略過，讓時間軸照舊顯示英文原名。",
+    "  g. 環境：官方繁中站代理仍回 502；Pokemon Zone 用 Playwright 整站卡 Cloudflare，但 WebFetch 讀得到（日期以美國時區顯示，會早一天）。",
+    "",
     "type：set（新擴充包）／drop（Drop 活動）／wonderpick／ranked（排名賽季）／other"
   ],
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2027-01-01",
   "events": [
     {
       "id": "pika-pika-pikachu-missions-2026-10",
@@ -564,6 +584,15 @@
       "url": "https://www.pokemontcgpocket.com/tc/news/87/"
     },
     {
+      "id": "elite-deck-gift-missions-4-2026-10",
+      "type": "other",
+      "title": "Elite Deck Gift Missions 4",
+      "startAt": "2026-10-30T00:00:00+08:00",
+      "endAt": "2027-01-27T23:59:00+08:00",
+      "note": "完成任務可領 Mega Rayquaza ex 與 Dragonair 的龍系牌組。精確時刻為台灣時間 2026/10/30 14:00 至 2027/1/27 13:59。",
+      "url": "https://gamewith.jp/pokemon-tcg-pocket/462533"
+    },
+    {
       "id": "bonus-week-2026-11",
       "type": "other",
       "title": "Bonus Week",
@@ -642,6 +671,15 @@
       "url": "https://pokemonhubs.com/ptcg-pocket/legend-of-the-silver-ocean/"
     },
     {
+      "id": "new-year-gift-missions-2027",
+      "type": "other",
+      "title": "New Year Gift Missions",
+      "startAt": "2026-12-25T00:00:00+08:00",
+      "endAt": "2027-01-14T23:59:00+08:00",
+      "note": "登入滿 14 天可領波加曼硬幣、牌組護套與對戰墊，以及雙元融合、高級擴充包MEGA 等擴充包。精確時刻為台灣時間 2026/12/25 14:00 至 2027/1/14 13:59。",
+      "url": "https://pokemonhubs.com/ptcg-pocket/new-year-missions-2027/"
+    },
+    {
       "id": "promo-pack-c-vol-2-2027-01",
       "type": "other",
       "title": "Promo Pack C Series Vol. 2",
@@ -670,6 +708,15 @@
       "endAt": "2027-01-27T23:59:00+08:00",
       "note": "C2『銀海傳說』環境的排名賽季，賽季結束時依級別發勳章。官方時刻為台灣時間 2027/1/13 14:00 至 1/27 13:59。",
       "url": "https://pokemonhubs.com/ptcg-pocket/legend-of-the-silver-ocean/"
+    },
+    {
+      "id": "deluxe-pack-mega-rerun-2027-01",
+      "type": "other",
+      "title": "Deluxe Pack: Mega Rerun（B4b）",
+      "startAt": "2027-01-14T00:00:00+08:00",
+      "endAt": "2027-01-28T08:59:00+08:00",
+      "note": "限時販售的「高級擴充包MEGA」再次開放。台灣時間 2027/1/14 14:00 開始；1/28 的收尾時刻各站說法不一（上午 8:59 或下午 2 點），建議 1/27 前開完。",
+      "url": "https://www.pokemon-zone.com/sets/b4b/packs/deluxe-pack-mega/"
     },
     {
       "id": "community-week-2027-01",

@@ -36,7 +36,7 @@
     "releaseDate": "2024-12-17",
     "count": 86,
     "nameEN": "Mythical Island",
-    "nameTC": "幻遊鳥",
+    "nameTC": "幻遊島",
     "packs": ["Mew"]
   },
   {
@@ -45,6 +45,7 @@
     "releaseDate": "2025-01-29",
     "count": 207,
     "nameEN": "Space-Time Smackdown",
+    "nameTC": "時空激鬥",
     "packs": ["Dialga", "Palkia"]
   },
   {
@@ -53,6 +54,7 @@
     "releaseDate": "2025-02-28",
     "count": 96,
     "nameEN": "Triumphant Light",
+    "nameTC": "超克之光",
     "packs": ["Arceus"]
   },
   {
@@ -61,6 +63,7 @@
     "releaseDate": "2025-03-27",
     "count": 111,
     "nameEN": "Shining Revelry",
+    "nameTC": "嗨放異彩",
     "packs": ["Shining"]
   },
   {
@@ -69,6 +72,7 @@
     "releaseDate": "2025-04-30",
     "count": 239,
     "nameEN": "Celestial Guardians",
+    "nameTC": "雙天之守護者",
     "packs": ["Lunala", "Solgaleo"]
   },
   {
@@ -77,6 +81,7 @@
     "releaseDate": "2025-05-29",
     "count": 103,
     "nameEN": "Extradimensional Crisis",
+    "nameTC": "異次元危機",
     "packs": ["Extradimensional"]
   },
   {
@@ -85,6 +90,7 @@
     "releaseDate": "2025-06-26",
     "count": 107,
     "nameEN": "Eevee Grove",
+    "nameTC": "伊布花園",
     "packs": ["Eevee"]
   },
   {
@@ -93,6 +99,7 @@
     "releaseDate": "2025-07-30",
     "count": 241,
     "nameEN": "Wisdom of Sea and Sky",
+    "nameTC": "天與海的指引",
     "packs": ["Ho-Oh", "Lugia"]
   },
   {
@@ -101,6 +108,7 @@
     "releaseDate": "2025-08-28",
     "count": 105,
     "nameEN": "Secluded Springs",
+    "nameTC": "未知水域",
     "packs": ["Secluded"]
   },
   {
@@ -109,6 +117,7 @@
     "releaseDate": "2025-09-30",
     "count": 379,
     "nameEN": "Deluxe Pack: ex",
+    "nameTC": "高級擴充包 ex",
     "packs": ["Deluxe"]
   },
   {
@@ -117,6 +126,7 @@
     "releaseDate": "2025-10-30",
     "count": 331,
     "nameEN": "Mega Rising",
+    "nameTC": "超級崛起",
     "packs": ["Mega Altaria", "Mega Blaziken", "Mega Gyarados"]
   },
   {
@@ -146,6 +156,7 @@
     "releaseDate": "2025-12-17",
     "count": 103,
     "nameEN": "Crimson Blaze",
+    "nameTC": "紅蓮烈焰",
     "packs": ["Crimson Blaze"]
   },
   {
@@ -154,6 +165,7 @@
     "releaseDate": "2026-01-29",
     "count": 234,
     "nameEN": "Fantastical Parade",
+    "nameTC": "幻夢遊行",
     "packs": ["Gardevoir"]
   },
   {
@@ -162,6 +174,7 @@
     "releaseDate": "2026-02-26",
     "count": 131,
     "nameEN": "Paldean Wonders",
+    "nameTC": "帕底亞驚奇",
     "packs": ["Paldean"]
   },
   {
@@ -170,6 +183,7 @@
     "releaseDate": "2026-03-26",
     "count": 117,
     "nameEN": "Mega Shine",
+    "nameTC": "超級異彩",
     "packs": ["Mega Shine"]
   },
   {
@@ -178,6 +192,7 @@
     "releaseDate": "2026-04-28",
     "count": 234,
     "nameEN": "Pulsing Aura",
+    "nameTC": "波導奏動",
     "packs": ["Pulsing Aura"]
   },
   {
@@ -186,6 +201,7 @@
     "releaseDate": "2026-05-28",
     "count": 109,
     "nameEN": "Paradox Drive",
+    "nameTC": "進擊悖謬",
     "packs": ["Paradox Drive"]
   },
   {
@@ -194,6 +210,7 @@
     "releaseDate": "2026-06-30",
     "count": 106,
     "nameEN": "Everyday Wonders",
+    "nameTC": "奇跡日常",
     "packs": ["Everyday Wonders"]
   },
   {
@@ -202,6 +219,7 @@
     "releaseDate": "2026-07-30",
     "count": 233,
     "nameEN": "Ruler of the Skies",
+    "nameTC": "天空主宰",
     "packs": ["Ruler of the Skies"]
   },
   {
@@ -210,6 +228,7 @@
     "releaseDate": "2026-08-27",
     "count": 110,
     "nameEN": "Team Rocket’s Ambition",
+    "nameTC": "火箭隊的野心",
     "packs": ["Team Rocket"]
   },
   {
@@ -218,6 +237,7 @@
     "releaseDate": "2026-09-30",
     "count": 429,
     "nameEN": "Deluxe Pack: Mega",
+    "nameTC": "高級擴充包 MEGA",
     "packs": ["Deluxe Pack Mega"]
   },
   {
@@ -226,6 +246,7 @@
     "releaseDate": "2026-10-29",
     "count": 217,
     "nameEN": "Dual Fusion",
+    "nameTC": "雙元融合",
     "packs": ["Dual Fusion Mega Mewtwo X", "Dual Fusion Pikachu"]
   },
   {
@@ -241,6 +262,16 @@
     "releaseDate": "2026-10-29",
     "count": 30,
     "nameEN": "Special Pack: First Partners",
+    "nameTC": "最初的夥伴",
     "packs": ["First Partners"]
+  },
+  {
+    "code": "C2",
+    "series": "C",
+    "releaseDate": "2026-12-16",
+    "count": 132,
+    "nameEN": "Legend of the Silver Ocean",
+    "nameTC": "銀海傳說",
+    "packs": ["Legend of the Silver Ocean"]
   }
 ]
