@@ -197,18 +197,6 @@
     "imageUrl": "https://cdn.pokemon-tcg.exchange/images/cards-by-set/A4/21.webp",
     "deckBuilderNr": 877
   },
-  "A4-101": {
-    "id": "A4-101",
-    "nameEN": "Tyrogue",
-    "imageUrl": "https://cdn.pokemon-tcg.exchange/images/cards-by-set/A4/101.webp",
-    "deckBuilderNr": 957
-  },
-  "A4-102": {
-    "id": "A4-102",
-    "nameEN": "Hitmontop",
-    "imageUrl": "https://cdn.pokemon-tcg.exchange/images/cards-by-set/A4/102.webp",
-    "deckBuilderNr": 958
-  },
   "A4-134": {
     "id": "A4-134",
     "nameEN": "Eevee",
@@ -407,6 +395,12 @@
     "imageUrl": "https://cdn.pokemon-tcg.exchange/images/cards-by-set/B2/17.webp",
     "deckBuilderNr": 1383
   },
+  "B2-124": {
+    "id": "B2-124",
+    "nameEN": "Meowth",
+    "imageUrl": "https://cdn.pokemon-tcg.exchange/images/cards-by-set/B2/124.webp",
+    "deckBuilderNr": 1490
+  },
   "B2-145": {
     "id": "B2-145",
     "nameEN": "Lucky Ice Pop",
@@ -454,12 +448,6 @@
     "nameEN": "Chien-Pao ex",
     "imageUrl": "https://cdn.pokemon-tcg.exchange/images/cards-by-set/B2a/37.webp",
     "deckBuilderNr": 1546
-  },
-  "B2a-86": {
-    "id": "B2a-86",
-    "nameEN": "Electric Generator",
-    "imageUrl": "https://cdn.pokemon-tcg.exchange/images/cards-by-set/B2a/86.webp",
-    "deckBuilderNr": 1000117
   },
   "B2b-7": {
     "id": "B2b-7",
@@ -521,12 +509,6 @@
     "imageUrl": "https://cdn.pokemon-tcg.exchange/images/cards-by-set/B3/54.webp",
     "deckBuilderNr": 1719
   },
-  "B3-78": {
-    "id": "B3-78",
-    "nameEN": "Bonsly",
-    "imageUrl": "https://cdn.pokemon-tcg.exchange/images/cards-by-set/B3/78.webp",
-    "deckBuilderNr": 1743
-  },
   "B3-79": {
     "id": "B3-79",
     "nameEN": "Riolu",
@@ -574,12 +556,6 @@
     "nameEN": "Korrina",
     "imageUrl": "https://cdn.pokemon-tcg.exchange/images/cards-by-set/B3/149.webp",
     "deckBuilderNr": 1000130
-  },
-  "B3-150": {
-    "id": "B3-150",
-    "nameEN": "Cabbie",
-    "imageUrl": "https://cdn.pokemon-tcg.exchange/images/cards-by-set/B3/150.webp",
-    "deckBuilderNr": 1000131
   },
   "B3-153": {
     "id": "B3-153",
@@ -773,6 +749,18 @@
     "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C1/C1_018_EN.webp",
     "deckBuilderNr": 2195
   },
+  "C1-29": {
+    "id": "C1-29",
+    "nameEN": "Squirtle",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C1/C1_029_EN.webp",
+    "deckBuilderNr": 2206
+  },
+  "C1-31": {
+    "id": "C1-31",
+    "nameEN": "Blastoise",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C1/C1_031_EN.webp",
+    "deckBuilderNr": 2208
+  },
   "C1-40": {
     "id": "C1-40",
     "nameEN": "Froakie",
@@ -868,11 +856,5 @@
     "nameEN": "Zygarde",
     "imageUrl": "https://cdn.pokemon-tcg.exchange/images/cards-by-set/PROMO-B/51.webp",
     "deckBuilderNr": 1886
-  },
-  "PROMO-B-72": {
-    "id": "PROMO-B-72",
-    "nameEN": "Feebas",
-    "imageUrl": "https://cdn.pokemon-tcg.exchange/images/cards-by-set/PROMO-B/72.webp",
-    "deckBuilderNr": 1896
   }
 }

@@ -1,11 +1,4 @@
 {
-  "Hoopa ex Mega Absol ex": {
-    "code": "EJiWlJiWnpiWnpiWqJiWqJiXwJiXwJiX8piYLpiY4piaXpiapJiapJibgJiccJiccAQAD0YAMCoAUKAAUKABBw==",
-    "file": "hoopa-ex-mega-absol-ex.png",
-    "energy": [
-      "Darkness"
-    ]
-  },
   "Hoopa ex Mega Sableye ex": {
     "code": "EJiWlJiWnpiWnpiWqJiWqJiXwJiXwJiX8piYLpiY4piaXpiapJiapJibgJiccJiccAQAD0YAS74AUKAAUKABBw==",
     "file": "hoopa-ex-mega-sableye-ex.png",
@@ -21,8 +14,15 @@
     ]
   },
   "Hydreigon Mega Absol ex": {
-    "code": "DpiWnpiWnpiWqJiWqJiXwJiYLpiYYJiYYJiaXpiapJibdpiccJiccJidTAYAMCoAMFIAMFIAMGYAMGYARYgBBw==",
+    "code": "DpiWnpiWnpiWqJiXKpiXwJiYYJiYYJiaXpiaXpiapJibdpiccJiccJidTAYAMCoAMFIAMFIAMGYAMGYARYgBBw==",
     "file": "hydreigon-mega-absol-ex.png",
+    "energy": [
+      "Darkness"
+    ]
+  },
+  "Hoopa ex Mega Absol ex": {
+    "code": "EJiWlJiWnpiWnpiWqJiWqJiXwJiXwJiX8piYLpiY4piaXpiapJiapJibgJiccJiccAQAD0YAMCoAUKAAUKABBw==",
+    "file": "hoopa-ex-mega-absol-ex.png",
     "energy": [
       "Darkness"
     ]
@@ -32,14 +32,6 @@
     "file": "mega-charizard-y-ex-entei-ex.png",
     "energy": [
       "Fire"
-    ]
-  },
-  "Mega Altaria ex Greninja": {
-    "code": "C5iWnpiWnpiWqJiWqJiXwJiYYJiYYJiaXpiaXpibipibigkAA2YAA3oAA3oALkAALoYALoYAMewAMewAVpoCAwU=",
-    "file": "mega-altaria-ex-greninja.png",
-    "energy": [
-      "Water",
-      "Psychic"
     ]
   },
   "Dedenne ex Indeedee ex": {
@@ -57,6 +49,14 @@
       "Psychic"
     ]
   },
+  "Mega Altaria ex Greninja": {
+    "code": "C5iWnpiWnpiWqJiWqJiXwJiYYJiYYJiaXpiaXpibipibigkAA2YAA3oAA3oALkAALoYALoYAMewAMewAVpoCAwU=",
+    "file": "mega-altaria-ex-greninja.png",
+    "energy": [
+      "Water",
+      "Psychic"
+    ]
+  },
   "Mega Altaria ex Espeon": {
     "code": "CpiWnpiWnpiWqJiWqJiXKpiaXpiaXpia9JibgJicFgoAKfQALkAAMXQAMXQAMewAMewAQDgAQDgAR64AR64BBQ==",
     "file": "mega-altaria-ex-espeon.png",
@@ -64,18 +64,18 @@
       "Psychic"
     ]
   },
-  "Mega Sceptile ex Greninja": {
-    "code": "DJiWnpiWnpiWqJiWqJiXwJiYYJiYYJiaXpiaXpibgJicFpidTAgAA2YAA3oALoYAQTwAQTwAQUYAQVoAUiYBAQ==",
-    "file": "mega-sceptile-ex-greninja.png",
-    "energy": [
-      "Grass"
-    ]
-  },
   "Miraidon ex Magnezone": {
     "code": "CpiWnpiWqJiXKpiXopiXwJiaXpiahpicApidppidpgoAA9QAA9QAHPIAHPIAM+oAM+oAM/4AM/4AR6QAR6QBBA==",
     "file": "miraidon-ex-magnezone.png",
     "energy": [
       "Lightning"
+    ]
+  },
+  "Mega Sceptile ex Greninja": {
+    "code": "DJiWnpiWnpiWqJiWqJiXwJiYYJiYYJiaXpiaXpibgJicFpidTAgAA2YAA3oALoYAQTwAQTwAQUYAQVoAUiYBAQ==",
+    "file": "mega-sceptile-ex-greninja.png",
+    "energy": [
+      "Grass"
     ]
   },
   "Vespiquen ex Shuckle ex": {
@@ -92,30 +92,23 @@
       "Lightning"
     ]
   },
-  "Magnezone Miraidon ex": {
-    "code": "C5iWnpiWnpiWqJiWqJiXwJiYLpiaXpiaaJiahpiapJicAgkAA9QAA9QAGUYAGUYAM+oAM+oAM/4AM/4AR6QBBA==",
-    "file": "magnezone-miraidon-ex.png",
+  "Mega Sharpedo ex Chien-Pao ex": {
+    "code": "DpiWnpiWnpiZRpiZRpiZtJiZtJiaXpiaXpiapJicPpicPpicrJicrJidTAYAPGQAPGQATe4ATe4ATfgATfgBAw==",
+    "file": "mega-sharpedo-ex-chien-pao-ex.png",
     "energy": [
-      "Lightning"
-    ]
-  },
-  "Mega Lucario ex Lucario": {
-    "code": "DJiWnpiWnpiWqJiWqJiXKpiXopiXwJiX8piaXpibgJiblJibxggABgQADogADpIAJWIARBYARCAARDQARDQBBg==",
-    "file": "mega-lucario-ex-lucario.png",
-    "energy": [
-      "Fighting"
+      "Water"
     ]
   },
   "Hydreigon Mega Sableye ex": {
-    "code": "DpiWnpiWnpiWqJiWqJiXwJiYYJiYYJiaXpiaXpiapJiapJidTJidnJidnAYAMFIAMFIAMGYAMGYARYgAS74BBw==",
+    "code": "DpiWnpiWnpiWqJiXwJiYYJiYYJiaXpiaXpiapJiapJibdpiccJiccJidTAYAMFIAMFIAMGYAMGYARYgAS74BBw==",
     "file": "hydreigon-mega-sableye-ex.png",
     "energy": [
       "Darkness"
     ]
   },
-  "Mega Sharpedo ex Chien-Pao ex": {
-    "code": "DpiWnpiWnpiZRpiZRpiZtJiZtJiaXpiaXpiapJicPpicPpicrJicrJidTAYAPGQAPGQATe4ATe4ATfgATfgBAw==",
-    "file": "mega-sharpedo-ex-chien-pao-ex.png",
+  "Suicune ex Baxcalibur": {
+    "code": "DZiWnpiWnpiWqJiWqJiXopiX8piYYJiYYJiZtJiaXpicrJidJJidTAcAKKAAKKAAPEYAPEYAPFoAPFoAPGQBAw==",
+    "file": "suicune-ex-baxcalibur.png",
     "energy": [
       "Water"
     ]
