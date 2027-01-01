@@ -11,6 +11,8 @@
 
 **2027-01-02 排程刷新 /decks 排行榜**：41 副滿 100 場，用原腳本。6 升 7 降 5 持平、2 新進（`Blastoise Lugia ex`、`Suicune ex Baxcalibur`），`Hoopa ex Mega Sableye ex` 2→1、`Hoopa ex Mega Absol ex` 1→4。策展 tier 無變動；`hoopa-mega-absol`、`vespiquen-shuckle` 的採用率依新牌表更新。譯名全覆蓋、無新增。`deck-energy.json` 未補，缺能量設定的牌組仍沒有 QR。
 
+**2027-01-01 排程更新 /decks/schedule 行事曆**：補三筆（New Year Gift Missions、高級擴充包MEGA 復刻、Elite Deck Gift Missions 4），C2「銀海傳說」進擴充包時間軸。C3 只有社群站的日期（1/28）、官方未公布，沒有收，下一輪優先查。`fetch-sets.mjs` 改成略過「繁中名＝代號」的 promo 系列（上游新填的）。查證細節在 `events.json` 的 `_comment`。
+
 **2026-12-31 排程刷新 /decks 排行榜**：40 副滿 100 場，用原腳本。6 升 12 降 2 持平、0 新進，`Hoopa ex Mega Absol ex` 5→1，`Lugia ex` 20→11。策展 tier 改 3 副（`hoopa-mega-absol` A→S、`vespiquen-shuckle` C→B、`magnezone-ex-magnezone` C→B）；`hoopa-mega-absol`、`vespiquen-shuckle` 的採用率依新牌表更新。譯名全覆蓋、無新增。`deck-energy.json` 未補，缺能量設定的牌組仍沒有 QR。
 
 **2026-12-29 排程刷新 /decks 排行榜**：39 副滿 100 場，用原腳本。3 升 10 降 2 持平、5 新進，`Hoopa ex Mega Sableye ex` 直接進榜第 1。策展 tier 改 3 副（`miraidon-magnezone` A→B、`mega-sceptile-greninja` A→B、`hoopa-mega-absol` B→A）；`hoopa-mega-absol`、`vespiquen-shuckle` 的採用率依新牌表更新。譯名全覆蓋、無新增。`deck-energy.json` 未補，缺能量設定的牌組仍沒有 QR。
